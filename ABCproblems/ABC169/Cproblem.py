@@ -1,3 +1,6 @@
-A, B = list(map(float, input().split()))
+A, B = input().split()
 
-print(int(int(A)*B), B*100, int(B*100))
+A = int(A)
+C = A*int(B[0])*100 + A*int(B[2])*10 + A*int(B[3])
+
+print("{}".format(C//100))

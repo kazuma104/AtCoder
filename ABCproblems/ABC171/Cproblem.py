@@ -1,4 +1,5 @@
 N = int(input())
+# N2 = N
 ans = ""
 
 while N>0:
@@ -7,11 +8,11 @@ while N>0:
     N //= 26
 print(ans[::-1])
 
-
-# for i in reversed(range(20)): #26がzであるのでおかしくなる．
-#     n = N // 26**i
-#     N %= 26**i
-#     print(n,N)
+# WA
+# for i in reversed(range(10)): #26がzであるのでおかしくなる．
+#     n = N2 // 26**i
+#     N2 %= 26**i
+#     #print(n,N)
 #     if n != 0:
 #         print(chr(96+n),end="")
 
