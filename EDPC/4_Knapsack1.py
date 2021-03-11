@@ -22,7 +22,7 @@ def main():
             tmp = dp[i-w] + v
             if dp[i] < tmp:
                 dp[i] = tmp
-        #print(dp,sep="\n")
+        print(dp,sep="\n")
 
     #4:出力
     print(max(dp))
@@ -53,4 +53,4 @@ def main2():
     print(dp[N][W])
 
 if __name__ == '__main__':
-    main2()
+    main()

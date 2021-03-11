@@ -6,6 +6,7 @@
     文字列を見るのでimport sysはない．
 """
 
+#AC
 def main():
     #1:初期化
     s = input()
@@ -19,9 +20,9 @@ def main():
 
     #3:dp実行部(貰うDP)
     for str1 in s:
-        v = v.copy() #これによって以前までのdpにも更新されるのを防ぐ
+        #v = v.copy() #これによって以前までのdpにも更新されるのを防ぐ
         dp.append(v)
-        #print("in",*dp,sep="\n")
+        print("in",*dp,"loop",sep="\n")
         ll, ul = 0, 0
         #ll=文字列tのj文字目にsと被ることのできる最大文字数
         #ul=文字列tのj文字目を見たときに作れる最大部分列の文字数
@@ -42,7 +43,7 @@ def main():
                 v[j] = ll
             ul = uu
             #print(ll,ul,uu)
-        print(*dp,sep="\n")
+        #print(*dp,sep="\n")
             
     # #4:出力
     #print(*dp,sep="\n")
@@ -60,6 +61,7 @@ def main():
             t_len -= 1
     print(res)
 
+#TLE
 def main2():
     #1:初期化
     s = input()
@@ -73,11 +75,11 @@ def main2():
         for j in range(len(t)):
             if s[i]==t[j]:
                 dp[i+1][j+1] = max(dp[i+1][j+1], dp[i][j]+1)
-            dp[i+1][j+1] = max(dp[i+1][j+1], dp[i+1][j])
-            dp[i+1][j+1] = max(dp[i+1][j+1], dp[i][j+1])
+            else:
+                dp[i+1][j+1] = max(dp[i+1][j+1], dp[i+1][j], dp[i][j+1])
 
     #4:出力
-    print(*dp,sep="\n")
+    #print(*dp,sep="\n")
     res = ""
     s_len = len(s)
     t_len = len(t)

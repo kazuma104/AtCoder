@@ -21,7 +21,7 @@ def main():
             tmp = dp[i-v] + w
             if dp[i] > tmp:
                 dp[i] = tmp
-        #print(dp,sep="\n")
+        print(dp,sep="\n")
 
     #4:出力
     output = 0
