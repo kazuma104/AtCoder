@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 634 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 670 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -751,3 +751,44 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC216 F](ABC216/F.md) | Max Sum Counting | Aの順に並べて部分和 | [F.py](ABC216/F.py) |
 | [ABC216 G](ABC216/G.md) | 01Sequence | 右端の順に、できるだけ右へ置く | [G.py](ABC216/G.py) |
 | [ABC216 H](ABC216/H.md) | Random Robots | 交わらない道と行列式 | [H.py](ABC216/H.py) |
+| [ABC217 C](ABC217/C.md) | Inverse of Permutation | 場所と値を入れ替える | [C.py](ABC217/C.py) |
+| [ABC217 D](ABC217/D.md) | Cutting Woods | 切った場所を並べておく | [D.py](ABC217/D.py) |
+| [ABC217 E](ABC217/E.md) | Sorting Queries | 並べ替えた部分とまだの部分 | [E.py](ABC217/E.py) |
+| [ABC217 F](ABC217/F.md) | Make Pair | 左端の相手を決める区間DP | [F.py](ABC217/F.py) |
+| [ABC217 G](ABC217/G.md) | Groups | 1人ずつグループに入れる | [G.py](ABC217/G.py) |
+| [ABC217 H](ABC217/H.md) | Snuketoon | Slope trick | [H.py](ABC217/H.py) |
+| [ABC218 C](ABC218/C.md) | Shapes | 左上にそろえてくらべる | [C.py](ABC218/C.py) |
+| [ABC218 D](ABC218/D.md) | Rectangles | 対角線の2点を決める | [D.py](ABC218/D.py) |
+| [ABC218 E](ABC218/E.md) | Destruction | 残す辺を選ぶ | [E.py](ABC218/E.py) |
+| [ABC218 F](ABC218/F.md) | Blocked Roads | 最短経路の辺だけ調べ直す | [F.py](ABC218/F.py) |
+| [ABC218 G](ABC218/G.md) | Game on Tree 2 | 木の上のゲームと中央値 | [G.py](ABC218/G.py) |
+| [ABC218 H](ABC218/H.md) | Red and Blue Lamps | 選んだものを取り消せる貪欲法 | [H.py](ABC218/H.py) |
+| [ABC219 C](ABC219/C.md) | Neo-lexicographic Ordering | 文字を置き換えて並べ替える | [C.py](ABC219/C.py) |
+| [ABC219 D](ABC219/D.md) | Strange Lunchbox | 必要な分より多くてもよいDP | [D.py](ABC219/D.py) |
+| [ABC219 E](ABC219/E.md) | Moat | 囲む形を全部試す | [E.py](ABC219/E.py) |
+| [ABC219 F](ABC219/F.md) | Cleaning Robot | ずれが同じものをまとめる | [F.py](ABC219/F.py) |
+| [ABC219 G](ABC219/G.md) | Propagation | つながりの多い頂点は後回し | [G.py](ABC219/G.py) |
+| [ABC219 H](ABC219/H.md) | Candles | これから消す本数を先に決める | [H.py](ABC219/H.py) |
+| [ABC220 C](ABC220/C.md) | Long Sequence | 何周するかを割り算で | [C.py](ABC220/C.py) |
+| [ABC220 D](ABC220/D.md) | FG operation | 今の値だけを状態にする | [D.py](ABC220/D.py) |
+| [ABC220 E](ABC220/E.md) | Distance on Large Perfect Binary Tree | 一番上の頂点を決める | [E.py](ABC220/E.py) |
+| [ABC220 F](ABC220/F.md) | Distance Sums 2 | 隣に移ると変わる分だけ | [F.py](ABC220/F.py) |
+| [ABC220 G](ABC220/G.md) | Isosceles Trapezium | 垂直二等分線でまとめる | [G.py](ABC220/G.py) |
+| [ABC220 H](ABC220/H.md) | Security Camera | 半分全列挙とアダマール変換 | [H.py](ABC220/H.py) |
+
+## ABC221～230
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC221 C](ABC221/C.md) | Select Mul | 数字の分け方を全部試す | [C.py](ABC221/C.py) |
+| [ABC221 D](ABC221/D.md) | Online games | 変化のある日だけ見る | [D.py](ABC221/D.py) |
+| [ABC221 E](ABC221/E.md) | LEQ | 両端を決めて、間は自由 | [E.py](ABC221/E.py) |
+| [ABC221 F](ABC221/F.md) | Diameter set | 直径の真ん中から数える | [F.py](ABC221/F.py) |
+| [ABC221 G](ABC221/G.md) | Jumping sequence | 45度回して2つの問題に分ける | [G.py](ABC221/G.py) |
+| [ABC221 H](ABC221/H.md) | Count Multiset | 全部から1を引く | [H.py](ABC221/H.py) |
+| [ABC222 C](ABC222/C.md) | Swiss-System Tournament | 書いてある通りに進める | [C.py](ABC222/C.py) |
+| [ABC222 D](ABC222/D.md) | Between Two Arrays | 累積和を使うDP | [D.py](ABC222/D.py) |
+| [ABC222 E](ABC222/E.md) | Red and Blue Tree | 通る回数を数えて部分和 | [E.py](ABC222/E.py) |
+| [ABC222 F](ABC222/F.md) | Expensive Expense | 重み付きの直径 | [F.py](ABC222/F.py) |
+| [ABC222 G](ABC222/G.md) | 222 | 位数を求める | [G.py](ABC222/G.py) |
+| [ABC222 H](ABC222/H.md) | Beautiful Binary Tree | 木の数え上げとラグランジュの反転公式 | [H.py](ABC222/H.py) |
