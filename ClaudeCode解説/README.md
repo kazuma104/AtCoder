@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 374 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 430 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -451,6 +451,67 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC151 D](ABC151/D.md) | Maze Master | 全部のマスからBFS | [D.py](ABC151/D.py) |
 | [ABC151 E](ABC151/E.md) | Max-Min Sums | 最大になる回数を数える | [E.py](ABC151/E.py) |
 | [ABC151 F](ABC151/F.md) | Enclose All | 候補の中心を全部試す | [F.py](ABC151/F.py) |
+| [ABC152 C](ABC152/C.md) | Low Elements | 今までの最小 | [C.py](ABC152/C.py) |
+| [ABC152 D](ABC152/D.md) | Handstand 2 | 先頭と末尾で分類 | [D.py](ABC152/D.py) |
+| [ABC152 E](ABC152/E.md) | Flatten | 最小公倍数と逆元 | [E.py](ABC152/E.py) |
+| [ABC152 F](ABC152/F.md) | Tree and Constraints | 包除原理 + ビット | [F.py](ABC152/F.py) |
+| [ABC153 C](ABC153/C.md) | Fennec vs Monster | 大きいものに必殺技 | [C.py](ABC153/C.py) |
+| [ABC153 D](ABC153/D.md) | Caracal vs Monster | 半分になる回数 | [D.py](ABC153/D.py) |
+| [ABC153 E](ABC153/E.md) | Crested Ibis vs Monster | 個数制限のないナップサック | [E.py](ABC153/E.py) |
+| [ABC153 F](ABC153/F.md) | Silver Fox vs Monster | 左から順に倒す | [F.py](ABC153/F.py) |
+| [ABC154 C](ABC154/C.md) | Distinct or Not | 集合の大きさ | [C.py](ABC154/C.py) |
+| [ABC154 D](ABC154/D.md) | Dice in Line | 期待値の合計とスライド | [D.py](ABC154/D.py) |
+| [ABC154 E](ABC154/E.md) | Almost Everywhere Zero | 0でない数字を数える桁DP | [E.py](ABC154/E.py) |
+| [ABC154 F](ABC154/F.md) | Many Many Paths | 経路の数の公式 | [F.py](ABC154/F.py) |
+| [ABC155 C](ABC155/C.md) | Poll | 一番多いものを全部 | [C.py](ABC155/C.py) |
+| [ABC155 D](ABC155/D.md) | Pairs | K 番目を二分探索 | [D.py](ABC155/D.py) |
+| [ABC155 E](ABC155/E.md) | Payment | 繰り上がりを状態にするDP | [E.py](ABC155/E.py) |
+| [ABC155 F](ABC155/F.md) | Perils in Parallel | 差をとってグラフにする | [F.py](ABC155/F.py) |
+| [ABC156 C](ABC156/C.md) | Rally | 全部の場所を試す | [C.py](ABC156/C.py) |
+| [ABC156 D](ABC156/D.md) | Bouquet | 大きな n の組み合わせ | [D.py](ABC156/D.py) |
+| [ABC156 E](ABC156/E.md) | Roaming | 0人の部屋の数で場合分け | [E.py](ABC156/E.py) |
+| [ABC156 F](ABC156/F.md) | Modularness | 余りが戻る回数を数える | [F.py](ABC156/F.py) |
+| [ABC157 C](ABC157/C.md) | Guess The Number | 全部試す | [C.py](ABC157/C.py) |
+| [ABC157 D](ABC157/D.md) | Friend Suggestions | グループの人数から引く | [D.py](ABC157/D.py) |
+| [ABC157 E](ABC157/E.md) | Simple String Queries | 文字の種類を持つセグメント木 | [E.py](ABC157/E.py) |
+| [ABC157 F](ABC157/F.md) | Yakiniku Optimization Problem | 時間で二分探索 + 円の交点 | [F.py](ABC157/F.py) |
+| [ABC158 C](ABC158/C.md) | Tax Increase | 価格を全部試す | [C.py](ABC158/C.py) |
+| [ABC158 D](ABC158/D.md) | String Formation | 反転したことを覚えておく | [D.py](ABC158/D.py) |
+| [ABC158 E](ABC158/E.md) | Divisible Substring | 後ろからの余り | [E.py](ABC158/E.py) |
+| [ABC158 F](ABC158/F.md) | Removing Robots | 右から決めるDP | [F.py](ABC158/F.py) |
+| [ABC159 C](ABC159/C.md) | Maximum Volume | 立方体が最大 | [C.py](ABC159/C.py) |
+| [ABC159 D](ABC159/D.md) | Banned K | 1つ除いた影響だけ計算する | [D.py](ABC159/D.py) |
+| [ABC159 E](ABC159/E.md) | Dividing Chocolate | 横の切り方を全部試す | [E.py](ABC159/E.py) |
+| [ABC159 F](ABC159/F.md) | Knapsack for All Segments | 左端の選び方をかけるDP | [F.py](ABC159/F.py) |
+| [ABC160 C](ABC160/C.md) | Traveling Salesman around Lake | 一番長いすき間を避ける | [C.py](ABC160/C.py) |
+| [ABC160 D](ABC160/D.md) | Line++ | 近道を使うか使わないか | [D.py](ABC160/D.py) |
+| [ABC160 E](ABC160/E.md) | Red and Green Apples | 必要な分だけ候補にする | [E.py](ABC160/E.py) |
+| [ABC160 F](ABC160/F.md) | Distributing Integers | 全部の頂点を根にする（全方位木DP） | [F.py](ABC160/F.py) |
+
+## ABC161～170
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC161 C](ABC161/C.md) | Replacing Integer | 余りと反対側 | [C.py](ABC161/C.py) |
+| [ABC161 D](ABC161/D.md) | Lunlun Number | 小さい順に作る | [D.py](ABC161/D.py) |
+| [ABC161 E](ABC161/E.md) | Yutori | 早い予定と遅い予定をくらべる | [E.py](ABC161/E.py) |
+| [ABC161 F](ABC161/F.md) | Division or Subtraction | 約数で場合分け | [F.py](ABC161/F.py) |
+| [ABC162 C](ABC162/C.md) | Sum of gcd of Tuples (Easy) | 3重ループ | [C.py](ABC162/C.py) |
+| [ABC162 D](ABC162/D.md) | RGB Triplets | 全部から、だめなものを引く | [D.py](ABC162/D.py) |
+| [ABC162 E](ABC162/E.md) | Sum of gcd of Tuples (Hard) | 大きい公約数から決める | [E.py](ABC162/E.py) |
+| [ABC162 F](ABC162/F.md) | Select Half | 休みの余裕が少ないDP | [F.py](ABC162/F.py) |
+| [ABC163 C](ABC163/C.md) | management | 回数を数える | [C.py](ABC163/C.py) |
+| [ABC163 D](ABC163/D.md) | Sum of Large Numbers | 最小から最大まで全部できる | [D.py](ABC163/D.py) |
+| [ABC163 E](ABC163/E.md) | Active Infants | 大きい順に端へ置くDP | [E.py](ABC163/E.py) |
+| [ABC163 F](ABC163/F.md) | path pass i | その色を消したときのかたまり | [F.py](ABC163/F.py) |
+| [ABC164 C](ABC164/C.md) | gacha | 種類を数える | [C.py](ABC164/C.py) |
+| [ABC164 D](ABC164/D.md) | Multiple of 2019 | 後ろからの余り | [D.py](ABC164/D.py) |
+| [ABC164 E](ABC164/E.md) | Two Currencies | 銀貨の枚数を状態にする | [E.py](ABC164/E.py) |
+| [ABC164 F](ABC164/F.md) | I hate Matrix Construction | 桁ごとに行列を作る | [F.py](ABC164/F.py) |
+| [ABC165 C](ABC165/C.md) | Many Requirements | 全部の数列を試す | [C.py](ABC165/C.py) |
+| [ABC165 D](ABC165/D.md) | Floor Function | 式を簡単にする | [D.py](ABC165/D.py) |
+| [ABC165 E](ABC165/E.md) | Rotation Matching | 差が全部違う組を作る | [E.py](ABC165/E.py) |
+| [ABC165 F](ABC165/F.md) | LIS on Tree | 木の上のLIS（元に戻す） | [F.py](ABC165/F.py) |
 
 ## ABC171～180
 

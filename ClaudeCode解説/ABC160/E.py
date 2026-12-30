@@ -1,0 +1,6 @@
+X, Y, A, B, C = map(int, input().split())
+p = sorted(map(int, input().split()), reverse=True)
+q = sorted(map(int, input().split()), reverse=True)
+r = list(map(int, input().split()))
+apples = sorted(p[:X] + q[:Y] + r, reverse=True)
+print(sum(apples[:X + Y]))
