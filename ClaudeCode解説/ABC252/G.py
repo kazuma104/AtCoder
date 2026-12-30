@@ -3,7 +3,7 @@ import numpy as np
 N = int(input())
 P = list(map(int, input().split()))
 MOD = 998244353
-values = np.array(P + [N + 1])
+values = np.array(P + [0, 0])  # 長さをそろえるため、後ろに 0 を付ける
 f = np.zeros((N + 2, N + 2), dtype=np.int64)
 for i in range(N + 2):
     f[i, i] = 1

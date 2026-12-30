@@ -34,7 +34,7 @@ def main():
         # 使っていない分野の中で、一番良いもの
         goal = -1
         for b in range(SIZE):
-            if partner_b[b] < 0 and db[b] > 0 and (goal < 0 or db[b] > db[goal]):
+            if partner_b[b] < 0 and db[b] > BAD // 10 and (goal < 0 or db[b] > db[goal]):
                 goal = b
         if goal < 0:
             break
