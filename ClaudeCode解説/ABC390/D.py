@@ -21,4 +21,5 @@ for S in range(1, 1 << N):
             break
         T = (T - 1) & rest
     f[S] = np.concatenate(parts)
-print(len(np.unique(f[full])))
+result = np.sort(f[full])
+print(1 + int((result[1:] != result[:-1]).sum()))

@@ -26,7 +26,7 @@ N 個の袋に石が入っています。袋の中身を全部、別の袋へ移
 f[S] = 全部の T について、 f[S − T] の各要素 XOR （T の石の合計） を集めたもの
 ```
 
-一番大きい袋を必ず T に入れるので、同じ分け方が2回出ることはありません。numpy でまとめて計算し、最後に種類を数えます。
+一番大きい袋を必ず T に入れるので、同じ分け方が2回出ることはありません。numpy でまとめて計算し、最後に並べ替えて、種類を数えます。
 
 ## 小さい例で確認
 
@@ -69,7 +69,8 @@ for S in range(1, 1 << N):
             break
         T = (T - 1) & rest
     f[S] = np.concatenate(parts)
-print(len(np.unique(f[full])))
+result = np.sort(f[full])
+print(1 + int((result[1:] != result[:-1]).sum()))
 ```
 
 計算量：O(ベル数 + 3^N)（N = 12 で約421万）

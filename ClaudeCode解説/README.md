@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1600 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1640 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1802,3 +1802,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC390 E](ABC390/E.md) | Vitamin Balance | ビタミンごとに DP して、目標の量を二分探索 | [E.py](ABC390/E.py) |
 | [ABC390 F](ABC390/F.md) | Double Sum 3 | 値 v があって v + 1 がない区間を数える | [F.py](ABC390/F.py) |
 | [ABC390 G](ABC390/G.md) | Permutation Concatenation | 後ろに並ぶ数の桁数を、母関数で数える | [G.py](ABC390/G.py) |
+
+## ABC391～400
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC391 C](ABC391/C.md) | Pigeonhole Query | 1羽から2羽、2羽から1羽になる時だけ数を変える | [C.py](ABC391/C.py) |
+| [ABC391 D](ABC391/D.md) | Gravity | 列ごとの k 番目が、同時に消える | [D.py](ABC391/D.py) |
+| [ABC391 E](ABC391/E.md) | Hierarchical Majority Vote | 多数決の木を、下から順に計算する | [E.py](ABC391/E.py) |
+| [ABC391 F](ABC391/F.md) | K-th Largest Triplet | 大きい候補から順に、K 個取り出す | [F.py](ABC391/F.py) |
+| [ABC391 G](ABC391/G.md) | Many LCS | LCS の表の増え方を、ビットで状態にする | [G.py](ABC391/G.py) |
+| [ABC392 C](ABC392/C.md) | Bib | ゼッケンの番号から人を探す | [C.py](ABC392/C.py) |
+| [ABC392 D](ABC392/D.md) | Doubles | 目ごとの確率の積を足す | [D.py](ABC392/D.py) |
+| [ABC392 E](ABC392/E.md) | Cables and Servers | あまったケーブルを、別のかたまりへつなぐ | [E.py](ABC392/E.py) |
+| [ABC392 F](ABC392/F.md) | Insert | 後ろから見ると、最後の場所が決まる | [F.py](ABC392/F.py) |
+| [ABC392 G](ABC392/G.md) | Fine Triplets | 真ん中の2倍が、両はしの和 | [G.py](ABC392/G.py) |
+| [ABC393 C](ABC393/C.md) | Make it Simple | 辺を集合に入れて、残った数を引く | [C.py](ABC393/C.py) |
+| [ABC393 D](ABC393/D.md) | Swap to Gather | 真ん中の 1 に集める | [D.py](ABC393/D.py) |
+| [ABC393 E](ABC393/E.md) | GCD of Subset | 約数ごとに、倍数の個数を数える | [E.py](ABC393/E.py) |
+| [ABC393 F](ABC393/F.md) | Prefix LIS Query | 最長増加部分列の表を、質問の時点で見る | [F.py](ABC393/F.py) |
+| [ABC393 G](ABC393/G.md) | Unevenness | 高さごとの最小カットと、コストの直線での混ぜ合わせ | [G.py](ABC393/G.py) |
+| [ABC394 C](ABC394/C.md) | Debug | W が並んだ所をまとめて変える | [C.py](ABC394/C.py) |
+| [ABC394 D](ABC394/D.md) | Colorful Bracket Sequence | スタックで、最後に開いたかっことくらべる | [D.py](ABC394/D.py) |
+| [ABC394 E](ABC394/E.md) | Palindromic Shortest Path | 真ん中から、両側に同じ文字を足す | [E.py](ABC394/E.py) |
+| [ABC394 F](ABC394/F.md) | Alkane | 次数 4 の頂点を、子から 3 つ選ぶ木の DP | [F.py](ABC394/F.py) |
+| [ABC394 G](ABC394/G.md) | Dense Buildings | 通れる一番高い階を、つなぐ順番の木で調べる | [G.py](ABC394/G.py) |
+| [ABC395 C](ABC395/C.md) | Shortest Duplicate Subarray | 同じ値の、直前との間隔の最小 | [C.py](ABC395/C.py) |
+| [ABC395 D](ABC395/D.md) | Pigeon Swap | 巣に名札を付けて、名札だけを入れかえる | [D.py](ABC395/D.py) |
+| [ABC395 E](ABC395/E.md) | Flip Edge | 辺が逆向きかどうかも、頂点に入れる | [E.py](ABC395/E.py) |
+| [ABC395 F](ABC395/F.md) | Smooth Occlusion | 削った後の上の歯の、上限をなだらかにする | [F.py](ABC395/F.py) |
+| [ABC395 G](ABC395/G.md) | Minimum Steiner Tree 2 | 決まった K 点のシュタイナー木を、先に計算 | [G.py](ABC395/G.py) |
+| [ABC396 C](ABC396/C.md) | Buy Balls | 大きい順に取って、白は黒の数まで | [C.py](ABC396/C.py) |
+| [ABC396 D](ABC396/D.md) | Minimum XOR Path | 10 頂点なので、全部の道を試す | [D.py](ABC396/D.py) |
+| [ABC396 E](ABC396/E.md) | Min of Restricted Sum | つながった部分ごとに、ビットごとに選ぶ | [E.py](ABC396/E.py) |
+| [ABC396 F](ABC396/F.md) | Rotated Inversions | 一番大きい値が 0 にもどるときだけ変わる | [F.py](ABC396/F.py) |
+| [ABC396 G](ABC396/G.md) | Flip Row or Col | 列の反転を決めると、行は小さい方を選ぶだけ | [G.py](ABC396/G.py) |
+| [ABC397 C](ABC397/C.md) | Variety Split Easy | 左から、右からの種類数を先に求める | [C.py](ABC397/C.py) |
+| [ABC397 D](ABC397/D.md) | Cubes | 差を決めると、二次方程式になる | [D.py](ABC397/D.py) |
+| [ABC397 E](ABC397/E.md) | Path Decomposition of a Tree | 下から順に、長さ K の道を切り取る | [E.py](ABC397/E.py) |
+| [ABC397 F](ABC397/F.md) | Variety Split Hard | 2つ目の区切りを動かし、1つ目の区切りの点数を区間に足す | [F.py](ABC397/F.py) |
+| [ABC397 G](ABC397/G.md) | Maximize Distance | 距離を d にするのに必要な辺の数は、最小カット | [G.py](ABC397/G.py) |
+| [ABC398 C](ABC398/C.md) | Uniqueness | 1人だけが持つ数の最大 | [C.py](ABC398/C.py) |
+| [ABC398 D](ABC398/D.md) | Bonfire | 煙ではなく、たき火と人を動かす | [D.py](ABC398/D.py) |
+| [ABC398 E](ABC398/E.md) | Tree Game | 加えられる辺の数は、最初から決まっている | [E.py](ABC398/E.py) |
+| [ABC398 F](ABC398/F.md) | ABCBA | 後ろに付いている、一番長い回文を探す | [F.py](ABC398/F.py) |
+| [ABC398 G](ABC398/G.md) | Not Only Tree Game | 奇数の部分があるかどうかと、偶奇で決まる | [G.py](ABC398/G.py) |
