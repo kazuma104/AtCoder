@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1920 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1960 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -2157,3 +2157,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC454 E](ABC454/E.md) | LRUD Moving | 2行ずつの組に分けて、穴のある組だけ縦にじぐざぐ | [E.py](ABC454/E.py) |
 | [ABC454 F](ABC454/F.md) | Make it Palindrome 2 | 左右の差の階段を、上がるか下がるか選ぶ | [F.py](ABC454/F.py) |
 | [ABC454 G](ABC454/G.md) | Mode in the Subtree | 大きい子の分を残して、小さい方だけを加える | [G.py](ABC454/G.py) |
+| [ABC455 C](ABC455/C.md) | Vanish | 同じ値をまとめて、合計の大きい順に消す | [C.py](ABC455/C.py) |
+| [ABC455 D](ABC455/D.md) | Card Pile Query | 「自分のすぐ下のカード」だけを覚える | [D.py](ABC455/D.py) |
+| [ABC455 E](ABC455/E.md) | Unbalanced ABC Substrings | 等しいものを引き、引きすぎをもどす | [E.py](ABC455/E.py) |
+| [ABC455 F](ABC455/F.md) | Merge Slimes 2 | コストは順番によらない。合計と、2乗の合計 | [F.py](ABC455/F.py) |
+| [ABC455 G](ABC455/G.md) | Balanced Subarrays | ハッシュが同じ2か所を数える。種類の決まった窓に分ける | [G.py](ABC455/G.py) |
+| [ABC456 C](ABC456/C.md) | Not Adjacent | 隣が違う間は、長さが 1 ずつのびる | [C.py](ABC456/C.py) |
+| [ABC456 D](ABC456/D.md) | Not Adjacent 2 | 最後の文字ごとの個数を持つ | [D.py](ABC456/D.py) |
+| [ABC456 E](ABC456/E.md) | Endless Holidays | 行き止まりを取り除いて、残れば無限に続く | [E.py](ABC456/E.py) |
+| [ABC456 F](ABC456/F.md) | Plan Holidays | 長さ K と K + 1 の窓だけを、区切りで分けて計算 | [F.py](ABC456/F.py) |
+| [ABC456 G](ABC456/G.md) | Count Holidays | 長い区間だけを、包除原理の式で計算 | [G.py](ABC456/G.py) |
+| [ABC457 C](ABC457/C.md) | Long Sequence | どの数列の中に入るかを、長さで調べる | [C.py](ABC457/C.py) |
+| [ABC457 D](ABC457/D.md) | Raise Minimum | 最小値を二分探索で決める | [D.py](ABC457/D.py) |
+| [ABC457 E](ABC457/E.md) | Crossing Table Cloth | 左はしが S で一番長い布と、右はしが T で一番長い布 | [E.py](ABC457/E.py) |
+| [ABC457 F](ABC457/F.md) | Second Gap | 後ろから1つずつ加え、上位2つの場所だけを見る | [F.py](ABC457/F.py) |
+| [ABC457 G](ABC457/G.md) | Catch All Apples | 45度回して、最長の減少列 | [G.py](ABC457/G.py) |
+| [ABC458 C](ABC458/C.md) | C Stands for Center | C を真ん中にして、のばせる長さを数える | [C.py](ABC458/C.py) |
+| [ABC458 D](ABC458/D.md) | Chalkboard Median | 小さい半分と大きい半分に分けて持つ | [D.py](ABC458/D.py) |
+| [ABC458 E](ABC458/E.md) | Count 123 | 2 を仕切りにして、間に 1 か 3 を入れる | [E.py](ABC458/E.py) |
+| [ABC458 F](ABC458/F.md) | Critical Misread | 禁止された文字列の、どこまで来ているかを状態にする | [F.py](ABC458/F.py) |
+| [ABC458 G](ABC458/G.md) | Children Yearn for the Evil Kindergarten | 後ろから、「1人増やすのに必要なメダル」の列を持つ | [G.py](ABC458/G.py) |
+| [ABC459 C](ABC459/C.md) | Drop Blocks | 高さが h 以上のマスの個数を持つ | [C.py](ABC459/C.py) |
+| [ABC459 D](ABC459/D.md) | Adjacent Distinct String | 多い文字から、1つおきに置く | [D.py](ABC459/D.py) |
+| [ABC459 E](ABC459/E.md) | Select from Subtrees | 下のリスから順に、残りから選ぶ | [E.py](ABC459/E.py) |
+| [ABC459 F](ABC459/F.md) | -1, +1 | 累積和の、下にふくらんだ包みを作る | [F.py](ABC459/F.py) |
+| [ABC459 G](ABC459/G.md) | Golf 2 | 座標を45度回すと、差の大きい2つの数にできる | [G.py](ABC459/G.py) |
+| [ABC460 C](ABC460/C.md) | Sushi | 小さい順に、使えるものを組にする | [C.py](ABC460/C.py) |
+| [ABC460 D](ABC460/D.md) | Repeatedly Repainting | 境目からの距離の偶奇で決まる | [D.py](ABC460/D.py) |
+| [ABC460 E](ABC460/E.md) | x + y ≡ x + y | y の桁数で分けると、x だけの条件になる | [E.py](ABC460/E.py) |
+| [ABC460 F](ABC460/F.md) | Farthest Pair Query | 直径のはしを、セグメント木で合わせる | [F.py](ABC460/F.py) |
+| [ABC460 G](ABC460/G.md) | Vertex Flip Query | 重い道に分け、同じ色が続く範囲の合計を取る | [G.py](ABC460/G.py) |
+
+## ABC461～470
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC461 C](ABC461/C.md) | Variety | まず M 種類の一番よいもの、残りは高い順 | [C.py](ABC461/C.py) |
+| [ABC461 D](ABC461/D.md) | Count Subgrid Sum = K | 上下の行を決めて、1列の問題にする | [D.py](ABC461/D.py) |
+| [ABC461 E](ABC461/E.md) | E-liter | 行と列の「最後に塗った時刻」をくらべる | [E.py](ABC461/E.py) |
+| [ABC461 F](ABC461/F.md) | Total Product is N | 約数だけを使う、違うものを選ぶナップサック | [F.py](ABC461/F.py) |
+| [ABC461 G](ABC461/G.md) | Graph Problem 2026 | 重みは 0, 半分, 全部だけ。2部グラフのマッチング | [G.py](ABC461/G.py) |
+| [ABC462 C](ABC462/C.md) | Not Covered Points | X の順に見て、Y の最小が変わる回数 | [C.py](ABC462/C.py) |
+| [ABC462 D](ABC462/D.md) | Accomplice | 犯行を始められる時刻ごとに、人数を数える | [D.py](ABC462/D.py) |
+| [ABC462 E](ABC462/E.md) | Alternating Costs | 安い動きだけにするか、むだな動きをしないか | [E.py](ABC462/E.py) |
+| [ABC462 F](ABC462/F.md) | More ABC | 残した文字の連続の長さを、状態に入れる | [F.py](ABC462/F.py) |
+| [ABC462 G](ABC462/G.md) | Completely Wrong | 当たる組の選び方を多項式で掛け、包除原理 | [G.py](ABC462/G.py) |
