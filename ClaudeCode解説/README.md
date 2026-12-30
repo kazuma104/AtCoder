@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1440 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1480 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1627,3 +1627,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC358 E](ABC358/E.md) | Alphabet Tiles | 文字の種類ごとに、置く場所を選ぶ | [E.py](ABC358/E.py) |
 | [ABC358 F](ABC358/F.md) | Easiest Maze | まっすぐな道を、2マスずつのばす | [F.py](ABC358/F.py) |
 | [ABC358 G](ABC358/G.md) | AtCoder Tour | よいマスに着いたら、ずっと動かない | [G.py](ABC358/G.py) |
+| [ABC359 C](ABC359/C.md) | Tile Distance 2 | タイルの左はしにそろえてから数える | [C.py](ABC359/C.py) |
+| [ABC359 D](ABC359/D.md) | Avoid K Palindrome | 最後の K−1 文字だけ覚える | [D.py](ABC359/D.py) |
+| [ABC359 E](ABC359/E.md) | Water Tank | 前にある、もっと高い板まで水がたまる | [E.py](ABC359/E.py) |
+| [ABC359 F](ABC359/F.md) | Tree Degree Optimization | 次数を1つずつ、安い順に増やす | [F.py](ABC359/F.py) |
+| [ABC359 G](ABC359/G.md) | Sum of Tree Distance | 辺ごとに、両側の同じ色の個数を掛ける | [G.py](ABC359/G.py) |
+| [ABC360 C](ABC360/C.md) | Move It | 箱ごとに、一番重い荷物だけ残す | [C.py](ABC360/C.py) |
+| [ABC360 D](ABC360/D.md) | Ghost Ants | 右向きのアリごとに、出会う左向きのアリを数える | [D.py](ABC360/D.py) |
+| [ABC360 E](ABC360/E.md) | Random Swaps of Balls | 「左はしにいる」と「それ以外」の2つだけ | [E.py](ABC360/E.py) |
+| [ABC360 F](ABC360/F.md) | InterSections | l を動かしながら、r ごとの交差の数を持つ | [F.py](ABC360/F.py) |
+| [ABC360 G](ABC360/G.md) | Suitable Edit for LIS | 変える要素の左と右を、大きさ2以上あけてつなぐ | [G.py](ABC360/G.py) |
+
+## ABC361～370
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC361 C](ABC361/C.md) | Make Them Narrow | 残すのは、並べたときに連続する部分 | [C.py](ABC361/C.py) |
+| [ABC361 D](ABC361/D.md) | Go Stone Puzzle | 石の並びを頂点として、幅優先探索 | [D.py](ABC361/D.py) |
+| [ABC361 E](ABC361/E.md) | Tree and Hamilton Path 2 | 全部往復して、一番長い道だけ片道にする | [E.py](ABC361/E.py) |
+| [ABC361 F](ABC361/F.md) | x = a^b | 2乗だけ別に数えて、3乗以上は書き出す | [F.py](ABC361/F.py) |
+| [ABC361 G](ABC361/G.md) | Go Territory | 石のない区間を、1つのかたまりとして UnionFind でつなぐ | [G.py](ABC361/G.py) |
+| [ABC362 C](ABC362/C.md) | Sum = 0 | 全部最小にしてから、足りない分を足す | [C.py](ABC362/C.py) |
+| [ABC362 D](ABC362/D.md) | Shortest Path 3 | 頂点の重みを、入ってくる辺に足す | [D.py](ABC362/D.py) |
+| [ABC362 E](ABC362/E.md) | Count Arithmetic Subsequences | 最後の要素と差と長さで数える | [E.py](ABC362/E.py) |
+| [ABC362 F](ABC362/F.md) | Perfect Matching on a Tree | 重心を通る組を作る | [F.py](ABC362/F.py) |
+| [ABC362 G](ABC362/G.md) | Count Substring Query | 質問の文字列を全部まとめて、S を1回だけ流す | [G.py](ABC362/G.py) |
+| [ABC363 C](ABC363/C.md) | Avoid K Palindrome 2 | 1文字ずつ並べて、回文ができたらやめる | [C.py](ABC363/C.py) |
+| [ABC363 D](ABC363/D.md) | Palindromic Number | 桁数を決めてから、前半を決める | [D.py](ABC363/D.py) |
+| [ABC363 E](ABC363/E.md) | Sinking Land | 沈む年ごとに、マスを入れ物に分ける | [E.py](ABC363/E.py) |
+| [ABC363 F](ABC363/F.md) | Palindromic Expression | 両はしの数を1組決めて、残りを同じ方法で解く | [F.py](ABC363/F.py) |
+| [ABC363 G](ABC363/G.md) | Dynamic Scheduling | 1つ変えるたびに、選んだ仕事を1つだけ入れかえる | [G.py](ABC363/G.py) |
+| [ABC364 C](ABC364/C.md) | Minimum Glutton | 甘さだけ、しょっぱさだけで考える | [C.py](ABC364/C.py) |
+| [ABC364 D](ABC364/D.md) | K-th Nearest | 近い K 個は、並べた列の連続する部分 | [D.py](ABC364/D.py) |
+| [ABC364 E](ABC364/E.md) | Maximum Glutton | 個数と甘さを決めて、しょっぱさを最小にする | [E.py](ABC364/E.py) |
+| [ABC364 F](ABC364/F.md) | Range Connect MST | 隣同士がもうつながっている所を飛ばす | [F.py](ABC364/F.py) |
+| [ABC364 G](ABC364/G.md) | Last Major City | 主要な頂点の集合ごとに、つなぐ最小の重みを求める | [G.py](ABC364/G.py) |
+| [ABC365 C](ABC365/C.md) | Transportation Expenses | 上限を決めれば合計が分かるので、二分探索 | [C.py](ABC365/C.py) |
+| [ABC365 D](ABC365/D.md) | AtCoder Janken 3 | 前の回に出した手ごとに、勝った回数を持つ | [D.py](ABC365/D.py) |
+| [ABC365 E](ABC365/E.md) | Xor Sigma Problem | ビットごとに、累積 XOR の違う組を数える | [E.py](ABC365/E.py) |
+| [ABC365 F](ABC365/F.md) | Takahashi on Grid | 「通れる範囲にしぼって、ずらす」計算を2倍ずつ合成 | [F.py](ABC365/F.py) |
+| [ABC365 G](ABC365/G.md) | AtCoder Office | 記録の多い人は1回で全員分、少ない人は直接くらべる | [G.py](ABC365/G.py) |
+| [ABC366 C](ABC366/C.md) | Balls and Bag Query | 数ごとの個数と、種類の数 | [C.py](ABC366/C.py) |
+| [ABC366 D](ABC366/D.md) | Cuboid Sum Query | 3次元の累積和 | [D.py](ABC366/D.py) |
+| [ABC366 E](ABC366/E.md) | Manhattan Multifocal Ellipse | 縦と横に分けて、合わせて D 以下を数える | [E.py](ABC366/E.py) |
+| [ABC366 F](ABC366/F.md) | Maximum Composition | 使う順番は、くらべる式で決まる | [F.py](ABC366/F.py) |
+| [ABC366 G](ABC366/G.md) | XOR Neighbors | 連立方程式の答えの組を、ビットごとに割り当てる | [G.py](ABC366/G.py) |
