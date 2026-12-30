@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1320 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1360 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1497,3 +1497,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC334 E](ABC334/E.md) | Christmas Color Grid 1 | 塗ったマスのまわりに、いくつのかたまりがあるか | [E.py](ABC334/E.py) |
 | [ABC334 F](ABC334/F.md) | Christmas Present 2 | 直前にもどった場所を、範囲の最小値で選ぶ | [F.py](ABC334/F.py) |
 | [ABC334 G](ABC334/G.md) | Christmas Color Grid 2 | 取り除くと、いくつに分かれるか（関節点） | [G.py](ABC334/G.py) |
+| [ABC335 C](ABC335/C.md) | Loong Tracking | 頭の移動の記録だけを残す | [C.py](ABC335/C.py) |
+| [ABC335 D](ABC335/D.md) | Loong and Takahashi | 外側からうずまきに進む | [D.py](ABC335/D.py) |
+| [ABC335 E](ABC335/E.md) | Non-Decreasing Colorful Path | 小さい値の頂点から順に、種類数を広げる | [E.py](ABC335/E.py) |
+| [ABC335 F](ABC335/F.md) | Hop Sugoroku | 同じ道筋の合計を使い回す | [F.py](ABC335/F.py) |
+| [ABC335 G](ABC335/G.md) | Discrete Logarithm Problems | 位数（元にもどるまでの回数）で判定する | [G.py](ABC335/G.py) |
+| [ABC336 C](ABC336/C.md) | Even Digits | 5進法で書いて、2倍する | [C.py](ABC336/C.py) |
+| [ABC336 D](ABC336/D.md) | Pyramid | 左からの山と、右からの山の小さい方 | [D.py](ABC336/D.py) |
+| [ABC336 E](ABC336/E.md) | Digit Sum Divisible | 桁の合計を先に決める桁 DP | [E.py](ABC336/E.py) |
+| [ABC336 F](ABC336/F.md) | Rotation Puzzle | 始まりと終わりの両方から10回ずつ | [F.py](ABC336/F.py) |
+| [ABC336 G](ABC336/G.md) | 16 Integers | 一筆書きの個数を数える（BEST の定理） | [G.py](ABC336/G.py) |
+| [ABC337 C](ABC337/C.md) | Lining Up 2 | 「自分の後ろの人」の表を作る | [C.py](ABC337/C.py) |
+| [ABC337 D](ABC337/D.md) | Cheating Gomoku Narabe | 長さ K の窓の中の、x と . を数える | [D.py](ABC337/D.py) |
+| [ABC337 E](ABC337/E.md) | Bad Juice | ジュースの番号を2進法で書く | [E.py](ABC337/E.py) |
+| [ABC337 F](ABC337/F.md) | Usual Color Ball Problems | 列を2回つなげ、K 個ずつの「箱の始まり」に注目する | [F.py](ABC337/F.py) |
+| [ABC337 G](ABC337/G.md) | Tree Inversion | 部分木の中の個数を、根を動かして足す | [G.py](ABC337/G.py) |
+| [ABC338 C](ABC338/C.md) | Leftover Recipes | 料理 A の人数を全部試す | [C.py](ABC338/C.py) |
+| [ABC338 D](ABC338/D.md) | Island Tour | 橋ごとの「封鎖したときの長さ」を差分で足す | [D.py](ABC338/D.py) |
+| [ABC338 E](ABC338/E.md) | Chords | かっこの対応と同じ | [E.py](ABC338/E.py) |
+| [ABC338 F](ABC338/F.md) | Negative Traveling Salesman | 全部の頂点間の最短距離 + 巡回セールスマン | [F.py](ABC338/F.py) |
+| [ABC338 G](ABC338/G.md) | evall | 始まりの場所をまとめて、左から計算する | [G.py](ABC338/G.py) |
+| [ABC339 C](ABC339/C.md) | Perfect Bus | 一番少ないときに 0 人にする | [C.py](ABC339/C.py) |
+| [ABC339 D](ABC339/D.md) | Synchronized Players | 2人の位置の組を状態にする | [D.py](ABC339/D.py) |
+| [ABC339 E](ABC339/E.md) | Smooth Subsequence | 値を番号にした DP を、区間最大で更新する | [E.py](ABC339/E.py) |
+| [ABC339 F](ABC339/F.md) | Product Equality | 大きな数は、余りでくらべる | [F.py](ABC339/F.py) |
+| [ABC339 G](ABC339/G.md) | Smaller Sum | 値の順に並べた表を、段ごとに持つ | [G.py](ABC339/G.py) |
+| [ABC340 C](ABC340/C.md) | Divide and Divide | 出てくる数は、とても少ない | [C.py](ABC340/C.py) |
+| [ABC340 D](ABC340/D.md) | Super Takahashi Bros. | ステージを頂点、クリアを辺とする最短距離 | [D.py](ABC340/D.py) |
+| [ABC340 E](ABC340/E.md) | Mancala 2 | 何周分かを全体に、余りを範囲に足す | [E.py](ABC340/E.py) |
+| [ABC340 F](ABC340/F.md) | S = 1 | 面積の式と、拡張ユークリッドの互除法 | [F.py](ABC340/F.py) |
+| [ABC340 G](ABC340/G.md) | Leaf Color | 色ごとに、関係する頂点だけの木を作る | [G.py](ABC340/G.py) |
+
+## ABC341～350
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC341 C](ABC341/C.md) | Takahashi Gets Lost | スタートのマスを全部試す | [C.py](ABC341/C.py) |
+| [ABC341 D](ABC341/D.md) | Only one of two | X 以下の個数を数えて、二分探索 | [D.py](ABC341/D.py) |
+| [ABC341 E](ABC341/E.md) | Alternating String | 「隣と同じか」だけを見る | [E.py](ABC341/E.py) |
+| [ABC341 F](ABC341/F.md) | Breakdown | 軽い頂点から順に、ナップサック | [F.py](ABC341/F.py) |
+| [ABC341 G](ABC341/G.md) | Highest Ratio | 累積和の点の、上側の凸包 | [G.py](ABC341/G.py) |
+| [ABC342 C](ABC342/C.md) | Many Replacement | 26文字の行き先だけを更新する | [C.py](ABC342/C.py) |
+| [ABC342 D](ABC342/D.md) | Square Pair | 平方数の部分を取り除いて、同じものを数える | [D.py](ABC342/D.py) |
+| [ABC342 E](ABC342/E.md) | Last Train | 終点から逆向きに、遅く出発できる順に | [E.py](ABC342/E.py) |
+| [ABC342 F](ABC342/F.md) | Black Jack | ディーラーの確率を先に求め、x の大きい方から決める | [F.py](ABC342/F.py) |
+| [ABC342 G](ABC342/G.md) | Retroactive Range Chmax | 区間に「取り消せるヒープ」を持たせる | [G.py](ABC342/G.py) |
