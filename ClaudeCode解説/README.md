@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1280 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1320 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1452,3 +1452,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC326 E](ABC326/E.md) | Revenge of "The Salary of AtCoder Inc." | その目に着く確率を求める | [E.py](ABC326/E.py) |
 | [ABC326 F](ABC326/F.md) | Robot Rotation | 縦と横に分けて、それぞれ半分全列挙 | [F.py](ABC326/F.py) |
 | [ABC326 G](ABC326/G.md) | Unlock Achievement | 「あきらめる報酬」と「払うコスト」の最小カット | [G.py](ABC326/G.py) |
+| [ABC327 C](ABC327/C.md) | Number Place | 行・列・3×3 を集合で調べる | [C.py](ABC327/C.py) |
+| [ABC327 D](ABC327/D.md) | Good Tuple Problem | 2色で塗り分けられるか | [D.py](ABC327/D.py) |
+| [ABC327 E](ABC327/E.md) | Maximize Rating | 選んだ個数ごとに、分子を最大にする | [E.py](ABC327/E.py) |
+| [ABC327 F](ABC327/F.md) | Apples | りんごを、カゴの左端の範囲に置きかえる | [F.py](ABC327/F.py) |
+| [ABC327 G](ABC327/G.md) | Many Good Tuple Problems | 二部グラフを、辺の数ごとに数える | [G.py](ABC327/G.py) |
+| [ABC328 C](ABC328/C.md) | Consecutive | 隣と同じ場所の累積和 | [C.py](ABC328/C.py) |
+| [ABC328 D](ABC328/D.md) | Take ABC | 積みながら、最後の3文字を見る | [D.py](ABC328/D.py) |
+| [ABC328 E](ABC328/E.md) | Modulo MST | 全域木を全部試す | [E.py](ABC328/E.py) |
+| [ABC328 F](ABC328/F.md) | Good Set Query | 差の情報を持つ UnionFind | [F.py](ABC328/F.py) |
+| [ABC328 G](ABC328/G.md) | Cut and Reorder | A のどの部分を使ったかを、ビットで持つ | [G.py](ABC328/G.py) |
+| [ABC329 C](ABC329/C.md) | Count xxx | 文字ごとに、一番長い続きを調べる | [C.py](ABC329/C.py) |
+| [ABC329 D](ABC329/D.md) | Election Quick Report | 今の当選者と、1票増えた人だけをくらべる | [D.py](ABC329/D.py) |
+| [ABC329 E](ABC329/E.md) | Stamp | 最後に押したスタンプから、はがしていく | [E.py](ABC329/E.py) |
+| [ABC329 F](ABC329/F.md) | Colored Ball | 少ない方を多い方に移して、箱を入れかえる | [F.py](ABC329/F.py) |
+| [ABC329 G](ABC329/G.md) | Delivery on Tree | カゴの空きを番号にした木 DP | [G.py](ABC329/G.py) |
+| [ABC330 C](ABC330/C.md) | Minimize Abs 2 | x を決めれば、y はほぼ決まる | [C.py](ABC330/C.py) |
+| [ABC330 D](ABC330/D.md) | Counting Ls | 角のマスを決めて、行と列の個数を掛ける | [D.py](ABC330/D.py) |
+| [ABC330 E](ABC330/E.md) | Mex and Update | 使われていない数を、ヒープに入れておく | [E.py](ABC330/E.py) |
+| [ABC330 F](ABC330/F.md) | Minimize Bounding  Square | 縦と横は別々。外側から2つずつ組にする | [F.py](ABC330/F.py) |
+| [ABC330 G](ABC330/G.md) | Inversion Squared | 転倒数を3つに分けて、期待値で計算する | [G.py](ABC330/G.py) |
+
+## ABC331～340
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC331 C](ABC331/C.md) | Sum of Numbers Greater Than Me | 値ごとの合計を、大きい方から足す | [C.py](ABC331/C.py) |
+| [ABC331 D](ABC331/D.md) | Tile Pattern | 繰り返しの模様の累積和 | [D.py](ABC331/D.py) |
+| [ABC331 E](ABC331/E.md) | Set Meal | 主菜ごとに、高い副菜から順に見る | [E.py](ABC331/E.py) |
+| [ABC331 F](ABC331/F.md) | Palindrome Query | 前向きと後ろ向きのハッシュをくらべる | [F.py](ABC331/F.py) |
+| [ABC331 G](ABC331/G.md) | Collect Them All | 「全部そろう」を「どれか出る」に直す | [G.py](ABC331/G.py) |
+| [ABC332 C](ABC332/C.md) | T-shirts | 洗濯の日ごとに、足りる枚数を数える | [C.py](ABC332/C.py) |
+| [ABC332 D](ABC332/D.md) | Swapping Puzzle | 行と列の並べ方を全部試す | [D.py](ABC332/D.py) |
+| [ABC332 E](ABC332/E.md) | Lucky bag | 袋を1つずつ、部分集合で埋める | [E.py](ABC332/E.py) |
+| [ABC332 F](ABC332/F.md) | Random Update Query | 「掛けて足す」を区間に行う | [F.py](ABC332/F.py) |
+| [ABC332 G](ABC332/G.md) | Not Too Many Balls | 最小カットは、番号の合計だけで決まる | [G.py](ABC332/G.py) |
+| [ABC333 C](ABC333/C.md) | Repunit Trio | 1だけの数を3つ足したものを全部作る | [C.py](ABC333/C.py) |
+| [ABC333 D](ABC333/D.md) | Erase Leaves | 一番大きい部分木だけを残す | [D.py](ABC333/D.py) |
+| [ABC333 E](ABC333/E.md) | Takahashi Quest | 後ろから見て、必要なポーションだけ拾う | [E.py](ABC333/E.py) |
+| [ABC333 F](ABC333/F.md) | Bomb Game 2 | 1周分の式を、代入して解く | [F.py](ABC333/F.py) |
+| [ABC333 G](ABC333/G.md) | Nearest Fraction | 両側から分数ではさんでいく | [G.py](ABC333/G.py) |
+| [ABC334 C](ABC334/C.md) | Socks 2 | 残った1枚ずつを、隣同士で組にする | [C.py](ABC334/C.py) |
+| [ABC334 D](ABC334/D.md) | Reindeer and Sleigh | 必要な数の少ないソリから引く | [D.py](ABC334/D.py) |
+| [ABC334 E](ABC334/E.md) | Christmas Color Grid 1 | 塗ったマスのまわりに、いくつのかたまりがあるか | [E.py](ABC334/E.py) |
+| [ABC334 F](ABC334/F.md) | Christmas Present 2 | 直前にもどった場所を、範囲の最小値で選ぶ | [F.py](ABC334/F.py) |
+| [ABC334 G](ABC334/G.md) | Christmas Color Grid 2 | 取り除くと、いくつに分かれるか（関節点） | [G.py](ABC334/G.py) |
