@@ -39,10 +39,10 @@ abbaaca
 
 出力
 ```text
-2
+3
 ```
 
-"abba" と "aca" です（"bb" は "abba" に含まれる）。
+"aa"、"bb"、"aca" です。"abba" を選ぶと "bb" が選べなくなります。
 
 ## コード
 

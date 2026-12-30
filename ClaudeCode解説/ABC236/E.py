@@ -9,7 +9,7 @@ def main():
         return max(take, skip)
 
     ok, ng = 0.0, 10.0**9 + 1
-    for _ in range(45):
+    for _ in range(60):
         x = (ok + ng) / 2
         if best([a - x for a in A]) >= 0:
             ok = x

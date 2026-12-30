@@ -32,7 +32,7 @@ N 枚のカードから、隣り合う2枚の少なくとも片方は選ぶよ�
 新しい skip = take
 ```
 
-平均は小数で40回ほど、中央値は A の値の中から二分探索します。
+平均は小数で60回、中央値は A の値の中から二分探索します。
 
 ## 小さい例で確認
 
@@ -64,7 +64,7 @@ def main():
         return max(take, skip)
 
     ok, ng = 0.0, 10.0**9 + 1
-    for _ in range(45):
+    for _ in range(60):
         x = (ok + ng) / 2
         if best([a - x for a in A]) >= 0:
             ok = x

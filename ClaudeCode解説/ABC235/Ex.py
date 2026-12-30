@@ -22,21 +22,26 @@ def main():
     def multiply(f, g):
         if len(f) < len(g):
             f, g = g, f
-        if len(g) <= 16:  # 短いときは、そのまま計算
+        if len(f) <= 40:  # どちらも短いときは、そのまま計算
             h = [0] * (len(f) + len(g) - 1)
             for j, y in enumerate(g):
                 for i, x in enumerate(f):
-                    h[i + j] += x * y
+                    h[i + j] += int(x) * int(y)
             return [x % MOD for x in h[:K + 1]]
-        f = np.array(f, dtype=np.int64)
-        g = np.array(g, dtype=np.int64)
+        f = np.asarray(f, dtype=np.int64)
+        if len(g) <= 16:  # 片方が短いときは、ずらして足す
+            h = np.zeros(len(f) + len(g) - 1, dtype=np.int64)
+            for j, y in enumerate(g):
+                h[j:j + len(f)] += f * int(y) % MOD
+            return h[:K + 1] % MOD
+        g = np.asarray(g, dtype=np.int64)
         # 桁あふれしないように、15 ビットずつに分ける
         f1, f0, g1, g0 = f >> 15, f & 32767, g >> 15, g & 32767
         high = np.convolve(f1, g1) % MOD
         middle = (np.convolve(f1, g0) + np.convolve(f0, g1)) % MOD
         low = np.convolve(f0, g0)
         h = (high * pow(2, 30, MOD) + middle * 32768 + low) % MOD
-        return h[:K + 1].tolist()
+        return h[:K + 1]
 
     for _, group in groupby(edges, key=lambda e: e[0]):
         roots = []
@@ -61,7 +66,7 @@ def main():
     for v in range(1, N + 1):
         if parent[v] == v:
             result = multiply(result, dp[v])
-    print(sum(result[:K + 1]) % MOD)
+    print(int(sum(result[:K + 1])) % MOD)
 
 
 main()
