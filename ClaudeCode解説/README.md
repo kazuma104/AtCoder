@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1174 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1210 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1336,3 +1336,44 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC306 Ex](ABC306/Ex.md) | Balance Scale | 一番軽いグループを取り除いていく | [Ex.py](ABC306/Ex.py) |
 | [ABC306 F](ABC306/F.md) | Merge Sets | 自分の中の順位と、相手の中の順位に分ける | [F.py](ABC306/F.py) |
 | [ABC306 G](ABC306/G.md) | Return to 1 | 輪の長さの最大公約数を調べる | [G.py](ABC306/G.py) |
+| [ABC307 C](ABC307/C.md) | Ideal Sheet | 2枚のシートをずらして全部試す | [C.py](ABC307/C.py) |
+| [ABC307 D](ABC307/D.md) | Mismatched Parentheses | スタックで、開きかっこの場所を覚える | [D.py](ABC307/D.py) |
+| [ABC307 E](ABC307/E.md) | Distinct Adjacent | 1周して、最初の人と同じかどうか | [E.py](ABC307/E.py) |
+| [ABC307 Ex](ABC307/Ex.md) | Marquee | 「違いの2乗」の合計を FFT で求める | [Ex.py](ABC307/Ex.py) |
+| [ABC307 F](ABC307/F.md) | Virus 2 | 1日ごとに、その日の距離で広げる | [F.py](ABC307/F.py) |
+| [ABC307 G](ABC307/G.md) | Approximate Equalization | 大きい方の値を何個使ったか | [G.py](ABC307/G.py) |
+| [ABC308 C](ABC308/C.md) | Standings | 分数の大小を整数でくらべる | [C.py](ABC308/C.py) |
+| [ABC308 D](ABC308/D.md) | Snuke Maze | 次の文字のマスにだけ進む | [D.py](ABC308/D.py) |
+| [ABC308 E](ABC308/E.md) | MEX | 真ん中の E を決めて数える | [E.py](ABC308/E.py) |
+| [ABC308 Ex](ABC308/Ex.md) | Make Q | 頂点を1つ除いた最短距離を、分割して求める | [Ex.py](ABC308/Ex.py) |
+| [ABC308 F](ABC308/F.md) | Vouchers | 安い商品から順に、使えるクーポンの中で一番お得なものを使う | [F.py](ABC308/F.py) |
+| [ABC308 G](ABC308/G.md) | Minimum Xor Pair Query | XOR の最小は、並べたときの隣同士 | [G.py](ABC308/G.py) |
+| [ABC309 C](ABC309/C.md) | Medicine | 薬が減る日だけを調べる | [C.py](ABC309/C.py) |
+| [ABC309 D](ABC309/D.md) | Add One Edge | それぞれの側で一番遠い頂点をつなぐ | [D.py](ABC309/D.py) |
+| [ABC309 E](ABC309/E.md) | Family and Insurance | 保険の残りの代数を、子に伝える | [E.py](ABC309/E.py) |
+| [ABC309 Ex](ABC309/Ex.md) | Simple Path Counting Problem | 壁を鏡に見立てて、輪の上の計算にする | [Ex.py](ABC309/Ex.py) |
+| [ABC309 F](ABC309/F.md) | Box in Box | 3辺を並べ替えて、1つずつ条件を減らす | [F.py](ABC309/F.py) |
+| [ABC309 G](ABC309/G.md) | Ban Permutation | だめな場所に置いたものを、足し引きして数える | [G.py](ABC309/G.py) |
+| [ABC310 C](ABC310/C.md) | Reversible | 逆さまと小さい方にそろえる | [C.py](ABC310/C.py) |
+| [ABC310 D](ABC310/D.md) | Peaceful Teams | 1人ずつ、入るチームを決める | [D.py](ABC310/D.py) |
+| [ABC310 E](ABC310/E.md) | NAND repeatedly | 終わりの場所を決めて、0 と 1 の個数を持つ | [E.py](ABC310/E.py) |
+| [ABC310 Ex](ABC310/Ex.md) | Negative Cost | 魔力の合計が 0 以下なら、順番は並べ替えられる | [Ex.py](ABC310/Ex.py) |
+| [ABC310 F](ABC310/F.md) | Make 10 Again | 作れる和の集合を状態にする | [F.py](ABC310/F.py) |
+| [ABC310 G](ABC310/G.md) | Takahashi And Pass-The-Ball Game | 移動の回数を2倍ずつ増やす | [G.py](ABC310/G.py) |
+
+## ABC311～320
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC311 C](ABC311/C.md) | Find it! | N 回進めば、必ず輪の中にいる | [C.py](ABC311/C.py) |
+| [ABC311 D](ABC311/D.md) | Grid Ice Floor | 止まれるマスを頂点と見る | [D.py](ABC311/D.py) |
+| [ABC311 E](ABC311/E.md) | Defect-free Squares | 右下の角ごとに、一番大きい正方形を求める | [E.py](ABC311/E.py) |
+| [ABC311 Ex](ABC311/Ex.md) | Many Illumination Plans | 重い子から先に計算して、使い回す | [Ex.py](ABC311/Ex.py) |
+| [ABC311 F](ABC311/F.md) | Yet Another Grid Task | 列ごとの高さに直す | [F.py](ABC311/F.py) |
+| [ABC311 G](ABC311/G.md) | One More Grid Task | 行の範囲を決めて、列ごとの最小をまとめる | [G.py](ABC311/G.py) |
+| [ABC312 C](ABC312/C.md) | Invisible Hand | 変わる値段だけを試す | [C.py](ABC312/C.py) |
+| [ABC312 D](ABC312/D.md) | Count Bracket Sequences | 開いているかっこの数を状態にする | [D.py](ABC312/D.py) |
+| [ABC312 E](ABC312/E.md) | Tangency of Cuboids | 小さいマスに番号を書いて、隣をくらべる | [E.py](ABC312/E.py) |
+| [ABC312 Ex](ABC312/Ex.md) | snukesnuke | もとになる短い文字列ごとに、使った回数を覚える | [Ex.py](ABC312/Ex.py) |
+| [ABC312 F](ABC312/F.md) | Cans and Openers | 缶切りは、なくなったときだけ取る | [F.py](ABC312/F.py) |
+| [ABC312 G](ABC312/G.md) | Avoid Straight Line | 一直線に並ぶ3つを引く | [G.py](ABC312/G.py) |
