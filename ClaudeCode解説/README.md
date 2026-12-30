@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1240 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1280 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1407,3 +1407,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC318 Ex](ABC318/Ex.md) | Count Strong Test Cases | 間違いの条件を、輪ごとの確率に直す | [Ex.py](ABC318/Ex.py) |
 | [ABC318 F](ABC318/F.md) | Octopus | 条件が変わる場所だけを調べる | [F.py](ABC318/F.py) |
 | [ABC318 G](ABC318/G.md) | Typical Path Problem | B から見て、A と C の共通の関所があるか | [G.py](ABC318/G.py) |
+| [ABC319 C](ABC319/C.md) | False Hope | マスを見る順番を全部試す | [C.py](ABC319/C.py) |
+| [ABC319 D](ABC319/D.md) | Minimum Width | 横幅を決めれば、行数が分かる | [D.py](ABC319/D.py) |
+| [ABC319 E](ABC319/E.md) | Bus Stops | 840 で割った余りごとに計算しておく | [E.py](ABC319/E.py) |
+| [ABC319 F](ABC319/F.md) | Fighter Takahashi | 飲んだ薬の集合ごとに、一番強い状態を持つ | [F.py](ABC319/F.py) |
+| [ABC319 G](ABC319/G.md) | Counting Shortest Paths | 引き算で、消されていない辺を数える | [G.py](ABC319/G.py) |
+| [ABC320 C](ABC320/C.md) | Slot Strategy 2 (Easy) | 止める順番と数字を全部試す | [C.py](ABC320/C.py) |
+| [ABC320 D](ABC320/D.md) | Relative Position | 分かった人から、位置を広げる | [D.py](ABC320/D.py) |
+| [ABC320 E](ABC320/E.md) | Somen Nagashi | 列にいる人と、もどってくる人の2つのヒープ | [E.py](ABC320/E.py) |
+| [ABC320 F](ABC320/F.md) | Fuel Round Trip | 行きと帰りの燃料を、同時に持つ | [F.py](ABC320/F.py) |
+| [ABC320 G](ABC320/G.md) | Slot Strategy 2 (Hard) | 早い時刻から順に、マッチングを広げる | [G.py](ABC320/G.py) |
+
+## ABC321～330
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC321 C](ABC321/C.md) | 321-like Searcher | 数字の集合を選べば、数が1つ決まる | [C.py](ABC321/C.py) |
+| [ABC321 D](ABC321/D.md) | Set Menu | 合計が P 以下の相手だけ、そのまま足す | [D.py](ABC321/D.py) |
+| [ABC321 E](ABC321/E.md) | Complete Binary Tree | 上に登ってから、もう一方の子へ下りる | [E.py](ABC321/E.py) |
+| [ABC321 F](ABC321/F.md) | #(subset sum = K) with Add and Erase | 加えたボールの計算を、逆にたどって取り消す | [F.py](ABC321/F.py) |
+| [ABC321 G](ABC321/G.md) | Electric Circuit | 連結成分ごとに、できる確率を足す | [G.py](ABC321/G.py) |
+| [ABC322 C](ABC322/C.md) | Festival | 後ろから、花火の日を覚えて進む | [C.py](ABC322/C.py) |
+| [ABC322 D](ABC322/D.md) | Polyomino | 置き方を全部、16ビットで表す | [D.py](ABC322/D.py) |
+| [ABC322 E](ABC322/E.md) | Product Development | パラメーターの値の組を状態にする | [E.py](ABC322/E.py) |
+| [ABC322 F](ABC322/F.md) | Vacation Query | 0 と 1 の情報を両方持って、入れかえる | [F.py](ABC322/F.py) |
+| [ABC322 G](ABC322/G.md) | Two Kinds of Base | 大きい桁から決めると、答えは1つだけ | [G.py](ABC322/G.py) |
+| [ABC323 C](ABC323/C.md) | World Tour Finals | 点数の高い問題から解く | [C.py](ABC323/C.py) |
+| [ABC323 D](ABC323/D.md) | Merge Slimes | 合体は、2進数のくり上がり | [D.py](ABC323/D.py) |
+| [ABC323 E](ABC323/E.md) | Playlist | 曲が始まる時刻の確率を求める | [E.py](ABC323/E.py) |
+| [ABC323 F](ABC323/F.md) | Push and Carry | 縦と横の、どちらを先に押すか | [F.py](ABC323/F.py) |
+| [ABC323 G](ABC323/G.md) | Inversion of Tree | 行列木定理と、固有多項式 | [G.py](ABC323/G.py) |
+| [ABC324 C](ABC324/C.md) | Error Correction | 前から同じ長さと、後ろから同じ長さ | [C.py](ABC324/C.py) |
+| [ABC324 D](ABC324/D.md) | Square Permutation | 平方数の方を全部調べる | [D.py](ABC324/D.py) |
+| [ABC324 E](ABC324/E.md) | Joint Two Strings | 前から合う長さと、後ろから合う長さ | [E.py](ABC324/E.py) |
+| [ABC324 F](ABC324/F.md) | Beautiful Path | 今の比より良い道があるかを、繰り返し調べる | [F.py](ABC324/F.py) |
+| [ABC324 G](ABC324/G.md) | Generate Arrays | 小さい方だけを動かす | [G.py](ABC324/G.py) |
+| [ABC325 C](ABC325/C.md) | Sensors | つながったセンサーをまとめて消していく | [C.py](ABC325/C.py) |
+| [ABC325 D](ABC325/D.md) | Printing Machine | 早く出てしまう商品から印字する | [D.py](ABC325/D.py) |
+| [ABC325 E](ABC325/E.md) | Our clients, please wait a moment | 車の最短と、電車の最短を足す | [E.py](ABC325/E.py) |
+| [ABC325 F](ABC325/F.md) | Sensor Optimization Dilemma | センサー1の個数ごとに、センサー2の最小の個数を持つ | [F.py](ABC325/F.py) |
+| [ABC325 G](ABC325/G.md) | offence | 区間ごとに、最小の長さを求める | [G.py](ABC325/G.py) |
+| [ABC326 C](ABC326/C.md) | Peak | 左端をプレゼントに合わせる | [C.py](ABC326/C.py) |
+| [ABC326 D](ABC326/D.md) | ABC Puzzle | 1行ずつ、置き方を試す | [D.py](ABC326/D.py) |
+| [ABC326 E](ABC326/E.md) | Revenge of "The Salary of AtCoder Inc." | その目に着く確率を求める | [E.py](ABC326/E.py) |
+| [ABC326 F](ABC326/F.md) | Robot Rotation | 縦と横に分けて、それぞれ半分全列挙 | [F.py](ABC326/F.py) |
+| [ABC326 G](ABC326/G.md) | Unlock Achievement | 「あきらめる報酬」と「払うコスト」の最小カット | [G.py](ABC326/G.py) |
