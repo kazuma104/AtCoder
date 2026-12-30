@@ -18,6 +18,10 @@
 [ABC156](https://atcoder.jp/contests/abc156)
 * [三井住友信託銀行プログラミングコンテスト2019](https://atcoder.jp/contests/sumitrust2019)
 
+### 解説
+ABC171～179のD・E問題を，Claude Codeが解いて解説したもの．  
+* [Claude Codeによる解説](./ClaudeCode解説/README.md)
+
 ## AtCoder Regular Contest (ARC)
 競技プログラミング中級者/上級者向けのコンテスト．  
 必ずしもARCと書かれているものだけが，Regularではない．  
