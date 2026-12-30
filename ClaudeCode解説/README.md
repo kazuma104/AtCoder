@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 886 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 922 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1023,3 +1023,44 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC258 Ex](ABC258/Ex.md) | Odd Steps | 偶奇で分けた合計を、行列で速く進める | [Ex.py](ABC258/Ex.py) |
 | [ABC258 F](ABC258/F.md) | Main Street | 大通りまでの出口を4つずつ試す | [F.py](ABC258/F.py) |
 | [ABC258 G](ABC258/G.md) | Triangle | 行列の掛け算で三角形を数える | [G.py](ABC258/G.py) |
+| [ABC259 C](ABC259/C.md) | XX to XXX | 同じ文字が続く長さにまとめる | [C.py](ABC259/C.py) |
+| [ABC259 D](ABC259/D.md) | Circumferences | 円を頂点、触れ合いを辺にする | [D.py](ABC259/D.py) |
+| [ABC259 E](ABC259/E.md) | LCM on Whiteboard | その数だけが持つ一番大きい指数 | [E.py](ABC259/E.py) |
+| [ABC259 Ex](ABC259/Ex.md) | Yet Another Path Counting | 個数が少ない数と多い数で、数え方を変える | [Ex.py](ABC259/Ex.py) |
+| [ABC259 F](ABC259/F.md) | Select Edges | 子への辺を、得な順に選ぶ | [F.py](ABC259/F.py) |
+| [ABC259 G](ABC259/G.md) | Grid Card Game | 両方選ぶと引かれる → 最小カット | [G.py](ABC259/G.py) |
+| [ABC260 C](ABC260/C.md) | Changing Jewels | 同じ変換をレベルごとに繰り返す | [C.py](ABC260/C.py) |
+| [ABC260 D](ABC260/D.md) | Draw Your Cards | 山の一番上の数を、小さい順に持つ | [D.py](ABC260/D.py) |
+| [ABC260 E](ABC260/E.md) | At Least One | 左端ごとに、必要な右端を求める | [E.py](ABC260/E.py) |
+| [ABC260 Ex](ABC260/Ex.md) | Colorfulness | 色の塊を数えて、指数関数の形で足す | [Ex.py](ABC260/Ex.py) |
+| [ABC260 F](ABC260/F.md) | Find 4-cycle | 鳩の巣原理で、途中で必ず見つかる | [F.py](ABC260/F.py) |
+| [ABC260 G](ABC260/G.md) | Scalene Triangle Area | 三角形のいもす法 | [G.py](ABC260/G.py) |
+
+## ABC261～270
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC261 C](ABC261/C.md) | NewFolder(1) | 出てきた回数を辞書で数える | [C.py](ABC261/C.py) |
+| [ABC261 D](ABC261/D.md) | Flipping and Bonus | カウンタの数を状態にする | [D.py](ABC261/D.py) |
+| [ABC261 E](ABC261/E.md) | Many Operations | 全部0のときと全部1のときを持つ | [E.py](ABC261/E.py) |
+| [ABC261 Ex](ABC261/Ex.md) | Game on Graph | 終わりから逆向きのダイクストラ | [Ex.py](ABC261/Ex.py) |
+| [ABC261 F](ABC261/F.md) | Sorting Color Balls | 全体の転倒数 − 同じ色の転倒数 | [F.py](ABC261/F.py) |
+| [ABC261 G](ABC261/G.md) | Replace | 1文字が区間になる最小の費用 | [G.py](ABC261/G.py) |
+| [ABC262 C](ABC262/C.md) | Min Max Pair | 2つの場合に分ける | [C.py](ABC262/C.py) |
+| [ABC262 D](ABC262/D.md) | I Hate Non-integer Number | 選ぶ個数を先に決める | [D.py](ABC262/D.py) |
+| [ABC262 E](ABC262/E.md) | Red and Blue Graph | 次数の合計の偶奇を見る | [E.py](ABC262/E.py) |
+| [ABC262 Ex](ABC262/Ex.md) | Max Limited Sequence | 上限が同じ場所だけを集めて数える | [Ex.py](ABC262/Ex.py) |
+| [ABC262 F](ABC262/F.md) | Erase and Rotate | 回す場合と回さない場合をくらべる | [F.py](ABC262/F.py) |
+| [ABC262 G](ABC262/G.md) | LIS with Stack | 値の範囲も持つ区間DP | [G.py](ABC262/G.py) |
+| [ABC263 C](ABC263/C.md) | Monotonically Increasing | 組み合わせを順番に作る | [C.py](ABC263/C.py) |
+| [ABC263 D](ABC263/D.md) | Left Right Operation | 左から、右からの最小を合わせる | [D.py](ABC263/D.py) |
+| [ABC263 E](ABC263/E.md) | Sugoroku 3 | 自分にもどる分を移項する | [E.py](ABC263/E.py) |
+| [ABC263 Ex](ABC263/Ex.md) | Intersection 2 | 円の中で交わる弦を数える | [Ex.py](ABC263/Ex.py) |
+| [ABC263 F](ABC263/F.md) | Tournament | 勝ち残る人が何回勝つかを状態にする | [F.py](ABC263/F.py) |
+| [ABC263 G](ABC263/G.md) | Erasing Prime Pairs | 1をできるだけ使わない最大流 | [G.py](ABC263/G.py) |
+| [ABC264 C](ABC264/C.md) | Matrix Reducing | 残す行と列を全部試す | [C.py](ABC264/C.py) |
+| [ABC264 D](ABC264/D.md) | "redocta".swap(i,i+1) | 隣の入れかえの回数は転倒数 | [D.py](ABC264/D.py) |
+| [ABC264 E](ABC264/E.md) | Blackout 2 | 逆から見ると、つなぐだけ | [E.py](ABC264/E.py) |
+| [ABC264 Ex](ABC264/Ex.md) | Perfect Binary Tree | 新しい葉から、上へ上へと更新する | [Ex.py](ABC264/Ex.py) |
+| [ABC264 F](ABC264/F.md) | Monochromatic Path | 行と列を反転したかを状態にする | [F.py](ABC264/F.py) |
+| [ABC264 G](ABC264/G.md) | String Fair | 最後の2文字を頂点にした最長の道 | [G.py](ABC264/G.py) |
