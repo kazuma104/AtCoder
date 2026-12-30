@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1138 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1174 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1295,3 +1295,44 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC300 Ex](ABC300/Ex.md) | Fibonacci: Revisited | 偶数番目と奇数番目に分けながら、半分にしていく | [Ex.py](ABC300/Ex.py) |
 | [ABC300 F](ABC300/F.md) | More Holidays | 始まりは最初の1回分だけでよい | [F.py](ABC300/F.py) |
 | [ABC300 G](ABC300/G.md) | P-smooth number | 素数を2つの組に分ける | [G.py](ABC300/G.py) |
+
+## ABC301～310
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC301 C](ABC301/C.md) | AtCoder Cards | 足りない文字を @ でうめる | [C.py](ABC301/C.py) |
+| [ABC301 D](ABC301/D.md) | Bitmask | 上の桁から、1 にできるか試す | [D.py](ABC301/D.py) |
+| [ABC301 E](ABC301/E.md) | Pac-Takahashi | お菓子の間の距離を求めて、ビット DP | [E.py](ABC301/E.py) |
+| [ABC301 Ex](ABC301/Ex.md) | Difference of Distance | 同じ重さの辺だけで、橋になっているか | [Ex.py](ABC301/Ex.py) |
+| [ABC301 F](ABC301/F.md) | Anti-DDoS | 初めて同じ大文字が出るまでを、まとめて数える | [F.py](ABC301/F.py) |
+| [ABC301 G](ABC301/G.md) | Worst Picture | 2本の直線の交点から撮る | [G.py](ABC301/G.py) |
+| [ABC302 C](ABC302/C.md) | Almost Equal | 並べ方を全部試す | [C.py](ABC302/C.py) |
+| [ABC302 D](ABC302/D.md) | Impartial Gift | 大きい方から見て、大きい方を捨てる | [D.py](ABC302/D.py) |
+| [ABC302 E](ABC302/E.md) | Isolation | 隣の集合と、1人ぼっちの数を持つ | [E.py](ABC302/E.py) |
+| [ABC302 Ex](ABC302/Ex.md) | Ball Collector | もどせる UnionFind を木の上で使う | [Ex.py](ABC302/Ex.py) |
+| [ABC302 F](ABC302/F.md) | Merge Set | 数と集合を交互に進む | [F.py](ABC302/F.py) |
+| [ABC302 G](ABC302/G.md) | Sort from 1 to 4 | 短い輪から先に直す | [G.py](ABC302/G.py) |
+| [ABC303 C](ABC303/C.md) | Dash | 1歩ずつそのまま動かす | [C.py](ABC303/C.py) |
+| [ABC303 D](ABC303/D.md) | Shift vs. CapsLock | ランプが ON か OFF かの2つの状態 | [D.py](ABC303/D.py) |
+| [ABC303 E](ABC303/E.md) | A Gift From the Stars | 葉から数えて、3つごとに中心がある | [E.py](ABC303/E.py) |
+| [ABC303 Ex](ABC303/Ex.md) | Constrained Tree Degree | 次数の列から、木の個数が分かる | [Ex.py](ABC303/Ex.py) |
+| [ABC303 F](ABC303/F.md) | Damage over Time | 残りのターン数で、最善の呪文が決まる | [F.py](ABC303/F.py) |
+| [ABC303 G](ABC303/G.md) | Bags Game | 残りの長さをそろえて、最小値をまとめて求める | [G.py](ABC303/G.py) |
+| [ABC304 C](ABC304/C.md) | Virus | 近い人へ順に広げる | [C.py](ABC304/C.py) |
+| [ABC304 D](ABC304/D.md) | A Piece of Cake | イチゴのあるピースだけを数える | [D.py](ABC304/D.py) |
+| [ABC304 E](ABC304/E.md) | Good Graph | つながってはいけない組を、集合で覚える | [E.py](ABC304/E.py) |
+| [ABC304 Ex](ABC304/Ex.md) | Constrained Topological Sort | 矢印に合わせて、締め切りを縮めておく | [Ex.py](ABC304/Ex.py) |
+| [ABC304 F](ABC304/F.md) | Shift Table | 一番短い周期で数える | [F.py](ABC304/F.py) |
+| [ABC304 G](ABC304/G.md) | Max of Medians | 上の桁から決めて、組を最大何個作れるか調べる | [G.py](ABC304/G.py) |
+| [ABC305 C](ABC305/C.md) | Snuke the Cookie Picker | 長方形の中の「.」を探す | [C.py](ABC305/C.py) |
+| [ABC305 D](ABC305/D.md) | Sleep Log | 時刻0からの睡眠時間を求めておく | [D.py](ABC305/D.py) |
+| [ABC305 E](ABC305/E.md) | Art Gallery on Graph | 残りの体力が多い順に広げる | [E.py](ABC305/E.py) |
+| [ABC305 Ex](ABC305/Ex.md) | Shojin | 1日の長さは27以下、日数には罰金を付ける | [Ex.py](ABC305/Ex.py) |
+| [ABC305 F](ABC305/F.md) | Dungeon Explore | 深さ優先で進んで、行き止まりならもどる | [F.py](ABC305/F.py) |
+| [ABC305 G](ABC305/G.md) | Banned Substrings | 最後の5文字を状態にして、行列を累乗する | [G.py](ABC305/G.py) |
+| [ABC306 C](ABC306/C.md) | Centers | 2回目に出てきた順に並べる | [C.py](ABC306/C.py) |
+| [ABC306 D](ABC306/D.md) | Poisonous Full-Course | お腹の状態を2つに分ける | [D.py](ABC306/D.py) |
+| [ABC306 E](ABC306/E.md) | Best Performances | 上位 K 個と、残りの2つの組に分ける | [E.py](ABC306/E.py) |
+| [ABC306 Ex](ABC306/Ex.md) | Balance Scale | 一番軽いグループを取り除いていく | [Ex.py](ABC306/Ex.py) |
+| [ABC306 F](ABC306/F.md) | Merge Sets | 自分の中の順位と、相手の中の順位に分ける | [F.py](ABC306/F.py) |
+| [ABC306 G](ABC306/G.md) | Return to 1 | 輪の長さの最大公約数を調べる | [G.py](ABC306/G.py) |
