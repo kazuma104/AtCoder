@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1030 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1066 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1182,3 +1182,39 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC282 Ex](ABC282/Ex.md) | Min + Sum | 一番小さい場所で分けて、短い方だけを試す | [Ex.py](ABC282/Ex.py) |
 | [ABC282 F](ABC282/F.md) | Union of Two Sets | 2のべき乗の長さの区間を全部用意する | [F.py](ABC282/F.py) |
 | [ABC282 G](ABC282/G.md) | Similar Permutation | 後ろに1つ足して、順位で考える | [G.py](ABC282/G.py) |
+| [ABC283 C](ABC283/C.md) | Cash Register | 0を2つずつまとめる | [C.py](ABC283/C.py) |
+| [ABC283 D](ABC283/D.md) | Scope | かっこの始まりからのボールを取り出す | [D.py](ABC283/D.py) |
+| [ABC283 E](ABC283/E.md) | Don't Isolate Elements | 前の行と今の行の反転を状態にする | [E.py](ABC283/E.py) |
+| [ABC283 Ex](ABC283/Ex.md) | Popcount Sum | 1の個数を、割り算の和に直す | [Ex.py](ABC283/Ex.py) |
+| [ABC283 F](ABC283/F.md) | Permutation Distance | 近い番号から調べて、打ち切る | [F.py](ABC283/F.py) |
+| [ABC283 G](ABC283/G.md) | Partial Xor Enumeration | 作れる数を2進法のように並べる | [G.py](ABC283/G.py) |
+| [ABC284 C](ABC284/C.md) | Count Connected Components | つながりの個数を数える | [C.py](ABC284/C.py) |
+| [ABC284 D](ABC284/D.md) | Happy New Year 2023 | 小さい方の素数を探す | [D.py](ABC284/D.py) |
+| [ABC284 E](ABC284/E.md) | Count Simple Paths | 数えすぎる前に止める | [E.py](ABC284/E.py) |
+| [ABC284 Ex](ABC284/Ex.md) | Count Unlabeled Graphs | 並べ替えても変わらないものを数える | [Ex.py](ABC284/Ex.py) |
+| [ABC284 F](ABC284/F.md) | ABCBAC | 後ろ半分を逆にすると、回転になる | [F.py](ABC284/F.py) |
+| [ABC284 G](ABC284/G.md) | Only Once | 輪に入るまでの長さを数える | [G.py](ABC284/G.py) |
+| [ABC285 C](ABC285/C.md) | abc285_brutmhyhiizp | 26進法のように考える | [C.py](ABC285/C.py) |
+| [ABC285 D](ABC285/D.md) | Change Usernames | 名前の変更に輪があるか | [D.py](ABC285/D.py) |
+| [ABC285 E](ABC285/E.md) | Work or Rest | 休日と休日の間でまとめる | [E.py](ABC285/E.py) |
+| [ABC285 Ex](ABC285/Ex.md) | Avoid Square Number | 平方数になる場所を決めて、引いたり足したりする | [Ex.py](ABC285/Ex.py) |
+| [ABC285 F](ABC285/F.md) | Substring of Sorted String | 文字ごとの個数を、大きな整数1つにまとめる | [F.py](ABC285/F.py) |
+| [ABC285 G](ABC285/G.md) | Tatami | 片側ずつマッチングを調べる | [G.py](ABC285/G.py) |
+| [ABC286 C](ABC286/C.md) | Rotate and Palindrome | 回す回数を全部試す | [C.py](ABC286/C.py) |
+| [ABC286 D](ABC286/D.md) | Money in Hand | 払える金額の集合 | [D.py](ABC286/D.py) |
+| [ABC286 E](ABC286/E.md) | Souvenir | 2つの値を1つの数にまとめる | [E.py](ABC286/E.py) |
+| [ABC286 Ex](ABC286/Ex.md) | Don't Swim | 2点も入れて、輪ゴムをかける | [Ex.py](ABC286/Ex.py) |
+| [ABC286 F](ABC286/F.md) | Guess The Number 2 | 長さの違う輪を並べて、余りから当てる | [F.py](ABC286/F.py) |
+| [ABC286 G](ABC286/G.md) | Unique Walk | 何度でも通れる辺は、つぶしてしまう | [G.py](ABC286/G.py) |
+| [ABC287 C](ABC287/C.md) | Path Graph? | 一本道の条件 | [C.py](ABC287/C.py) |
+| [ABC287 D](ABC287/D.md) | Match or Not | 前からの一致と、後ろからの一致 | [D.py](ABC287/D.py) |
+| [ABC287 E](ABC287/E.md) | Karuta | 辞書順に並べると、似たものが隣に来る | [E.py](ABC287/E.py) |
+| [ABC287 Ex](ABC287/Ex.md) | Directed Graph and Query | 通れる頂点を小さい番号から増やす | [Ex.py](ABC287/Ex.py) |
+| [ABC287 F](ABC287/F.md) | Components | 頂点を選ぶかどうかで、かたまりの数を数える | [F.py](ABC287/F.py) |
+| [ABC287 G](ABC287/G.md) | Balance Update Query | 得点の順に並べた木で、大きい方から取る | [G.py](ABC287/G.py) |
+| [ABC288 C](ABC288/C.md) | Don’t be cycle | つないでも、つながりが増えない辺 | [C.py](ABC288/C.py) |
+| [ABC288 D](ABC288/D.md) | Range Add Query | 番号を K で割った余りごとの合計 | [D.py](ABC288/D.py) |
+| [ABC288 E](ABC288/E.md) | Wish List | 何個買ったかで、選べる値段が決まる | [E.py](ABC288/E.py) |
+| [ABC288 Ex](ABC288/Ex.md) | A Nameless Counting Problem | 1つ選んで、同じ数を何個か取り除く | [Ex.py](ABC288/Ex.py) |
+| [ABC288 F](ABC288/F.md) | Integer Division | 最後の区切りの場所の合計を持つ | [F.py](ABC288/F.py) |
+| [ABC288 G](ABC288/G.md) | 3^N Minesweeper | 1つの桁ずつ、元にもどす | [G.py](ABC288/G.py) |
