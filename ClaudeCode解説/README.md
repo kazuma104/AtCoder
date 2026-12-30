@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 2060 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 2100 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -2312,3 +2312,43 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC482 E](ABC482/E.md) | Diameter Endpoint Colors | 直径の中心から見て、違う枝の同じ色を数える | [E.py](ABC482/E.py) |
 | [ABC482 F](ABC482/F.md) | Mod M Divisor | 素数ごとに、掛け算でできる輪の上を進む | [F.py](ABC482/F.py) |
 | [ABC482 G](ABC482/G.md) | Degree Harmony 2 | 乱数の行列のランクで、一般のマッチングを求める | [G.py](ABC482/G.py) |
+| [ABC483 C](ABC483/C.md) | Second Choice Election | 辞退で票が増えるのは、第二希望に選ばれた人だけ | [C.py](ABC483/C.py) |
+| [ABC483 D](ABC483/D.md) | Glitchy Robot | 符号を変えると、それより後が全部ずれる | [D.py](ABC483/D.py) |
+| [ABC483 E](ABC483/E.md) | Typo Pairs | 2か所をかくして、同じになる組を数える | [E.py](ABC483/E.py) |
+| [ABC483 F](ABC483/F.md) | Sum of Mod of Linear | 値が B だけ下がる x を、全部の x について集める | [F.py](ABC483/F.py) |
+| [ABC483 G](ABC483/G.md) | Qualification | 追加で選ばれる人たちの、重なりの平均を考える | [G.py](ABC483/G.py) |
+| [ABC484 C](ABC484/C.md) | Move One Card | 違う場所の最初と最後の間が、1つずれか | [C.py](ABC484/C.py) |
+| [ABC484 D](ABC484/D.md) | Move One Card Left | 同じ列になる動かし方から、代表を1つ決める | [D.py](ABC484/D.py) |
+| [ABC484 E](ABC484/E.md) | Subsegment Sum Finder | 累積和の差が L 以上 R 以下の組を数える | [E.py](ABC484/E.py) |
+| [ABC484 F](ABC484/F.md) | Make them monochrome | 「まだない / 1種類だけ / 2種類以上」をセグメント木で持つ | [F.py](ABC484/F.py) |
+| [ABC484 G](ABC484/G.md) | Wildcard Construction | 「今どこまで合っているか」の集まりを状態にする | [G.py](ABC484/G.py) |
+| [ABC485 C](ABC485/C.md) | Different Neighbor | 同じ色が続くかたまりの、すぐ外が一番近い | [C.py](ABC485/C.py) |
+| [ABC485 D](ABC485/D.md) | ABC/ABC/ABC | 2つ目の区切りを決めて、1つ目の範囲を数える | [D.py](ABC485/D.py) |
+| [ABC485 E](ABC485/E.md) | Colorful Route | どの頂点も、違う色で2回来れば十分 | [E.py](ABC485/E.py) |
+| [ABC485 F](ABC485/F.md) | Big Bridge | 橋を渡るのを逆向きに見て、軽い品物から増やす | [F.py](ABC485/F.py) |
+| [ABC485 G](ABC485/G.md) | Similar Adjacent Subarrays | 短い幅は直接、長い幅は目印の場所で調べる | [G.py](ABC485/G.py) |
+| [ABC486 C](ABC486/C.md) | Skip Lighting | K 個おきの列で、点灯のかたまりを数える | [C.py](ABC486/C.py) |
+| [ABC486 D](ABC486/D.md) | Monsters | レベルごとの、体力の最小を持つ | [D.py](ABC486/D.py) |
+| [ABC486 E](ABC486/E.md) | Increasing Walk | 辺を軽い順に加えて、頂点の値を直す | [E.py](ABC486/E.py) |
+| [ABC486 F](ABC486/F.md) | Increasing Diversity | 空いている数を、一番近い余りでうめる | [F.py](ABC486/F.py) |
+| [ABC486 G](ABC486/G.md) | Automaton Testing | 足りない通り道を、最小費用流で足す | [G.py](ABC486/G.py) |
+| [ABC487 C](ABC487/C.md) | Melonpan | 何番目かの偶奇は、マスの場所で決まる | [C.py](ABC487/C.py) |
+| [ABC487 D](ABC487/D.md) | Two stamps | 一番小さいマスと一番大きいマスの相手は決まっている | [D.py](ABC487/D.py) |
+| [ABC487 E](ABC487/E.md) | D//v//sible | 9 を並べた数は、桁数の周期で割り切れる | [E.py](ABC487/E.py) |
+| [ABC487 F](ABC487/F.md) | Uninchet | 辺をどちらの頂点でぬるかを決める、木の DP | [F.py](ABC487/F.py) |
+| [ABC487 G](ABC487/G.md) | D///v///s///ble | ホールの条件を、全部の組について一度に調べる | [G.py](ABC487/G.py) |
+| [ABC488 C](ABC488/C.md) | Swap to Gather 2 | 集める場所の窓の中に、もう何個あるか | [C.py](ABC488/C.py) |
+| [ABC488 D](ABC488/D.md) | Moving Rooms | 何回も動いた後に、同じ部屋にいるか | [D.py](ABC488/D.py) |
+| [ABC488 E](ABC488/E.md) | High Average Segments | 答えを決めて引き算し、転倒数を数える | [E.py](ABC488/E.py) |
+| [ABC488 F](ABC488/F.md) | Visible Numbers | 2つの数が両方見える確率を、カードでつなぐ | [F.py](ABC488/F.py) |
+| [ABC488 G](ABC488/G.md) | Simple Math ? | たてと横を入れかえて、直線の下の点を数える | [G.py](ABC488/G.py) |
+| [ABC489 C](ABC489/C.md) | Meeting Room Reservation | 予約の前か、予約の後 | [C.py](ABC489/C.py) |
+| [ABC489 D](ABC489/D.md) | Christmas Wish Exchange | 希望どおりにもらう人は、輪を作る | [D.py](ABC489/D.py) |
+| [ABC489 E](ABC489/E.md) | Two Santas | 残りをおおえる相手を、始まりの順に数える | [E.py](ABC489/E.py) |
+| [ABC489 F](ABC489/F.md) | Koch Curve | 6つの向きに何回進むかだけを数える | [F.py](ABC489/F.py) |
+| [ABC489 G](ABC489/G.md) | LCA Hash | 番号で作る木を合わせ、となり同士の組を区切りの場所に持つ | [G.py](ABC489/G.py) |
+| [ABC490 C](ABC490/C.md) | Belt's Can Badge | 1列ごとに、上・下・なしの3つの場合 | [C.py](ABC490/C.py) |
+| [ABC490 D](ABC490/D.md) | Colored Passage Seals | 8色なので、買うシールの組を全部試す | [D.py](ABC490/D.py) |
+| [ABC490 E](ABC490/E.md) | Buying in Bulk, Little by Little | 一番古いまとめ買いから終わらせる | [E.py](ABC490/E.py) |
+| [ABC490 F](ABC490/F.md) | Circular Lights | となりとの差を見て、K 個おきの輪ごとに決める | [F.py](ABC490/F.py) |
+| [ABC490 G](ABC490/G.md) | Line of 8 Colors | 色の順番を全部試し、ぶつかったかたまりを合わせる | [G.py](ABC490/G.py) |
