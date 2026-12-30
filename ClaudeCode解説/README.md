@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1210 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1240 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1377,3 +1377,33 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC312 Ex](ABC312/Ex.md) | snukesnuke | もとになる短い文字列ごとに、使った回数を覚える | [Ex.py](ABC312/Ex.py) |
 | [ABC312 F](ABC312/F.md) | Cans and Openers | 缶切りは、なくなったときだけ取る | [F.py](ABC312/F.py) |
 | [ABC312 G](ABC312/G.md) | Avoid Straight Line | 一直線に並ぶ3つを引く | [G.py](ABC312/G.py) |
+| [ABC313 C](ABC313/C.md) | Approximate Equalization 2 | 目標の列との差を足す | [C.py](ABC313/C.py) |
+| [ABC313 D](ABC313/D.md) | Odd or Even | 1つずつ抜いて聞く | [D.py](ABC313/D.py) |
+| [ABC313 E](ABC313/E.md) | Duplicate | 後ろの文字から、消える時刻を求める | [E.py](ABC313/E.py) |
+| [ABC313 Ex](ABC313/Ex.md) | Group Photo | 小さい順に置くと、隣の最小値の個数が決まる | [Ex.py](ABC313/Ex.py) |
+| [ABC313 F](ABC313/F.md) | Flip Machines | 触れたいカードと、触れたくないカードに分ける | [F.py](ABC313/F.py) |
+| [ABC313 G](ABC313/G.md) | Redistribution of Piles | 形は、減らした回数で決まる | [G.py](ABC313/G.py) |
+| [ABC314 C](ABC314/C.md) | Rotate Colored Subsequence | 色ごとに場所を集めて、1つずらす | [C.py](ABC314/C.py) |
+| [ABC314 D](ABC314/D.md) | LOWER | 全体の変更は、最後の1回だけが効く | [D.py](ABC314/D.py) |
+| [ABC314 E](ABC314/E.md) | Roulettes | 0 が出たらやり直し、を式で消す | [E.py](ABC314/E.py) |
+| [ABC314 Ex](ABC314/Ex.md) | Disk and Segments | 一番遠い線分までの距離は、すり鉢の形 | [Ex.py](ABC314/Ex.py) |
+| [ABC314 F](ABC314/F.md) | A Certain Game | チームの合体を木にして、上から足す | [F.py](ABC314/F.py) |
+| [ABC314 G](ABC314/G.md) | Amulets | 何匹目まで進むのに、お守りがいくつ必要か | [G.py](ABC314/G.py) |
+| [ABC315 C](ABC315/C.md) | Flavors | 違う味と同じ味に分けて考える | [C.py](ABC315/C.py) |
+| [ABC315 D](ABC315/D.md) | Magical Cookies | 行と列ごとに、色の個数だけを数える | [D.py](ABC315/D.py) |
+| [ABC315 E](ABC315/E.md) | Prerequisites | 必要な本をたどって、下から並べる | [E.py](ABC315/E.py) |
+| [ABC315 Ex](ABC315/Ex.md) | Typical Convolution Problem | 前半から後半への影響を、まとめて計算する | [Ex.py](ABC315/Ex.py) |
+| [ABC315 F](ABC315/F.md) | Shortcuts | 飛ばすのは30個まで | [F.py](ABC315/F.py) |
+| [ABC315 G](ABC315/G.md) | Ai + Bj + Ck = X (1 <= i, j, k <= N) | k を決めて、1次の不定方程式を解く | [G.py](ABC315/G.py) |
+| [ABC317 C](ABC317/C.md) | Remembering the Days | 道を全部試す | [C.py](ABC317/C.py) |
+| [ABC317 D](ABC317/D.md) | President | 議席の数でナップサック | [D.py](ABC317/D.py) |
+| [ABC317 E](ABC317/E.md) | Avoid Eye Contact | 見られているマスに先に印を付ける | [E.py](ABC317/E.py) |
+| [ABC317 Ex](ABC317/Ex.md) | Walk | 分数の形の式を、行列の積で求める | [Ex.py](ABC317/Ex.py) |
+| [ABC317 F](ABC317/F.md) | Nim | 上の桁から決めて、余りを覚える | [F.py](ABC317/F.py) |
+| [ABC317 G](ABC317/G.md) | Rearranging | 完全マッチングを M 回取り出す | [G.py](ABC317/G.py) |
+| [ABC318 C](ABC318/C.md) | Blue Spring | 高い日から順に、まとめて置きかえる | [C.py](ABC318/C.py) |
+| [ABC318 D](ABC318/D.md) | General Weighted Max Matching | 小さい番号の頂点の相手を決めていく | [D.py](ABC318/D.py) |
+| [ABC318 E](ABC318/E.md) | Sandwiches | 同じ値の2つの間にある、違う値を数える | [E.py](ABC318/E.py) |
+| [ABC318 Ex](ABC318/Ex.md) | Count Strong Test Cases | 間違いの条件を、輪ごとの確率に直す | [Ex.py](ABC318/Ex.py) |
+| [ABC318 F](ABC318/F.md) | Octopus | 条件が変わる場所だけを調べる | [F.py](ABC318/F.py) |
+| [ABC318 G](ABC318/G.md) | Typical Path Problem | B から見て、A と C の共通の関所があるか | [G.py](ABC318/G.py) |
