@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 106 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 146 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -128,6 +128,56 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC042 D](ABC042/D.md) | いろはちゃんとマス目 | 組み合わせの足し算 | [D.py](ABC042/D.py) |
 | [ABC043 C](ABC043/C.md) | いっしょ | 全探索 | [C.py](ABC043/C.py) |
 | [ABC043 D](ABC043/D.md) | アンバランス | 言い換え | [D.py](ABC043/D.py) |
+| [ABC044 C](ABC044/C.md) | 高橋君とカード | DP（平均の言い換え） | [C.py](ABC044/C.py) |
+| [ABC044 D](ABC044/D.md) | 桁和 | √N で場合分け | [D.py](ABC044/D.py) |
+| [ABC045 C](ABC045/C.md) | たくさんの数式 | bit全探索 | [C.py](ABC045/C.py) |
+| [ABC045 D](ABC045/D.md) | すぬけ君の塗り絵 | 必要な場所だけ数える | [D.py](ABC045/D.py) |
+| [ABC046 C](ABC046/C.md) | AtCoDeerくんと選挙速報 | 貪欲法 | [C.py](ABC046/C.py) |
+| [ABC046 D](ABC046/D.md) | AtCoDeerくんと変なじゃんけん | 貪欲法 | [D.py](ABC046/D.py) |
+| [ABC047 C](ABC047/C.md) | 一次元リバーシ | 変わり目を数える | [C.py](ABC047/C.py) |
+| [ABC047 D](ABC047/D.md) | 高橋君と見えざる手 | 値上がりの最大を数える | [D.py](ABC047/D.py) |
+| [ABC048 C](ABC048/C.md) | Boxes and Candies | 貪欲法 | [C.py](ABC048/C.py) |
+| [ABC048 D](ABC048/D.md) | An Ordinary Game | ゲームの偶奇 | [D.py](ABC048/D.py) |
+| [ABC049 C](ABC049/C.md) | 白昼夢 | 後ろから調べる | [C.py](ABC049/C.py) |
+| [ABC049 D](ABC049/D.md) | 連結 | Union-Find を2つ | [D.py](ABC049/D.py) |
+| [ABC050 C](ABC050/C.md) | Lining Up | 場合の数 | [C.py](ABC050/C.py) |
+| [ABC050 D](ABC050/D.md) | Xor Sum | 桁ごとの DP | [D.py](ABC050/D.py) |
+
+## ABC051～060
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC051 C](ABC051/C.md) | Back and Forth | 作り方を考える | [C.py](ABC051/C.py) |
+| [ABC051 D](ABC051/D.md) | Candidates of No Shortest Paths | ワーシャル・フロイド法 | [D.py](ABC051/D.py) |
+| [ABC052 C](ABC052/C.md) | Factors of Factorial | 素因数分解 | [C.py](ABC052/C.py) |
+| [ABC052 D](ABC052/D.md) | Walk and Teleport | 貪欲法 | [D.py](ABC052/D.py) |
+| [ABC053 C](ABC053/C.md) | X: Yet Another Die Game | 規則を見つける | [C.py](ABC053/C.py) |
+| [ABC053 D](ABC053/D.md) | Card Eater | 偶奇に注目 | [D.py](ABC053/D.py) |
+| [ABC054 C](ABC054/C.md) | One-stroke Path | 順列の全探索 | [C.py](ABC054/C.py) |
+| [ABC054 D](ABC054/D.md) | Mixing Experiment | ナップサックDP | [D.py](ABC054/D.py) |
+| [ABC055 C](ABC055/C.md) | Scc Puzzle | 場合分け | [C.py](ABC055/C.py) |
+| [ABC055 D](ABC055/D.md) | Menagerie | 最初の2つを決め打ち | [D.py](ABC055/D.py) |
+| [ABC056 C](ABC056/C.md) | Go Home | 貪欲法の考え方 | [C.py](ABC056/C.py) |
+| [ABC056 D](ABC056/D.md) | No Need | 部分和 + 二分探索 | [D.py](ABC056/D.py) |
+| [ABC057 C](ABC057/C.md) | Digits in Multiplication | 約数の全列挙 | [C.py](ABC057/C.py) |
+| [ABC057 D](ABC057/D.md) | Maximum Average Sets | 並べ替え + 組み合わせ | [D.py](ABC057/D.py) |
+| [ABC058 C](ABC058/C.md) | 怪文書 | 文字の個数の最小 | [C.py](ABC058/C.py) |
+| [ABC058 D](ABC058/D.md) | 井井井 | 寄与を数える | [D.py](ABC058/D.py) |
+| [ABC059 C](ABC059/C.md) | Sequence | 2通り試す貪欲法 | [C.py](ABC059/C.py) |
+| [ABC059 D](ABC059/D.md) | Alice&Brown | 実験して規則を見つける | [D.py](ABC059/D.py) |
+| [ABC060 C](ABC060/C.md) | Sentou | 区間の重なり | [C.py](ABC060/C.py) |
+| [ABC060 D](ABC060/D.md) | Simple Knapsack | 重さの種類が少ないナップサック | [D.py](ABC060/D.py) |
+
+## ABC061～070
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC061 C](ABC061/C.md) | Big Array | まとめて数える | [C.py](ABC061/C.py) |
+| [ABC061 D](ABC061/D.md) | Score Attack | ベルマン・フォード法 | [D.py](ABC061/D.py) |
+| [ABC062 C](ABC062/C.md) | Chocolate Bar | 全探索 + 場合分け | [C.py](ABC062/C.py) |
+| [ABC062 D](ABC062/D.md) | 3N Numbers | 境目を決める + ヒープ | [D.py](ABC062/D.py) |
+| [ABC063 C](ABC063/C.md) | Bugged | 倍数の条件 | [C.py](ABC063/C.py) |
+| [ABC063 D](ABC063/D.md) | Widespread | 二分探索 | [D.py](ABC063/D.py) |
 
 ## ABC171～180
 
