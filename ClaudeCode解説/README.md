@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1960 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1980 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -2202,3 +2202,23 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC462 E](ABC462/E.md) | Alternating Costs | 安い動きだけにするか、むだな動きをしないか | [E.py](ABC462/E.py) |
 | [ABC462 F](ABC462/F.md) | More ABC | 残した文字の連続の長さを、状態に入れる | [F.py](ABC462/F.py) |
 | [ABC462 G](ABC462/G.md) | Completely Wrong | 当たる組の選び方を多項式で掛け、包除原理 | [G.py](ABC462/G.py) |
+| [ABC463 C](ABC463/C.md) | Tallest at the Moment | 去る時刻の順なら、残りはいつも後ろの部分 | [C.py](ABC463/C.py) |
+| [ABC463 D](ABC463/D.md) | Maximize the Gap | 間の長さを決めて、終わりの早い順に選ぶ | [D.py](ABC463/D.py) |
+| [ABC463 E](ABC463/E.md) | Roads and Gates | 全部のゲートを、1つの中継点につなぐ | [E.py](ABC463/E.py) |
+| [ABC463 F](ABC463/F.md) | Senshuraku | 最後の最大は、今の最大 M か M + 1 | [F.py](ABC463/F.py) |
+| [ABC463 G](ABC463/G.md) | Random Walk Distance | 二項係数の累積和を、近い所から順に計算 | [G.py](ABC463/G.py) |
+| [ABC464 C](ABC464/C.md) | Plumage Palette | 色ごとの個数が 0 と 1 の間で変わるときだけ数える | [C.py](ABC464/C.py) |
+| [ABC464 D](ABC464/D.md) | Celester | 前の日の天気を状態にした DP | [D.py](ABC464/D.py) |
+| [ABC464 E](ABC464/E.md) | Fill-Rect Query | 逆から見て、最後にそのマスを塗った操作を求める | [E.py](ABC464/E.py) |
+| [ABC464 F](ABC464/F.md) | Random Vault Heist | 途中の集まりごとに、次に増える額の平均を足す | [F.py](ABC464/F.py) |
+| [ABC464 G](ABC464/G.md) | Celester 2 | 隣り合わない場所を選ぶ。選び直しを「差」で持つ | [G.py](ABC464/G.py) |
+| [ABC465 C](ABC465/C.md) | Reverse Permutation | 反転する代わりに、どちらに付けるかを変える | [C.py](ABC465/C.py) |
+| [ABC465 D](ABC465/D.md) | X to Y | K で割るのは、木の親へ動くこと | [D.py](ABC465/D.py) |
+| [ABC465 E](ABC465/E.md) | Digit Circus | 使った数字の集まりと、3 で割った余りの桁 DP | [E.py](ABC465/E.py) |
+| [ABC465 F](ABC465/F.md) | Sjeltzer? | 6次元の累積和 | [F.py](ABC465/F.py) |
+| [ABC465 G](ABC465/G.md) | Sum of Mex of Mod of Linear | 続いた部分の長さと、床関数の和 | [G.py](ABC465/G.py) |
+| [ABC466 C](ABC466/C.md) | Count Close Pairs | しゃくとり法なら、質問は 2N 回以内 | [C.py](ABC466/C.py) |
+| [ABC466 D](ABC466/D.md) | Placing Rooks | 行でも列でも、最後の操作だったものだけが残る | [D.py](ABC466/D.py) |
+| [ABC466 E](ABC466/E.md) | Range Flip | 表と裏の切りかわりの回数を状態にする | [E.py](ABC466/E.py) |
+| [ABC466 F](ABC466/F.md) | Many Mod Calculation | 0 から r までの、ひとかたまりのまま割っていく | [F.py](ABC466/F.py) |
+| [ABC466 G](ABC466/G.md) | Segment Sum Constraints | 累積和の順番の式にして、多項式の和で数える | [G.py](ABC466/G.py) |
