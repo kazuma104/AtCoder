@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1840 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1880 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -2067,3 +2067,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC438 E](ABC438/E.md) | Heavy Buckets | 2倍ずつ進む表で、水の量も足す | [E.py](ABC438/E.py) |
 | [ABC438 F](ABC438/F.md) | Sum of Mex | 0〜k−1 を全部通るパスを数える | [F.py](ABC438/F.py) |
 | [ABC438 G](ABC438/G.md) | Sum of Min | 1周分と残りに分け、輪の上の区間の質問にする | [G.py](ABC438/G.py) |
+| [ABC439 C](ABC439/C.md) | 2026 | 2つの平方数の和を、全部作って数える | [C.py](ABC439/C.py) |
+| [ABC439 D](ABC439/D.md) | Kadomatsu Subsequence | 真ん中の番号を決めて、左右の個数を掛ける | [D.py](ABC439/D.py) |
+| [ABC439 E](ABC439/E.md) | Kite | 片方で並べて、もう片方の最長増加部分列 | [E.py](ABC439/E.py) |
+| [ABC439 F](ABC439/F.md) | Beautiful Kadomatsu | 最初が上りで、最後が下り | [F.py](ABC439/F.py) |
+| [ABC439 G](ABC439/G.md) | Sugoroku 6 | べき乗の係数をまとめて求め、分数の和にする | [G.py](ABC439/G.py) |
+| [ABC440 C](ABC440/C.md) | Striped Horse | 余りごとに合計し、輪の上を動く窓 | [C.py](ABC440/C.py) |
+| [ABC440 D](ABC440/D.md) | Forbidden List 2 | リストの数を飛ばした分だけ、答えが後ろにずれる | [D.py](ABC440/D.py) |
+| [ABC440 E](ABC440/E.md) | Cookies | 1番目から順に、次の候補をキューに入れる | [E.py](ABC440/E.py) |
+| [ABC440 F](ABC440/F.md) | Egoism | 2倍にできるのは、大きい方から。だめな場合は1つだけ | [F.py](ABC440/F.py) |
+| [ABC440 G](ABC440/G.md) | Haunted House | 1歩ずつの道順の DP。はしごで登って、またもどれる | [G.py](ABC440/G.py) |
+
+## ABC441～450
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC441 C](ABC441/C.md) | Sake or Water | 最悪の場合、日本酒は少ないカップに入っている | [C.py](ABC441/C.py) |
+| [ABC441 D](ABC441/D.md) | Paid Walk | 道の数が 4^10 しかないので、全部たどる | [D.py](ABC441/D.py) |
+| [ABC441 E](ABC441/E.md) | A > B substring | 差の累積和が、前より大きい組を数える | [E.py](ABC441/E.py) |
+| [ABC441 F](ABC441/F.md) | Must Buy | その商品を使う最大と、使わない最大をくらべる | [F.py](ABC441/F.py) |
+| [ABC441 G](ABC441/G.md) | Takoyaki and Flip | 裏返すと 0 になることを、伝える情報に入れる | [G.py](ABC441/G.py) |
+| [ABC442 C](ABC442/C.md) | Peer Review | 選べない人を引いて、3人選ぶ | [C.py](ABC442/C.py) |
+| [ABC442 D](ABC442/D.md) | Swap and Range Sum | 隣同士の交換なら、累積和は1か所しか変わらない | [D.py](ABC442/D.py) |
+| [ABC442 E](ABC442/E.md) | Laser Takahashi | 角度を整数で正確に並べる | [E.py](ABC442/E.py) |
+| [ABC442 F](ABC442/F.md) | Diagonal Separation 2 | 境目が、下の行ほど左にある | [F.py](ABC442/F.py) |
+| [ABC442 G](ABC442/G.md) | Lightweight Knapsack | 重さの合計が 6 になるように、まとめて選ぶ | [G.py](ABC442/G.py) |
+| [ABC443 C](ABC443/C.md) | Chokutter Addiction | 開いている時間を順に足す | [C.py](ABC443/C.py) |
+| [ABC443 D](ABC443/D.md) | Pawn Line | 左右から、隣 + 1 より下にならないようにする | [D.py](ABC443/D.py) |
+| [ABC443 E](ABC443/E.md) | Climbing Silver | 壊せる壁かどうかは、その列の下の壁で決まる | [E.py](ABC443/E.py) |
+| [ABC443 F](ABC443/F.md) | Non-Increasing Number | 余りと最後の数字の幅優先探索。むだな状態を捨てる | [F.py](ABC443/F.py) |
+| [ABC443 G](ABC443/G.md) | Another Mod of Linear Problem | 「余りが k より大きい」を、切り捨ての割り算の差にする | [G.py](ABC443/G.py) |
+| [ABC444 C](ABC444/C.md) | AtCoder Riko | L の候補は2つだけ | [C.py](ABC444/C.py) |
+| [ABC444 D](ABC444/D.md) | Many Repunit Sum | 桁ごとに 1 の個数を数えて、繰り上がり | [D.py](ABC444/D.py) |
+| [ABC444 E](ABC444/E.md) | Sparse Range | 幅 D の箱に1つずつ入れて、近い数を探す | [E.py](ABC444/E.py) |
+| [ABC444 F](ABC444/F.md) | Half and Median | 「x 以上の棒」の個数を最大にする | [F.py](ABC444/F.py) |
+| [ABC444 G](ABC444/G.md) | Kyoen | ガウス整数の素因数分解と、余りの世界の集計 | [G.py](ABC444/G.py) |
+| [ABC445 C](ABC445/C.md) | Sugoroku Destination | 右から、行き先の答えをもらう | [C.py](ABC445/C.py) |
+| [ABC445 D](ABC445/D.md) | Reconstruct Chocolate | 縦か横がぴったり同じピースから、逆に置く | [D.py](ABC445/D.py) |
+| [ABC445 E](ABC445/E.md) | Many LCMs | 素数ごとに、指数の1番目と2番目 | [E.py](ABC445/E.py) |
+| [ABC445 F](ABC445/F.md) | Exactly K Steps 2 | min と + の行列のべき乗 | [F.py](ABC445/F.py) |
+| [ABC445 G](ABC445/G.md) | Knight Placement | 2色に分かれるマスの、最大の独立集合 | [G.py](ABC445/G.py) |
+| [ABC446 C](ABC446/C.md) | Omelette Restaurant | 古い順の列から取り出す | [C.py](ABC446/C.py) |
+| [ABC446 D](ABC446/D.md) | Max Straight | 最後の数ごとに、一番長い長さを持つ | [D.py](ABC446/D.py) |
+| [ABC446 E](ABC446/E.md) | Multiple-Free Sequences | 隣り合う2つの組を頂点にして、行き先をたどる | [E.py](ABC446/E.py) |
+| [ABC446 F](ABC446/F.md) | Reachable Set 2 | 頂点を番号順に加えながら、探索を続ける | [F.py](ABC446/F.py) |
+| [ABC446 G](ABC446/G.md) | 221 Subsequence | 一番左から取ると決めれば、同じ数列を1回だけ数えられる | [G.py](ABC446/G.py) |
