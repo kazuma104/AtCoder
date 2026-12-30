@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1480 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1520 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1672,3 +1672,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC366 E](ABC366/E.md) | Manhattan Multifocal Ellipse | 縦と横に分けて、合わせて D 以下を数える | [E.py](ABC366/E.py) |
 | [ABC366 F](ABC366/F.md) | Maximum Composition | 使う順番は、くらべる式で決まる | [F.py](ABC366/F.py) |
 | [ABC366 G](ABC366/G.md) | XOR Neighbors | 連立方程式の答えの組を、ビットごとに割り当てる | [G.py](ABC366/G.py) |
+| [ABC367 C](ABC367/C.md) | Enumerate Sequences | 全部の組み合わせを、辞書順に作る | [C.py](ABC367/C.py) |
+| [ABC367 D](ABC367/D.md) | Pedometer | 1周して、余りが同じ相手を数える | [D.py](ABC367/D.py) |
+| [ABC367 E](ABC367/E.md) | Permute K times | 行き先の表を、2倍ずつ合成する | [E.py](ABC367/E.py) |
+| [ABC367 F](ABC367/F.md) | Rearrange Query | 値ごとに乱数を割り当てて、合計をくらべる | [F.py](ABC367/F.py) |
+| [ABC367 G](ABC367/G.md) | Sum of (XOR^K or 0) | 個数の余りも、アダマール変換の中で計算する | [G.py](ABC367/G.py) |
+| [ABC368 C](ABC368/C.md) | Triple Attack | 3回で5ずつ、まとめて減らす | [C.py](ABC368/C.py) |
+| [ABC368 D](ABC368/D.md) | Minimum Steiner Tree | 必要な頂点が下にも上にもある辺を数える | [D.py](ABC368/D.py) |
+| [ABC368 E](ABC368/E.md) | Train Delay | 時刻の順に、街ごとの一番遅い到着を覚える | [E.py](ABC368/E.py) |
+| [ABC368 F](ABC368/F.md) | Dividing Game | 素因数の個数を、石の数と見る | [F.py](ABC368/F.py) |
+| [ABC368 G](ABC368/G.md) | Add and Multiply Queries | 掛ける方がよいのは、60回以下 | [G.py](ABC368/G.py) |
+| [ABC369 C](ABC369/C.md) | Count Arithmetic Subarrays | 差が同じ間は、左はしが変わらない | [C.py](ABC369/C.py) |
+| [ABC369 D](ABC369/D.md) | Bonus EXP | 倒した回数の偶奇だけ覚える | [D.py](ABC369/D.py) |
+| [ABC369 E](ABC369/E.md) | Sightseeing Tour | 通る橋の順番と向きを、ビット DP で決める | [E.py](ABC369/E.py) |
+| [ABC369 F](ABC369/F.md) | Gather Coins | 行の順に並べて、列の最長増加部分列 | [F.py](ABC369/F.py) |
+| [ABC369 G](ABC369/G.md) | As far as possible | 長い道から順に選ぶ | [G.py](ABC369/G.py) |
+| [ABC370 C](ABC370/C.md) | Word Ladder | 小さくする変更は前から、大きくする変更は後ろから | [C.py](ABC370/C.py) |
+| [ABC370 D](ABC370/D.md) | Cross Explosion | なくなった壁を飛ばして、次の壁を見つける | [D.py](ABC370/D.py) |
+| [ABC370 E](ABC370/E.md) | Avoid K Partition | 全部の合計から、合計が K のものを引く | [E.py](ABC370/E.py) |
+| [ABC370 F](ABC370/F.md) | Cake Division | 二分探索の判定を、全部の始まりでまとめて行う | [F.py](ABC370/F.py) |
+| [ABC370 G](ABC370/G.md) | Divisible by 3 | 約数の和が3で割れない数を、素数ごとに合計する | [G.py](ABC370/G.py) |
+
+## ABC371～380
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC371 C](ABC371/C.md) | Make Isomorphic | 頂点の対応を全部試す | [C.py](ABC371/C.py) |
+| [ABC371 D](ABC371/D.md) | 1D Country | 二分探索で範囲を見つけて、累積和 | [D.py](ABC371/D.py) |
+| [ABC371 E](ABC371/E.md) | I Hate Sigma Problems | 「その種類の一番左」になる区間を数える | [E.py](ABC371/E.py) |
+| [ABC371 F](ABC371/F.md) | Takahashi in Narrow Road | 番号の分だけずらして、同じ値のかたまりで動かす | [F.py](ABC371/F.py) |
+| [ABC371 G](ABC371/G.md) | Lexicographically Smallest Permutation | 前の輪で決まった回り方と、矛盾しない中で最小 | [G.py](ABC371/G.py) |
+| [ABC372 C](ABC372/C.md) | Count ABC Again | 変えた文字のまわりだけ数え直す | [C.py](ABC372/C.py) |
+| [ABC372 D](ABC372/D.md) | Buildings | 右から見て、見えているビルを積んでおく | [D.py](ABC372/D.py) |
+| [ABC372 E](ABC372/E.md) | K-th Largest Connected Components | かたまりごとに、大きい方から10個だけ持つ | [E.py](ABC372/E.py) |
+| [ABC372 F](ABC372/F.md) | Teleporting Takahashi 2 | 全体を1つ回して、増える分だけ足す | [F.py](ABC372/F.py) |
+| [ABC372 G](ABC372/G.md) | Ax + By < C | 直線の一番低い所をつなげて、格子点を数える | [G.py](ABC372/G.py) |
+| [ABC373 C](ABC373/C.md) | Max Ai+Bj | それぞれの最大を足す | [C.py](ABC373/C.py) |
+| [ABC373 D](ABC373/D.md) | Hidden Weights | 1つを 0 と決めて、辺をたどって決めていく | [D.py](ABC373/D.py) |
+| [ABC373 E](ABC373/E.md) | How to Win the Election | 他の人が追いこすのに必要な票をくらべる | [E.py](ABC373/E.py) |
+| [ABC373 F](ABC373/F.md) | Knapsack with Diminishing Values | 同じ重さをまとめてから、ナップサック | [F.py](ABC373/F.py) |
+| [ABC373 G](ABC373/G.md) | No Cross Matching | 一番下の点から見て、数がつりあう所で分ける | [G.py](ABC373/G.py) |
+| [ABC374 C](ABC374/C.md) | Separated Lunch | 分け方を全部試す | [C.py](ABC374/C.py) |
+| [ABC374 D](ABC374/D.md) | Laser Marking | 線を描く順番と向きを全部試す | [D.py](ABC374/D.py) |
+| [ABC374 E](ABC374/E.md) | Sensor Optimization Dilemma 2 | 効率の悪い方の機械は、少ししか使わない | [E.py](ABC374/E.py) |
+| [ABC374 F](ABC374/F.md) | Shipping | 次に出荷できる日を状態にする | [F.py](ABC374/F.py) |
+| [ABC374 G](ABC374/G.md) | Only One Product Name | 行き来できるものをまとめて、最小の道の数を求める | [G.py](ABC374/G.py) |
