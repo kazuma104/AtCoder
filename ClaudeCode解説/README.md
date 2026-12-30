@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1980 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 2020 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -2222,3 +2222,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC466 E](ABC466/E.md) | Range Flip | 表と裏の切りかわりの回数を状態にする | [E.py](ABC466/E.py) |
 | [ABC466 F](ABC466/F.md) | Many Mod Calculation | 0 から r までの、ひとかたまりのまま割っていく | [F.py](ABC466/F.py) |
 | [ABC466 G](ABC466/G.md) | Segment Sum Constraints | 累積和の順番の式にして、多項式の和で数える | [G.py](ABC466/G.py) |
+| [ABC467 C](ABC467/C.md) | Adjacent Sums (easy) | 最初の1つを決めると、残りは全部決まる | [C.py](ABC467/C.py) |
+| [ABC467 D](ABC467/D.md) | Concentric Circles | 中心は、2本の垂直二等分線の交わる点 | [D.py](ABC467/D.py) |
+| [ABC467 E](ABC467/E.md) | Adjacent Sums (hard) | 最初に足す数を x とすると、折れ線の最小になる | [E.py](ABC467/E.py) |
+| [ABC467 F](ABC467/F.md) | Email Scheduling Optimization | 返信の遅い順に書く。セグメント木で最大を持つ | [F.py](ABC467/F.py) |
+| [ABC467 G](ABC467/G.md) | Many Sweets Problem | 値の桁で下りる木に、更新できる累積和を乗せる | [G.py](ABC467/G.py) |
+| [ABC468 C](ABC468/C.md) | Between P and Q | 辞書順で何番目かを計算して引く | [C.py](ABC468/C.py) |
+| [ABC468 D](ABC468/D.md) | Pre-Palindrome | 真ん中から広げて、2回目の違いで止める | [D.py](ABC468/D.py) |
+| [ABC468 E](ABC468/E.md) | Sum of Average | 長さごとに、合計をまとめて求める | [E.py](ABC468/E.py) |
+| [ABC468 F](ABC468/F.md) | Chmax | 大きい方は自動で決まる。小さい方だけを状態にする | [F.py](ABC468/F.py) |
+| [ABC468 G](ABC468/G.md) | Restricted Permutation | 途中でそろわない並べ方を、引き算で求める | [G.py](ABC468/G.py) |
+| [ABC469 C](ABC469/C.md) | Cantrip | はずれの袋が k 個になったら終わり | [C.py](ABC469/C.py) |
+| [ABC469 D](ABC469/D.md) | The Big Two | 最初の決勝の2人のどちらかは、必ず入る | [D.py](ABC469/D.py) |
+| [ABC469 E](ABC469/E.md) | Pro Exam Eligibility | 勝率を決めて、式を分ける | [E.py](ABC469/E.py) |
+| [ABC469 F](ABC469/F.md) | GCD Maximum Spanning Tree | 大きい公約数から順に、倍数をつなぐ | [F.py](ABC469/F.py) |
+| [ABC469 G](ABC469/G.md) | K-nacci Operations | 操作の列は「ずらし + 反転」。向きの周期を使う | [G.py](ABC469/G.py) |
+| [ABC470 C](ABC470/C.md) | Inc, Dec, Xor | 0 でないものだけを、本当に 1 ずつ減らす | [C.py](ABC470/C.py) |
+| [ABC470 D](ABC470/D.md) | Inverse and Swap | 順列と逆順列を両方持ち、役割を入れかえる | [D.py](ABC470/D.py) |
+| [ABC470 E](ABC470/E.md) | Concentration | どの組も同じ確率で取れる。残りの組と、片方だけ知っている数 | [E.py](ABC470/E.py) |
+| [ABC470 F](ABC470/F.md) | Googol Swaps | つながった場所は自由。違いは偶数回かどうかだけ | [F.py](ABC470/F.py) |
+| [ABC470 G](ABC470/G.md) | ΣШX | 左はしを動かし、mex の同じ範囲をまとめて直す | [G.py](ABC470/G.py) |
+
+## ABC471～480
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC471 C](ABC471/C.md) | Cookies and Greedy Takahashi | 左右の残りを、近い方から取っていく | [C.py](ABC471/C.py) |
+| [ABC471 D](ABC471/D.md) | Chargers | みんな同じ速さで増えるので、差は変わらない | [D.py](ABC471/D.py) |
+| [ABC471 E](ABC471/E.md) | Sum of Square of Sum | 2乗を開いて、それぞれが何回出てくるかを数える | [E.py](ABC471/E.py) |
+| [ABC471 F](ABC471/F.md) | Concat (maximize) | 長い方から K 個。先頭の 0 で縮むときだけ、最後の1つを考え直す | [F.py](ABC471/F.py) |
+| [ABC471 G](ABC471/G.md) | Caeser Syllables | 隣同士の組の個数を数え、差ごとに FFT でずらす | [G.py](ABC471/G.py) |
+| [ABC472 C](ABC472/C.md) | On a Diet | 直近 M 日の合計を、1日ずつずらす | [C.py](ABC472/C.py) |
+| [ABC472 D](ABC472/D.md) | Bomber Mad | 安全なマスを全部出発点にして、幅優先探索 | [D.py](ABC472/D.py) |
+| [ABC472 E](ABC472/E.md) | Odd Cycle | 同じ深さ同士の辺から、2本の道をさかのぼる | [E.py](ABC472/E.py) |
+| [ABC472 F](ABC472/F.md) | Centroid of a Slice | 三角形に分けた、面積と重心の累積和 | [F.py](ABC472/F.py) |
+| [ABC472 G](ABC472/G.md) | Cascading Grid | 選んだら下も消える。最小カットで解く | [G.py](ABC472/G.py) |
+| [ABC473 C](ABC473/C.md) | Change Schools | 自分が入って、最大と同じ以上になるクラス | [C.py](ABC473/C.py) |
+| [ABC473 D](ABC473/D.md) | Coefficient Stair | 前から順に決め、行き止まりには入らない | [D.py](ABC473/D.py) |
+| [ABC473 E](ABC473/E.md) | K-Divisible Subarrays | 割り切れる区間ができたら、すぐに切る | [E.py](ABC473/E.py) |
+| [ABC473 F](ABC473/F.md) | A/AB Insertion | A の個数が、いつも B の個数以上 | [F.py](ABC473/F.py) |
+| [ABC473 G](ABC473/G.md) | Wipeout | むだな操作の回数は、「記録の更新」の回数で決まる | [G.py](ABC473/G.py) |
+| [ABC474 C](ABC474/C.md) | Remove and Append | 最後に動かした順に、後ろに並ぶ | [C.py](ABC474/C.py) |
+| [ABC474 D](ABC474/D.md) | Outweigh | 高橋君の方が多い石を、とても重くする | [D.py](ABC474/D.py) |
+| [ABC474 E](ABC474/E.md) | One Time Coupon | クーポンで買う個数を決めて、足りない分は一番安い商品 | [E.py](ABC474/E.py) |
+| [ABC474 F](ABC474/F.md) | Increment All Divisors | 大きい番号から決めると、目標 T の1次式になる | [F.py](ABC474/F.py) |
+| [ABC474 G](ABC474/G.md) | LRUD Moving 2 | 2行か2列ずつ減らして、右の回数を合わせる | [G.py](ABC474/G.py) |
