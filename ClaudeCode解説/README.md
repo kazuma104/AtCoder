@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001 から順に追加しています。
+ABC001 から順に追加しています。ABC006 からは C 問題以降を扱います。
 
 ## ABC001～005
 
@@ -29,6 +29,31 @@ ABC001 から順に追加しています。
 | [ABC005 B](ABC005/B.md) | おいしいたこ焼きの食べ方 | 最小値 | [B.py](ABC005/B.py) |
 | [ABC005 C](ABC005/C.md) | おいしいたこ焼きの売り方 | 貪欲法 | [C.py](ABC005/C.py) |
 | [ABC005 D](ABC005/D.md) | おいしいたこ焼きの焼き方 | 二次元累積和 | [D.py](ABC005/D.py) |
+
+## ABC006～015（C・D問題）
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC006 C](ABC006/C.md) | スフィンクスのなぞなぞ | 式で考える | [C.py](ABC006/C.py) |
+| [ABC006 D](ABC006/D.md) | トランプ挿入ソート | 最長増加部分列（LIS） | [D.py](ABC006/D.py) |
+| [ABC007 C](ABC007/C.md) | 幅優先探索 | 幅優先探索（BFS） | [C.py](ABC007/C.py) |
+| [ABC007 D](ABC007/D.md) | 禁止された数字 | 桁DPの考え方 | [D.py](ABC007/D.py) |
+| [ABC008 C](ABC008/C.md) | コイン | 期待値の線形性 | [C.py](ABC008/C.py) |
+| [ABC008 D](ABC008/D.md) | 金塊ゲーム | メモ化再帰 | [D.py](ABC008/D.py) |
+| [ABC009 C](ABC009/C.md) | 辞書式順序ふたたび | 貪欲法 | [C.py](ABC009/C.py) |
+| [ABC009 D](ABC009/D.md) | 漸化式 | 行列累乗 | [D.py](ABC009/D.py) |
+| [ABC010 C](ABC010/C.md) | 浮気調査 | 距離の計算 | [C.py](ABC010/C.py) |
+| [ABC010 D](ABC010/D.md) | 浮気予防 | 最大流・最小カット | [D.py](ABC010/D.py) |
+| [ABC011 C](ABC011/C.md) | 123引き算 | DP | [C.py](ABC011/C.py) |
+| [ABC011 D](ABC011/D.md) | 大ジャンプ | 組み合わせと確率 | [D.py](ABC011/D.py) |
+| [ABC012 C](ABC012/C.md) | 九九足し算 | 全探索 | [C.py](ABC012/C.py) |
+| [ABC012 D](ABC012/D.md) | バスと避けられない運命 | ワーシャル・フロイド法 | [D.py](ABC012/D.py) |
+| [ABC013 C](ABC013/C.md) | 節制 | 片方を決め打ち | [C.py](ABC013/C.py) |
+| [ABC013 D](ABC013/D.md) | 阿弥陀 | 周期（巡回） | [D.py](ABC013/D.py) |
+| [ABC014 C](ABC014/C.md) | AtColor | いもす法 | [C.py](ABC014/C.py) |
+| [ABC014 D](ABC014/D.md) | 閉路 | 最小共通祖先（LCA） | [D.py](ABC014/D.py) |
+| [ABC015 C](ABC015/C.md) | 高橋くんのバグ探し | 全探索 | [C.py](ABC015/C.py) |
+| [ABC015 D](ABC015/D.md) | 高橋くんの苦悩 | ナップサックDP | [D.py](ABC015/D.py) |
 
 ## ABC171～179（D・E問題）
 
