@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1880 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1920 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -2112,3 +2112,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC446 E](ABC446/E.md) | Multiple-Free Sequences | 隣り合う2つの組を頂点にして、行き先をたどる | [E.py](ABC446/E.py) |
 | [ABC446 F](ABC446/F.md) | Reachable Set 2 | 頂点を番号順に加えながら、探索を続ける | [F.py](ABC446/F.py) |
 | [ABC446 G](ABC446/G.md) | 221 Subsequence | 一番左から取ると決めれば、同じ数列を1回だけ数えられる | [G.py](ABC446/G.py) |
+| [ABC447 C](ABC447/C.md) | Insert and Erase A | A 以外の文字は動かせない | [C.py](ABC447/C.py) |
+| [ABC447 D](ABC447/D.md) | Take ABC 2 | できかけの個数を持って、前から貪欲に | [D.py](ABC447/D.py) |
+| [ABC447 E](ABC447/E.md) | Divide Graph | 高い辺から順に残し、2つになったら切る | [E.py](ABC447/E.py) |
+| [ABC447 F](ABC447/F.md) | Centipede Graph | 次数で条件を言いかえて、木の直径のように求める | [F.py](ABC447/F.py) |
+| [ABC447 G](ABC447/G.md) | Div. 1 & Div. 2 | 使う可能性のある候補だけを残す | [G.py](ABC447/G.py) |
+| [ABC448 C](ABC448/C.md) | Except and Min | 小さい方から6個だけ覚えておく | [C.py](ABC448/C.py) |
+| [ABC448 D](ABC448/D.md) | Integer-duplicated Path | 入るときに数え、出るときにもどす | [D.py](ABC448/D.py) |
+| [ABC448 E](ABC448/E.md) | Simple Division | M × 10007 で割った余りを求める | [E.py](ABC448/E.py) |
+| [ABC448 F](ABC448/F.md) | Authentic Traveling Salesman Problem | 細長い帯に分けて、上下にじぐざぐ | [F.py](ABC448/F.py) |
+| [ABC448 G](ABC448/G.md) | Conquest | BAN しても変わらない相手をまとめ、小さいゲームにする | [G.py](ABC448/G.py) |
+| [ABC449 C](ABC449/C.md) | Comfortable Distance | 文字ごとの個数を、窓を動かしながら持つ | [C.py](ABC449/C.py) |
+| [ABC449 D](ABC449/D.md) | Make Target 2 | x を決めて、y を内側と外側に分ける | [D.py](ABC449/D.py) |
+| [ABC449 E](ABC449/E.md) | A += v | 回数の少ない数が、番号順に1回ずつ加わる | [E.py](ABC449/E.py) |
+| [ABC449 F](ABC449/F.md) | Grid Clipping | 黒いマスの間のすき間を、セグメント木で足す | [F.py](ABC449/F.py) |
+| [ABC449 G](ABC449/G.md) | Many Repunit Sum 2 | 9倍して、10 の累乗の和に直す | [G.py](ABC449/G.py) |
+| [ABC450 C](ABC450/C.md) | Puddles | 外側の白を先に塗り、残りを数える | [C.py](ABC450/C.py) |
+| [ABC450 D](ABC450/D.md) | Minimize Range | K で割った余りを、輪に並べる | [D.py](ABC450/D.py) |
+| [ABC450 E](ABC450/E.md) | Fibonacci String | 前の文字列が、いつも先頭にある | [E.py](ABC450/E.py) |
+| [ABC450 F](ABC450/F.md) | Strongly Connected 2 | つながらない切れ目を決めて、包除原理 | [F.py](ABC450/F.py) |
+| [ABC450 G](ABC450/G.md) | Random Subtraction | 2つの数の符号の積の期待値だけを求める | [G.py](ABC450/G.py) |
+
+## ABC451～460
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC451 C](ABC451/C.md) | Understory | 一番低い木から取り出す | [C.py](ABC451/C.py) |
+| [ABC451 D](ABC451/D.md) | Concat Power of 2 | 短い数から、桁数ごとに全部作る | [D.py](ABC451/D.py) |
+| [ABC451 E](ABC451/E.md) | Tree Distance | 候補の木は1つだけ。作って確かめる | [E.py](ABC451/E.py) |
+| [ABC451 F](ABC451/F.md) | Make Bipartite 3 | 色を持つ Union-Find で、少ない方を足す | [F.py](ABC451/F.py) |
+| [ABC451 G](ABC451/G.md) | Minimum XOR Walk | 輪の XOR の基底で小さくしてから、組を数える | [G.py](ABC451/G.py) |
+| [ABC452 C](ABC452/C.md) | Fishbones | 「長さと場所」ごとに、使える文字を調べておく | [C.py](ABC452/C.py) |
+| [ABC452 D](ABC452/D.md) | No-Subsequence Substring | T を含む一番短い部分の、左はしを覚える | [D.py](ABC452/D.py) |
+| [ABC452 E](ABC452/E.md) | You WILL Like Sigma Problem | i mod j = i − j × ⌊i ÷ j⌋ | [E.py](ABC452/E.py) |
+| [ABC452 F](ABC452/F.md) | Interval Inversion Count | 転倒数が K 以下、K − 1 以下の区間を数える | [F.py](ABC452/F.py) |
+| [ABC452 G](ABC452/G.md) | 221 Substring | かたまりを1文字にして、違う部分文字列を数える | [G.py](ABC452/G.py) |
+| [ABC453 C](ABC453/C.md) | Sneaking Glances | 行ける場所と、通り過ぎた回数を全部作る | [C.py](ABC453/C.py) |
+| [ABC453 D](ABC453/D.md) | Go Straight | 「どの向きで来たか」も状態にする | [D.py](ABC453/D.py) |
+| [ABC453 E](ABC453/E.md) | Team Division | チームの人数を決めて、だれがどちらに入れるかを数える | [E.py](ABC453/E.py) |
+| [ABC453 F](ABC453/F.md) | Avoid Division | 葉だけが大切。ずらして並べると、どの辺もまたぐ | [F.py](ABC453/F.py) |
+| [ABC453 G](ABC453/G.md) | Copy Query | 変わった所だけを新しく作る木 | [G.py](ABC453/G.py) |
+| [ABC454 C](ABC454/C.md) | Straw Millionaire | 交換できるものを矢印にして、たどる | [C.py](ABC454/C.py) |
+| [ABC454 D](ABC454/D.md) | (xx) | どちらも、一番短い形に直してくらべる | [D.py](ABC454/D.py) |
+| [ABC454 E](ABC454/E.md) | LRUD Moving | 2行ずつの組に分けて、穴のある組だけ縦にじぐざぐ | [E.py](ABC454/E.py) |
+| [ABC454 F](ABC454/F.md) | Make it Palindrome 2 | 左右の差の階段を、上がるか下がるか選ぶ | [F.py](ABC454/F.py) |
+| [ABC454 G](ABC454/G.md) | Mode in the Subtree | 大きい子の分を残して、小さい方だけを加える | [G.py](ABC454/G.py) |
