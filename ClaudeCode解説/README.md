@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 850 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 886 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -987,3 +987,39 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC252 Ex](ABC252/Ex.md) | K-th beautiful Necklace | 半分に分けて、上のビットから決める | [Ex.py](ABC252/Ex.py) |
 | [ABC252 F](ABC252/F.md) | Bread | 逆から見て、短いものからくっつける | [F.py](ABC252/F.py) |
 | [ABC252 G](ABC252/G.md) | Pre-Order | 最初の部分木で切る区間DP | [G.py](ABC252/G.py) |
+| [ABC253 C](ABC253/C.md) | Max - Min Query | 個数の辞書と、両端のヒープ | [C.py](ABC253/C.py) |
+| [ABC253 D](ABC253/D.md) | FizzBuzz Sum Hard | 全体から倍数を引いて、重なりを足す | [D.py](ABC253/D.py) |
+| [ABC253 E](ABC253/E.md) | Distance Sequence | 累積和で両側の合計を求める | [E.py](ABC253/E.py) |
+| [ABC253 Ex](ABC253/Ex.md) | We Love Forest | 集合ごとに木と森を数える | [Ex.py](ABC253/Ex.py) |
+| [ABC253 F](ABC253/F.md) | Operations on a Matrix | 書きかえた時からの増え分 | [F.py](ABC253/F.py) |
+| [ABC253 G](ABC253/G.md) | Swap Many Times | 1つのxの分は「最後を先頭へ」 | [G.py](ABC253/G.py) |
+| [ABC254 C](ABC254/C.md) | K Swap | K個おきのグループごとに並べ替え | [C.py](ABC254/C.py) |
+| [ABC254 D](ABC254/D.md) | Together Square | 平方数を取り除いた残りが同じ | [D.py](ABC254/D.py) |
+| [ABC254 E](ABC254/E.md) | Small d and k | 近くの頂点だけを調べる | [E.py](ABC254/E.py) |
+| [ABC254 Ex](ABC254/Ex.md) | Multiply or Divide by 2 | 大きいものから合わせる | [Ex.py](ABC254/Ex.py) |
+| [ABC254 F](ABC254/F.md) | Rectangle GCD | 差の最大公約数にする | [F.py](ABC254/F.py) |
+| [ABC254 G](ABC254/G.md) | Elevators | 上へ行けるだけ行くジャンプ | [G.py](ABC254/G.py) |
+| [ABC255 C](ABC255/C.md) | ±1 Operation 1 | 等差数列の両端と、近い2つ | [C.py](ABC255/C.py) |
+| [ABC255 D](ABC255/D.md) | ±1 Operation 2 | 並べ替えて累積和 | [D.py](ABC255/D.py) |
+| [ABC255 E](ABC255/E.md) | Lucky Numbers | 最初の数を決めると全部決まる | [E.py](ABC255/E.py) |
+| [ABC255 Ex](ABC255/Ex.md) | Range Harvest Query | 最後に収穫した日を区間で持つ | [Ex.py](ABC255/Ex.py) |
+| [ABC255 F](ABC255/F.md) | Pre-order and In-order | 根を見つけて、左右に分ける | [F.py](ABC255/F.py) |
+| [ABC255 G](ABC255/G.md) | Constrained Nim | 特別な山だけグランディ数を調べる | [G.py](ABC255/G.py) |
+| [ABC256 C](ABC256/C.md) | Filling 3x3 array | 左上の4マスを決めると全部決まる | [C.py](ABC256/C.py) |
+| [ABC256 D](ABC256/D.md) | Union of Interval | 並べ替えて、つながる間は伸ばす | [D.py](ABC256/D.py) |
+| [ABC256 E](ABC256/E.md) | Takahashi's Anguish | 輪ごとに、一番小さい不満をがまんする | [E.py](ABC256/E.py) |
+| [ABC256 Ex](ABC256/Ex.md) | I like Query Problem | 全部同じ値の区間はまとめて割る | [Ex.py](ABC256/Ex.py) |
+| [ABC256 F](ABC256/F.md) | Cumulative Cumulative Cumulative Sum | 式を展開して、3つのBITに分ける | [F.py](ABC256/F.py) |
+| [ABC256 G](ABC256/G.md) | Black and White Stones | 頂点の色で2×2の行列 | [G.py](ABC256/G.py) |
+| [ABC257 C](ABC257/C.md) | Robot Takahashi | 体重の順に、境目を動かす | [C.py](ABC257/C.py) |
+| [ABC257 D](ABC257/D.md) | Jumping Takahashi 2 | 一番きつい1回を最小にする | [D.py](ABC257/D.py) |
+| [ABC257 E](ABC257/E.md) | Addition and Multiplication 2 | 桁数を最大にしてから、上の桁を大きく | [E.py](ABC257/E.py) |
+| [ABC257 Ex](ABC257/Ex.md) | Dice Sum 2 | 2次式を直線の最大値にする | [Ex.py](ABC257/Ex.py) |
+| [ABC257 F](ABC257/F.md) | Teleporter Setting | 行き先未定の町を0番とする | [F.py](ABC257/F.py) |
+| [ABC257 G](ABC257/G.md) | Prefix Concatenation | Zアルゴリズムと、届く範囲のジャンプ | [G.py](ABC257/G.py) |
+| [ABC258 C](ABC258/C.md) | Rotation | 文字列を動かさず、先頭の位置を動かす | [C.py](ABC258/C.py) |
+| [ABC258 D](ABC258/D.md) | Trophy | どこまで進むかを決める | [D.py](ABC258/D.py) |
+| [ABC258 E](ABC258/E.md) | Packing Potatoes | 次の箱の始まりをたどって、周期を見つける | [E.py](ABC258/E.py) |
+| [ABC258 Ex](ABC258/Ex.md) | Odd Steps | 偶奇で分けた合計を、行列で速く進める | [Ex.py](ABC258/Ex.py) |
+| [ABC258 F](ABC258/F.md) | Main Street | 大通りまでの出口を4つずつ試す | [F.py](ABC258/F.py) |
+| [ABC258 G](ABC258/G.md) | Triangle | 行列の掛け算で三角形を数える | [G.py](ABC258/G.py) |
