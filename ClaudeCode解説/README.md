@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1760 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1800 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1982,3 +1982,43 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC422 E](ABC422/E.md) | Colinear | でたらめに2点を選べば、4分の1で当たる | [E.py](ABC422/E.py) |
 | [ABC422 F](ABC422/F.md) | Eat and Ride | 残りの辺の数を決めておく | [F.py](ABC422/F.py) |
 | [ABC422 G](ABC422/G.md) | Balls and Boxes | 区別しないなら足し算の DP、区別するならたたみ込み | [G.py](ABC422/G.py) |
+| [ABC423 C](ABC423/C.md) | Lock All Doors | 一番遠い開いたドアまで行って、もどりながら閉める | [C.py](ABC423/C.py) |
+| [ABC423 D](ABC423/D.md) | Long Waiting | 帰る時刻の早い順に、席を空ける | [D.py](ABC423/D.py) |
+| [ABC423 E](ABC423/E.md) | Sum of Subarrays | 数ごとに、何回足されるかを数える | [E.py](ABC423/E.py) |
+| [ABC423 F](ABC423/F.md) | Loud Cicada | 「ちょうど M 種類」の包除原理 | [F.py](ABC423/F.py) |
+| [ABC423 G](ABC423/G.md) | Small Multiple 2 | 付け足す桁数を増やしながら、前と後ろに分ける | [G.py](ABC423/G.py) |
+| [ABC424 C](ABC424/C.md) | New Skill Acquired | 習得したスキルから、次に習得できるスキルへ | [C.py](ABC424/C.py) |
+| [ABC424 D](ABC424/D.md) | 2x2 Erasing 2 | 1行上の形だけを覚える | [D.py](ABC424/D.py) |
+| [ABC424 E](ABC424/E.md) | Cut in Half | 同じ長さの棒をまとめて半分にする | [E.py](ABC424/E.py) |
+| [ABC424 F](ABC424/F.md) | Adding Chords | でたらめな数の XOR で、交わりを調べる | [F.py](ABC424/F.py) |
+| [ABC424 G](ABC424/G.md) | Set list | 人数の多い曲から順に選ぶナップサック | [G.py](ABC424/G.py) |
+| [ABC425 C](ABC425/C.md) | Rotate and Sum Query | 先頭の場所をずらし、累積和は2周分 | [C.py](ABC425/C.py) |
+| [ABC425 D](ABC425/D.md) | Ulam-Warburton Automaton | 新しく黒くなったマスの隣だけを見る | [D.py](ABC425/D.py) |
+| [ABC425 E](ABC425/E.md) | Count Sequences 2 | 割り算のできない余りは、パスカルの三角形 | [E.py](ABC425/E.py) |
+| [ABC425 F](ABC425/F.md) | Inserting Process | 続く同じ文字は、1つだけを代表にする | [F.py](ABC425/F.py) |
+| [ABC425 G](ABC425/G.md) | Sum of Min of XOR | トライ木の部分ごとに、全部の x の合計を求めておく | [G.py](ABC425/G.py) |
+| [ABC426 C](ABC426/C.md) | Upgrade Required | 古いバージョンは、一度なくなれば終わり | [C.py](ABC426/C.py) |
+| [ABC426 D](ABC426/D.md) | Pop and Insert | 残すかたまりを1つ決める | [D.py](ABC426/D.py) |
+| [ABC426 E](ABC426/E.md) | Closest Moment | 相手から見た動きは、点と線分の距離 | [E.py](ABC426/E.py) |
+| [ABC426 F](ABC426/F.md) | Clearance | 商品ごとに、売り切れる注文を先に求める | [F.py](ABC426/F.py) |
+| [ABC426 G](ABC426/G.md) | Range Knapsack Query | 真ん中で分けて、左右のナップサックを合わせる | [G.py](ABC426/G.py) |
+| [ABC427 C](ABC427/C.md) | Bipartize | 2色の塗り方を全部試す | [C.py](ABC427/C.py) |
+| [ABC427 D](ABC427/D.md) | The Simple Game | 最後から逆に、勝ち負けを決める | [D.py](ABC427/D.py) |
+| [ABC427 E](ABC427/E.md) | Wind Cleaning | ゴミではなく、自分とマス目を動かす | [E.py](ABC427/E.py) |
+| [ABC427 F](ABC427/F.md) | Not Adjacent | 前半と後半に分け、つなぎ目だけ気をつける | [F.py](ABC427/F.py) |
+| [ABC427 G](ABC427/G.md) | Takahashi's Expectation 2 | がっかりする回数の、境目だけを持つ | [G.py](ABC427/G.py) |
+| [ABC428 C](ABC428/C.md) | Brackets Stack Query | 深さと、今までの深さの最小を積む | [C.py](ABC428/C.py) |
+| [ABC428 D](ABC428/D.md) | 183184 | 桁数ごとに、平方数の個数を平方根で数える | [D.py](ABC428/D.py) |
+| [ABC428 E](ABC428/E.md) | Farthest Vertex | 一番遠いのは、直径の両はしのどちらか | [E.py](ABC428/E.py) |
+| [ABC428 F](ABC428/F.md) | Pyramid Alignment | 同じ方にそろったかたまりを、スタックに積む | [F.py](ABC428/F.py) |
+| [ABC428 G](ABC428/G.md) | Necklace | バーンサイドの定理と、かけ算の世界の log | [G.py](ABC428/G.py) |
+| [ABC429 C](ABC429/C.md) | Odd One Subsequence | 同じ値の2つと、違う1つ | [C.py](ABC429/C.py) |
+| [ABC429 D](ABC429/D.md) | On AtCoder Conference | 次に会う人が同じ出発点をまとめる | [D.py](ABC429/D.py) |
+| [ABC429 E](ABC429/E.md) | Hit and Away | 近い安全な頂点を、2つまで覚える幅優先探索 | [E.py](ABC429/E.py) |
+| [ABC429 F](ABC429/F.md) | Shortest Path Query | 3行の迷路は、もどらなくてよい | [F.py](ABC429/F.py) |
+| [ABC429 G](ABC429/G.md) | Sum of Pow of Mod of Linear | 回る動きを、小さい範囲にまとめていく | [G.py](ABC429/G.py) |
+| [ABC430 C](ABC430/C.md) | Truck Driver | 左はしごとに、右はしの範囲を求める | [C.py](ABC430/C.py) |
+| [ABC430 D](ABC430/D.md) | Neighbor Distance | 逆から見て、連結リストから人を取り除く | [D.py](ABC430/D.py) |
+| [ABC430 E](ABC430/E.md) | Shift String | A を2周分ならべて、B を探す | [E.py](ABC430/E.py) |
+| [ABC430 F](ABC430/F.md) | Back and Forth Filling | 必ず左にある数と、必ず右にある数を数える | [F.py](ABC430/F.py) |
+| [ABC430 G](ABC430/G.md) | Range Set Modifying Query | 要素ごとに「入っている区間」の切れ目を持つ | [G.py](ABC430/G.py) |
