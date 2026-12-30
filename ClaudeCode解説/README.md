@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1560 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1600 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1762,3 +1762,43 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC382 E](ABC382/E.md) | Expansion Packs | 1パックで出るレアの枚数の確率を先に求める | [E.py](ABC382/E.py) |
 | [ABC382 F](ABC382/F.md) | Falling Bars | 下にあるバーから順に、落ちる場所を決める | [F.py](ABC382/F.py) |
 | [ABC382 G](ABC382/G.md) | Tile Distance 3 | ブロックの辺を点と見て、その間の距離を式にする | [G.py](ABC382/G.py) |
+| [ABC383 C](ABC383/C.md) | Humidifier 3 | 全部の加湿器から、同時に幅優先探索 | [C.py](ABC383/C.py) |
+| [ABC383 D](ABC383/D.md) | 9 Divisors | 約数が 9 個になる形は2つだけ | [D.py](ABC383/D.py) |
+| [ABC383 E](ABC383/E.md) | Sum of Max Matching | 辺を軽い順につないで、そのたびに組を作る | [E.py](ABC383/E.py) |
+| [ABC383 F](ABC383/F.md) | Diversity | 色ごとにまとめて、最初の1個だけボーナス | [F.py](ABC383/F.py) |
+| [ABC383 G](ABC383/G.md) | Bar Cover | 半分に分けて、凸な列を合わせる | [G.py](ABC383/G.py) |
+| [ABC384 C](ABC384/C.md) | Perfect Standings | 31 通りの名前を作って並べ替える | [C.py](ABC384/C.py) |
+| [ABC384 D](ABC384/D.md) | Repeated Sequence | 何周分かを引いて、2周分を調べる | [D.py](ABC384/D.py) |
+| [ABC384 E](ABC384/E.md) | Takahashi is Slime 2 | 隣の一番弱いスライムから吸収する | [E.py](ABC384/E.py) |
+| [ABC384 F](ABC384/F.md) | Double Sum 2 | 2^k で割り切れる組の合計の差を取る | [F.py](ABC384/F.py) |
+| [ABC384 G](ABC384/G.md) | Abs Sum | 大きいかたまりに分けて、はしだけ別に計算 | [G.py](ABC384/G.py) |
+| [ABC385 C](ABC385/C.md) | Illuminate Buildings | 間隔を決めて、続く個数を数える | [C.py](ABC385/C.py) |
+| [ABC385 D](ABC385/D.md) | Santa Claus 2 | 通った家を飛ばしながら進む | [D.py](ABC385/D.py) |
+| [ABC385 E](ABC385/E.md) | Snowflake Tree | 中心を決めて、隣の頂点を次数の順に見る | [E.py](ABC385/E.py) |
+| [ABC385 F](ABC385/F.md) | Visible Buildings | 隣同士の屋上を結ぶ線が、x = 0 と交わる高さ | [F.py](ABC385/F.py) |
+| [ABC385 G](ABC385/G.md) | Counting Buildings | 一番高いビルで左右に分けて、スターリング数 | [G.py](ABC385/G.py) |
+| [ABC386 C](ABC386/C.md) | Operate 1 | 最初に違う所から後ろをくらべる | [C.py](ABC386/C.py) |
+| [ABC386 D](ABC386/D.md) | Diagonal Separation | 白の右下に黒があったらだめ | [D.py](ABC386/D.py) |
+| [ABC386 E](ABC386/E.md) | Maximize XOR | K が大きければ、選ばない方を選ぶ | [E.py](ABC386/E.py) |
+| [ABC386 F](ABC386/F.md) | Operate K | 操作の回数ごとに、一番遠くまで進む | [F.py](ABC386/F.py) |
+| [ABC386 G](ABC386/G.md) | Many MST | 重み t 以下の辺だけのグラフの、つながった部分の数 | [G.py](ABC386/G.py) |
+| [ABC387 C](ABC387/C.md) | Snake Numbers | 先頭の数字で分けて、残りの桁を数える | [C.py](ABC387/C.py) |
+| [ABC387 D](ABC387/D.md) | Snaky Walk | 「次は縦か横か」も状態に入れる | [D.py](ABC387/D.py) |
+| [ABC387 E](ABC387/E.md) | Digit Sum Divisible 2 | 桁の合計が 8 で、8 の倍数 | [E.py](ABC387/E.py) |
+| [ABC387 F](ABC387/F.md) | Count Arrays | 輪は同じ値、残りは木の DP | [F.py](ABC387/F.py) |
+| [ABC387 G](ABC387/G.md) | Prime Circuit | 奇数の素数の長さの輪が、頂点を共有しない | [G.py](ABC387/G.py) |
+| [ABC388 C](ABC388/C.md) | Various Kagamimochi | 並んでいるので、二分探索 | [C.py](ABC388/C.py) |
+| [ABC388 D](ABC388/D.md) | Coming of Age Celebration | 石を渡す年の範囲を、いもす法で足す | [D.py](ABC388/D.py) |
+| [ABC388 E](ABC388/E.md) | Simultaneous Kagamimochi | 小さい半分と、大きい半分を組にする | [E.py](ABC388/E.py) |
+| [ABC388 F](ABC388/F.md) | Dangerous Sugoroku | 直前 B マスに行けるかどうかを、ビットで持つ | [F.py](ABC388/F.py) |
+| [ABC388 G](ABC388/G.md) | Simultaneous Kagamimochi 2 | K 組作れる条件を、区間の最大の式に直す | [G.py](ABC388/G.py) |
+| [ABC389 C](ABC389/C.md) | Snake Queue | 座標を減らさずに、累積和で答える | [C.py](ABC389/C.py) |
+| [ABC389 D](ABC389/D.md) | Squares in Circle | 列ごとに、入る正方形の数を数える | [D.py](ABC389/D.py) |
+| [ABC389 E](ABC389/E.md) | Square Price | 1個ずつの値段に直して、上限を二分探索 | [E.py](ABC389/E.py) |
+| [ABC389 F](ABC389/F.md) | Rated Range | 順番が変わらないので、範囲で 1 を足す | [F.py](ABC389/F.py) |
+| [ABC389 G](ABC389/G.md) | Odd Even Graph | 距離ごとの層を重ねる。多項式は、点での値で計算 | [G.py](ABC389/G.py) |
+| [ABC390 C](ABC390/C.md) | Paint to make a rectangle | 黒をちょうど囲む長方形を調べる | [C.py](ABC390/C.py) |
+| [ABC390 D](ABC390/D.md) | Stone XOR | グループ分けを全部作る | [D.py](ABC390/D.py) |
+| [ABC390 E](ABC390/E.md) | Vitamin Balance | ビタミンごとに DP して、目標の量を二分探索 | [E.py](ABC390/E.py) |
+| [ABC390 F](ABC390/F.md) | Double Sum 3 | 値 v があって v + 1 がない区間を数える | [F.py](ABC390/F.py) |
+| [ABC390 G](ABC390/G.md) | Permutation Concatenation | 後ろに並ぶ数の桁数を、母関数で数える | [G.py](ABC390/G.py) |
