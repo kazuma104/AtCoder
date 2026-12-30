@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1520 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1560 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1717,3 +1717,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC374 E](ABC374/E.md) | Sensor Optimization Dilemma 2 | 効率の悪い方の機械は、少ししか使わない | [E.py](ABC374/E.py) |
 | [ABC374 F](ABC374/F.md) | Shipping | 次に出荷できる日を状態にする | [F.py](ABC374/F.py) |
 | [ABC374 G](ABC374/G.md) | Only One Product Name | 行き来できるものをまとめて、最小の道の数を求める | [G.py](ABC374/G.py) |
+| [ABC375 C](ABC375/C.md) | Spiral Rotation | マスごとに、何回まわるかを数える | [C.py](ABC375/C.py) |
+| [ABC375 D](ABC375/D.md) | ABA | 真ん中の位置を、両はしの差で数える | [D.py](ABC375/D.py) |
+| [ABC375 E](ABC375/E.md) | 3 Team Division | 2つのチームの強さを状態にする | [E.py](ABC375/E.py) |
+| [ABC375 F](ABC375/F.md) | Road Blocked | 逆から見て、道路を加えていく | [F.py](ABC375/F.py) |
+| [ABC375 G](ABC375/G.md) | Road Blocked 2 | 最短の道の辺を、距離の区間として並べる | [G.py](ABC375/G.py) |
+| [ABC376 C](ABC376/C.md) | Prepare Another Box | 大きい順に合わせて、余った1つの大きさ | [C.py](ABC376/C.py) |
+| [ABC376 D](ABC376/D.md) | Cycle | 1から出て、1にもどる辺を持つ頂点を探す | [D.py](ABC376/D.py) |
+| [ABC376 E](ABC376/E.md) | Max × Sum | 最大の A を決めて、B の小さい K 個 | [E.py](ABC376/E.py) |
+| [ABC376 F](ABC376/F.md) | Hands on Ring (Hard) | 指示された手の場所は決まるので、もう一方だけ覚える | [F.py](ABC376/F.py) |
+| [ABC376 G](ABC376/G.md) | Treasure Hunting | 価値の割合が大きいかたまりを、親にくっつける | [G.py](ABC376/G.py) |
+| [ABC377 C](ABC377/C.md) | Avoid Knight Attack | 取られるマスを集合に入れる | [C.py](ABC377/C.py) |
+| [ABC377 D](ABC377/D.md) | Many Segments 2 | 右はしごとに、左はしの下限を持つ | [D.py](ABC377/D.py) |
+| [ABC377 E](ABC377/E.md) | Permute K times 2 | 進む数が毎回2倍になる | [E.py](ABC377/E.py) |
+| [ABC377 F](ABC377/F.md) | Avoid Queen Attack | 行と列を引いてから、斜めの線を1本ずつ引く | [F.py](ABC377/F.py) |
+| [ABC377 G](ABC377/G.md) | Edit to Match | トライ木の頂点に、一番近い終わりを記録する | [G.py](ABC377/G.py) |
+| [ABC378 C](ABC378/C.md) | Repeating | 最後に出た場所を辞書で持つ | [C.py](ABC378/C.py) |
+| [ABC378 D](ABC378/D.md) | Count Simple Paths | 全部のマスから、深さ優先探索 | [D.py](ABC378/D.py) |
+| [ABC378 E](ABC378/E.md) | Mod Sigma Problem | 余りがマイナスになる組の数だけ M を足す | [E.py](ABC378/E.py) |
+| [ABC378 F](ABC378/F.md) | Add One Edge 2 | 次数3のかたまりのまわりの、次数2の頂点 | [F.py](ABC378/F.py) |
+| [ABC378 G](ABC378/G.md) | Everlasting LIDS | 長方形から角を1つ取ったヤング図形 | [G.py](ABC378/G.py) |
+| [ABC379 C](ABC379/C.md) | Sowing Stones | 右から順に、空きの数を数える | [C.py](ABC379/C.py) |
+| [ABC379 D](ABC379/D.md) | Home Garden | 高さではなく、植えた時刻を覚える | [D.py](ABC379/D.py) |
+| [ABC379 E](ABC379/E.md) | Sum of All Substrings | 桁ごとの合計を求めて、最後に繰り上げる | [E.py](ABC379/E.py) |
+| [ABC379 F](ABC379/F.md) | Buildings 2 | l から見えるもののうち、r より右のもの | [F.py](ABC379/F.py) |
+| [ABC379 G](ABC379/G.md) | Count Grid 3-coloring | 短い方の幅の、色の並びを状態にする | [G.py](ABC379/G.py) |
+| [ABC380 C](ABC380/C.md) | Move Segment | 0 と 1 のかたまりに分けて、入れかえる | [C.py](ABC380/C.py) |
+| [ABC380 D](ABC380/D.md) | Strange Mirroring | 何回ひっくり返されたかは、1 のビットの数 | [D.py](ABC380/D.py) |
+| [ABC380 E](ABC380/E.md) | 1D Bucket Tool | 同じ色の範囲を1つにまとめていく | [E.py](ABC380/E.py) |
+| [ABC380 F](ABC380/F.md) | Exchange Game | 手札と場のカードの分かれ方を、全部調べる | [F.py](ABC380/F.py) |
+| [ABC380 G](ABC380/G.md) | Another Shuffle Window | 窓の中の転倒数だけが、平均の値に変わる | [G.py](ABC380/G.py) |
+
+## ABC381～390
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC381 C](ABC381/C.md) | 11/22 Substring | / の両側にのばす | [C.py](ABC381/C.py) |
+| [ABC381 D](ABC381/D.md) | 1122 Substring | 2つずつの組で、しゃくとり | [D.py](ABC381/D.py) |
+| [ABC381 E](ABC381/E.md) | 11/22 Subsequence | 真ん中の / を二分探索で選ぶ | [E.py](ABC381/E.py) |
+| [ABC381 F](ABC381/F.md) | 1122 Subsequence | 使った値の集合ごとに、一番早い終わりを持つ | [F.py](ABC381/F.py) |
+| [ABC381 G](ABC381/G.md) | Fibonacci Product | フィボナッチ型の数列の積を、√ずつに分けて計算 | [G.py](ABC381/G.py) |
+| [ABC382 C](ABC382/C.md) | Kaiten Sushi | 新しく食べられる美味しさが増えた所だけ見る | [C.py](ABC382/C.py) |
+| [ABC382 D](ABC382/D.md) | Keep Distance | 残りの余裕を見ながら、深さ優先探索 | [D.py](ABC382/D.py) |
+| [ABC382 E](ABC382/E.md) | Expansion Packs | 1パックで出るレアの枚数の確率を先に求める | [E.py](ABC382/E.py) |
+| [ABC382 F](ABC382/F.md) | Falling Bars | 下にあるバーから順に、落ちる場所を決める | [F.py](ABC382/F.py) |
+| [ABC382 G](ABC382/G.md) | Tile Distance 3 | ブロックの辺を点と見て、その間の距離を式にする | [G.py](ABC382/G.py) |
