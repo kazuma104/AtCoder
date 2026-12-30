@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 294 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 374 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -361,6 +361,96 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC131 D](ABC131/D.md) | Megalomania | 〆切の早い順 | [D.py](ABC131/D.py) |
 | [ABC131 E](ABC131/E.md) | Friendships | 星の形から辺を足す | [E.py](ABC131/E.py) |
 | [ABC131 F](ABC131/F.md) | Must Be Rectangular! | x と y をつなぐ | [F.py](ABC131/F.py) |
+| [ABC132 C](ABC132/C.md) | Divide the Problems | 真ん中の2つ | [C.py](ABC132/C.py) |
+| [ABC132 D](ABC132/D.md) | Blue and Red Balls | 仕切りの考え方 | [D.py](ABC132/D.py) |
+| [ABC132 E](ABC132/E.md) | Hopscotch Addict | 状態を増やしたBFS | [E.py](ABC132/E.py) |
+| [ABC132 F](ABC132/F.md) | Small Products | 商が同じものをまとめるDP | [F.py](ABC132/F.py) |
+| [ABC133 C](ABC133/C.md) | Remainder Minimization 2019 | 余りの周期 | [C.py](ABC133/C.py) |
+| [ABC133 D](ABC133/D.md) | Rain Flows into Dams | 足し引きで1つを求める | [D.py](ABC133/D.py) |
+| [ABC133 E](ABC133/E.md) | Virus Tree 2 | 根から順に塗る | [E.py](ABC133/E.py) |
+| [ABC133 F](ABC133/F.md) | Colorful Tree | 根からの距離に分けて、まとめて答える | [F.py](ABC133/F.py) |
+| [ABC134 C](ABC134/C.md) | Exception Handling | 1番目と2番目 | [C.py](ABC134/C.py) |
+| [ABC134 D](ABC134/D.md) | Preparing Boxes | 大きい方から決める | [D.py](ABC134/D.py) |
+| [ABC134 E](ABC134/E.md) | Sequence Decomposing | 貪欲法 + 二分探索 | [E.py](ABC134/E.py) |
+| [ABC134 F](ABC134/F.md) | Permutation Oddness | 箱を後から決めるDP | [F.py](ABC134/F.py) |
+| [ABC135 C](ABC135/C.md) | City Savers | 貪欲法 | [C.py](ABC135/C.py) |
+| [ABC135 D](ABC135/D.md) | Digits Parade | 余りの桁DP | [D.py](ABC135/D.py) |
+| [ABC135 E](ABC135/E.md) | Golf | 場合分けと対称性 | [E.py](ABC135/E.py) |
+| [ABC135 F](ABC135/F.md) | Strings of Eternity | KMP法 + 輪の上の最長 | [F.py](ABC135/F.py) |
+| [ABC136 C](ABC136/C.md) | Build Stairs | 貪欲法 | [C.py](ABC136/C.py) |
+| [ABC136 D](ABC136/D.md) | Gathering Children | R と L の境目 | [D.py](ABC136/D.py) |
+| [ABC136 E](ABC136/E.md) | Max GCD | 約数を全部試す | [E.py](ABC136/E.py) |
+| [ABC136 F](ABC136/F.md) | Enclosed Points | 含まれない場合を引く | [F.py](ABC136/F.py) |
+| [ABC137 C](ABC137/C.md) | Green Bin | 並べ替えてそろえる | [C.py](ABC137/C.py) |
+| [ABC137 D](ABC137/D.md) | Summer Vacation | 後ろの日から考える | [D.py](ABC137/D.py) |
+| [ABC137 E](ABC137/E.md) | Coins Respawn | ベルマン・フォード法 | [E.py](ABC137/E.py) |
+| [ABC137 F](ABC137/F.md) | Polynomial Construction | フェルマーの小定理 | [F.py](ABC137/F.py) |
+| [ABC138 C](ABC138/C.md) | Alchemist | 小さい順に合成 | [C.py](ABC138/C.py) |
+| [ABC138 D](ABC138/D.md) | Ki | 木の累積和 | [D.py](ABC138/D.py) |
+| [ABC138 E](ABC138/E.md) | Strings of Impurity | 二分探索で次の文字を探す | [E.py](ABC138/E.py) |
+| [ABC138 F](ABC138/F.md) | Coincidence | 2進数の条件に言い換える桁DP | [F.py](ABC138/F.py) |
+| [ABC139 C](ABC139/C.md) | Lower | 連続の長さ | [C.py](ABC139/C.py) |
+| [ABC139 D](ABC139/D.md) | ModSum | 余りの最大 | [D.py](ABC139/D.py) |
+| [ABC139 E](ABC139/E.md) | League | 変わった所だけ調べるシミュレーション | [E.py](ABC139/E.py) |
+| [ABC139 F](ABC139/F.md) | Engines | 角度順の区間 | [F.py](ABC139/F.py) |
+| [ABC140 C](ABC140/C.md) | Maximal Value | 両方の条件の小さい方 | [C.py](ABC140/C.py) |
+| [ABC140 D](ABC140/D.md) | Face Produces Unhappiness | 境目を減らす | [D.py](ABC140/D.py) |
+| [ABC140 E](ABC140/E.md) | Second Sum | 大小の順に消す連結リスト | [E.py](ABC140/E.py) |
+| [ABC140 F](ABC140/F.md) | Many Slimes | 大きい順の貪欲法 | [F.py](ABC140/F.py) |
+
+## ABC141～150
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC141 C](ABC141/C.md) | Attack Survival | 正解数を数える | [C.py](ABC141/C.py) |
+| [ABC141 D](ABC141/D.md) | Powerful Discount Tickets | 優先度付きキュー | [D.py](ABC141/D.py) |
+| [ABC141 E](ABC141/E.md) | Who Says a Pun? | 長さで二分探索 | [E.py](ABC141/E.py) |
+| [ABC141 F](ABC141/F.md) | Xor Sum 3 | XORの基底 | [F.py](ABC141/F.py) |
+| [ABC142 C](ABC142/C.md) | Go to School | 逆に並べる | [C.py](ABC142/C.py) |
+| [ABC142 D](ABC142/D.md) | Disjoint Set of Common Divisors | 素因数の種類 | [D.py](ABC142/D.py) |
+| [ABC142 E](ABC142/E.md) | Get Everything | ビットDP | [E.py](ABC142/E.py) |
+| [ABC142 F](ABC142/F.md) | Pure | 最も短い閉路 | [F.py](ABC142/F.py) |
+| [ABC143 C](ABC143/C.md) | Slimes | 隣との違いを数える | [C.py](ABC143/C.py) |
+| [ABC143 D](ABC143/D.md) | Triangles | 2つの位置を動かす | [D.py](ABC143/D.py) |
+| [ABC143 E](ABC143/E.md) | Travel by Car | ワーシャル・フロイド法を2回 | [E.py](ABC143/E.py) |
+| [ABC143 F](ABC143/F.md) | Distinct Numbers | 逆に考える | [F.py](ABC143/F.py) |
+| [ABC144 C](ABC144/C.md) | Walk on Multiplication Table | 約数の組 | [C.py](ABC144/C.py) |
+| [ABC144 D](ABC144/D.md) | Water Bottle | 図形と三角関数 | [D.py](ABC144/D.py) |
+| [ABC144 E](ABC144/E.md) | Gluttony | 答えで二分探索 | [E.py](ABC144/E.py) |
+| [ABC144 F](ABC144/F.md) | Fork in the Road | 期待値と、訪れる確率 | [F.py](ABC144/F.py) |
+| [ABC145 C](ABC145/C.md) | Average Length | 平均は「ペアごと」に考える | [C.py](ABC145/C.py) |
+| [ABC145 D](ABC145/D.md) | Knight | 移動の種類ごとの回数 | [D.py](ABC145/D.py) |
+| [ABC145 E](ABC145/E.md) | All-you-can-eat | 最後の1つを特別扱いするナップサック | [E.py](ABC145/E.py) |
+| [ABC145 F](ABC145/F.md) | Laminate | 取り除く列を選ぶDP | [F.py](ABC145/F.py) |
+| [ABC146 C](ABC146/C.md) | Buy an Integer | 値段で二分探索 | [C.py](ABC146/C.py) |
+| [ABC146 D](ABC146/D.md) | Coloring Edges on Tree | 木の辺の塗り分け | [D.py](ABC146/D.py) |
+| [ABC146 E](ABC146/E.md) | Rem of Sum is Num | 式を変形して辞書で数える | [E.py](ABC146/E.py) |
+| [ABC146 F](ABC146/F.md) | Sugoroku | ゴールから逆に進む | [F.py](ABC146/F.py) |
+| [ABC147 C](ABC147/C.md) | HonestOrUnkind2 | bit全探索で証言を確かめる | [C.py](ABC147/C.py) |
+| [ABC147 D](ABC147/D.md) | Xor Sum 4 | 桁ごとに考える | [D.py](ABC147/D.py) |
+| [ABC147 E](ABC147/E.md) | Balanced Path | ビットセットのDP | [E.py](ABC147/E.py) |
+| [ABC147 F](ABC147/F.md) | Sum Difference | 区間の和集合 | [F.py](ABC147/F.py) |
+| [ABC148 C](ABC148/C.md) | Snack | 最小公倍数 | [C.py](ABC148/C.py) |
+| [ABC148 D](ABC148/D.md) | Brick Break | 順番に探す | [D.py](ABC148/D.py) |
+| [ABC148 E](ABC148/E.md) | Double Factorial | 5の個数を数える | [E.py](ABC148/E.py) |
+| [ABC148 F](ABC148/F.md) | Playing Tag on Tree | 逃げ切れる一番遠い場所 | [F.py](ABC148/F.py) |
+| [ABC149 C](ABC149/C.md) | Next Prime | 素数を順に試す | [C.py](ABC149/C.py) |
+| [ABC149 D](ABC149/D.md) | Prediction and Restriction | K 個おきに分ける | [D.py](ABC149/D.py) |
+| [ABC149 E](ABC149/E.md) | Handshake | 上から M 番目を二分探索 | [E.py](ABC149/E.py) |
+| [ABC149 F](ABC149/F.md) | Surrounded Nodes | 期待値を辺に分ける | [F.py](ABC149/F.py) |
+| [ABC150 C](ABC150/C.md) | Count Order | 順列を全部並べる | [C.py](ABC150/C.py) |
+| [ABC150 D](ABC150/D.md) | Semi Common Multiple | 半分にして最小公倍数 | [D.py](ABC150/D.py) |
+| [ABC150 E](ABC150/E.md) | Change a Little Bit | 1つずつの貢献を数える | [E.py](ABC150/E.py) |
+| [ABC150 F](ABC150/F.md) | Xor Shift | 隣同士のXORで比べる | [F.py](ABC150/F.py) |
+
+## ABC151～160
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC151 C](ABC151/C.md) | Welcome to AtCoder | 問題ごとに状態を持つ | [C.py](ABC151/C.py) |
+| [ABC151 D](ABC151/D.md) | Maze Master | 全部のマスからBFS | [D.py](ABC151/D.py) |
+| [ABC151 E](ABC151/E.md) | Max-Min Sums | 最大になる回数を数える | [E.py](ABC151/E.py) |
+| [ABC151 F](ABC151/F.md) | Enclose All | 候補の中心を全部試す | [F.py](ABC151/F.py) |
 
 ## ABC171～180
 
