@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1720 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1760 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1937,3 +1937,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC414 E](ABC414/E.md) | Count A%B=C | b を決めて、割り切れない a を数える | [E.py](ABC414/E.py) |
 | [ABC414 F](ABC414/F.md) | Jump Traveling | 頂点と残りの歩数ごとに、来た向きを2つまで覚える | [F.py](ABC414/F.py) |
 | [ABC414 G](ABC414/G.md) | AtCoder Express 4 | セグメント木を頂点にした、ダイクストラ法 | [G.py](ABC414/G.py) |
+| [ABC415 C](ABC415/C.md) | Mixture | 作れる状態を、小さい番号から順に広げる | [C.py](ABC415/C.py) |
+| [ABC415 D](ABC415/D.md) | Get Many Stickers | 減る本数が少ない交換から使う | [D.py](ABC415/D.py) |
+| [ABC415 E](ABC415/E.md) | Hungry Takahashi | ゴールから逆に、必要な枚数を求める | [E.py](ABC415/E.py) |
+| [ABC415 F](ABC415/F.md) | Max Combo | 左はし・右はし・全体の、続く長さを持つセグメント木 | [F.py](ABC415/F.py) |
+| [ABC415 G](ABC415/G.md) | Get Many Cola | 多いうちは一番得な交換、少なくなったら DP | [G.py](ABC415/G.py) |
+| [ABC416 C](ABC416/C.md) | Concat (X-th) | 全部作って並べる | [C.py](ABC416/C.py) |
+| [ABC416 D](ABC416/D.md) | Match, Mod, Minimize 2 | 余りを取るときに引かれる回数を最大にする | [D.py](ABC416/D.py) |
+| [ABC416 E](ABC416/E.md) | Development | 空港の頂点を1つ作り、辺が増えるたびに表を直す | [E.py](ABC416/E.py) |
+| [ABC416 F](ABC416/F.md) | Paint Tree 2 | 頂点が道のどこにあるかを状態にする、木の DP | [F.py](ABC416/F.py) |
+| [ABC416 G](ABC416/G.md) | Concat (1st) | 後ろから作り、ずらした自分自身と比べる | [G.py](ABC416/G.py) |
+| [ABC417 C](ABC417/C.md) | Distance Indicators | 式を移項して、i だけの値と j だけの値に分ける | [C.py](ABC417/C.py) |
+| [ABC417 D](ABC417/D.md) | Takahashi's Expectation | 小さいテンションの答えを、後ろから表にする | [D.py](ABC417/D.py) |
+| [ABC417 E](ABC417/E.md) | A Path in A Dictionary | 番号の小さい頂点から進む、深さ優先探索 | [E.py](ABC417/E.py) |
+| [ABC417 F](ABC417/F.md) | Random Gathering | 同じ値が続く区間をまとめて持つ | [F.py](ABC417/F.py) |
+| [ABC417 G](ABC417/G.md) | Binary Cat | 重い方の子へ、まとめて飛ぶ | [G.py](ABC417/G.py) |
+| [ABC418 C](ABC418/C.md) | Flush | どの味も B − 1 個までだったら負ける | [C.py](ABC418/C.py) |
+| [ABC418 D](ABC418/D.md) | XNOR Operation | 0 の個数の偶奇だけで決まる | [D.py](ABC418/D.py) |
+| [ABC418 E](ABC418/E.md) | Trapezium | 平行な組を数え、平行四辺形を1回引く | [E.py](ABC418/E.py) |
+| [ABC418 F](ABC418/F.md) | We're teapots | 個数が決まっている場所ごとに切って、行列をセグメント木に置く | [F.py](ABC418/F.py) |
+| [ABC418 G](ABC418/G.md) | Binary Operation | 小さい例から、決まりを自動で作る | [G.py](ABC418/G.py) |
+| [ABC419 C](ABC419/C.md) | King's Summit | 縦と横の、一番離れた2人だけで決まる | [C.py](ABC419/C.py) |
+| [ABC419 D](ABC419/D.md) | Substr Swap | 入れかえた回数の偶奇だけを数える | [D.py](ABC419/D.py) |
+| [ABC419 E](ABC419/E.md) | Subarray Sum Divisibility | 最初の L 個の値を決めれば、残りは決まる | [E.py](ABC419/E.py) |
+| [ABC419 F](ABC419/F.md) | All Included | 文字列を探す機械と、見つけた集合の DP | [F.py](ABC419/F.py) |
+| [ABC419 G](ABC419/G.md) | Count Simple Paths 2 | 枝と一本道をまとめて、小さいグラフで全部試す | [G.py](ABC419/G.py) |
+| [ABC420 C](ABC420/C.md) | Sum of Min Query | 変わった場所の分だけ直す | [C.py](ABC420/C.py) |
+| [ABC420 D](ABC420/D.md) | Toggle Maze | 「場所と、ドアの状態」で幅優先探索 | [D.py](ABC420/D.py) |
+| [ABC420 E](ABC420/E.md) | Reachability Query | つながった部分ごとに、黒の個数を持つ | [E.py](ABC420/E.py) |
+| [ABC420 F](ABC420/F.md) | kirinuki | 高さの山をスタックでたどり、個数は表から引く | [F.py](ABC420/F.py) |
+| [ABC420 G](ABC420/G.md) | sqrt(n²+n+X) | 2乗の差を、掛け算に直す | [G.py](ABC420/G.py) |
+
+## ABC421～430
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC421 C](ABC421/C.md) | Alternated | A を偶数番目か奇数番目に集める | [C.py](ABC421/C.py) |
+| [ABC421 D](ABC421/D.md) | RLE Moving | 相手から見た位置と速さで考える | [D.py](ABC421/D.py) |
+| [ABC421 E](ABC421/E.md) | Yacht | 後ろから、一番よいキープの期待値を求める | [E.py](ABC421/E.py) |
+| [ABC421 F](ABC421/F.md) | Erase between X and Y | 両方の向きに、同時に探す | [F.py](ABC421/F.py) |
+| [ABC421 G](ABC421/G.md) | Increase to make it Increasing | 隣との差を、最小費用流で直す | [G.py](ABC421/G.py) |
+| [ABC422 C](ABC422/C.md) | AtCoder AAC Contest | 3つの上限の最小 | [C.py](ABC422/C.py) |
+| [ABC422 D](ABC422/D.md) | Least Unbalanced | 半分ずつに分けると、差は 1 以下 | [D.py](ABC422/D.py) |
+| [ABC422 E](ABC422/E.md) | Colinear | でたらめに2点を選べば、4分の1で当たる | [E.py](ABC422/E.py) |
+| [ABC422 F](ABC422/F.md) | Eat and Ride | 残りの辺の数を決めておく | [F.py](ABC422/F.py) |
+| [ABC422 G](ABC422/G.md) | Balls and Boxes | 区別しないなら足し算の DP、区別するならたたみ込み | [G.py](ABC422/G.py) |
