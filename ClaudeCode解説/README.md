@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 742 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 778 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -869,3 +869,39 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC234 Ex](ABC234/Ex.md) | Enumerate Pairs | 1辺Kの箱に分ける | [Ex.py](ABC234/Ex.py) |
 | [ABC234 F](ABC234/F.md) | Reordering | 文字ごとに、入れる場所を選ぶ | [F.py](ABC234/F.py) |
 | [ABC234 G](ABC234/G.md) | Divide a Sequence | 最大と最小をスタックで管理 | [G.py](ABC234/G.py) |
+| [ABC235 C](ABC235/C.md) | The Kth Time Query | 値ごとに場所のリストを作る | [C.py](ABC235/C.py) |
+| [ABC235 D](ABC235/D.md) | Multiply and Rotate | 数を頂点にしたBFS | [D.py](ABC235/D.py) |
+| [ABC235 E](ABC235/E.md) | MST + 1 | 質問の辺も一緒に並べる | [E.py](ABC235/E.py) |
+| [ABC235 Ex](ABC235/Ex.md) | Painting Weighted Graph | つながりの木の上のDP | [Ex.py](ABC235/Ex.py) |
+| [ABC235 F](ABC235/F.md) | Variety of Digits | 使った数字の集合を持つ桁DP | [F.py](ABC235/F.py) |
+| [ABC235 G](ABC235/G.md) | Gardens | 空の庭を選ぶ包除原理 | [G.py](ABC235/G.py) |
+| [ABC236 C](ABC236/C.md) | Route Map | 集合で調べる | [C.py](ABC236/C.py) |
+| [ABC236 D](ABC236/D.md) | Dance | 一番小さい人の相手を決める | [D.py](ABC236/D.py) |
+| [ABC236 E](ABC236/E.md) | Average and Median | 答えを決めて、得点に変える | [E.py](ABC236/E.py) |
+| [ABC236 Ex](ABC236/Ex.md) | Distinct Multiples | 同じ値のグループに分ける包除原理 | [Ex.py](ABC236/Ex.py) |
+| [ABC236 F](ABC236/F.md) | Spices | 安い順に、新しいものだけ買う | [F.py](ABC236/F.py) |
+| [ABC236 G](ABC236/G.md) | Good Vertices | min と max の行列の累乗 | [G.py](ABC236/G.py) |
+| [ABC237 C](ABC237/C.md) | kasaka | 両端の a を数える | [C.py](ABC237/C.py) |
+| [ABC237 D](ABC237/D.md) | LR insertion | 最後の数から外へ広げる | [D.py](ABC237/D.py) |
+| [ABC237 E](ABC237/E.md) | Skiing | 標高差で費用をマイナスにしない | [E.py](ABC237/E.py) |
+| [ABC237 Ex](ABC237/Ex.md) | Hakata | 含む・含まれるの関係と最大マッチング | [Ex.py](ABC237/Ex.py) |
+| [ABC237 F](ABC237/F.md) | /LIS/ = 3 | LISの最後の値を状態に持つ | [F.py](ABC237/F.py) |
+| [ABC237 G](ABC237/G.md) | Range Sort Query | Xより小さいかどうかだけを見る | [G.py](ABC237/G.py) |
+| [ABC238 C](ABC238/C.md) | digitnum | 桁数ごとに等差数列の和 | [C.py](ABC238/C.py) |
+| [ABC238 D](ABC238/D.md) | AND and SUM | 両方1の桁を先に引く | [D.py](ABC238/D.py) |
+| [ABC238 E](ABC238/E.md) | Range Sums | 累積和を頂点にしたグラフ | [E.py](ABC238/E.py) |
+| [ABC238 Ex](ABC238/Ex.md) | Removing People | 最後に除かれる人で分ける | [Ex.py](ABC238/Ex.py) |
+| [ABC238 F](ABC238/F.md) | Two Exams | 選ばなかった人の最高順位 | [F.py](ABC238/F.py) |
+| [ABC238 G](ABC238/G.md) | Cubic? | 状態をハッシュでくらべる | [G.py](ABC238/G.py) |
+| [ABC239 C](ABC239/C.md) | Knight Fork | 近くの点だけ調べる | [C.py](ABC239/C.py) |
+| [ABC239 D](ABC239/D.md) | Prime Sum Game | 相手がどう選んでも素数にならないか | [D.py](ABC239/D.py) |
+| [ABC239 E](ABC239/E.md) | Subtree K-th Max | 上位20個だけを持って上がる | [E.py](ABC239/E.py) |
+| [ABC239 Ex](ABC239/Ex.md) | Dice Product 2 | 切り捨ての割り算の値でまとめる | [Ex.py](ABC239/Ex.py) |
+| [ABC239 F](ABC239/F.md) | Construct Highway | 余っている手を組み合わせる | [F.py](ABC239/F.py) |
+| [ABC239 G](ABC239/G.md) | Builder Takahashi | 頂点を2つに分けて最小カット | [G.py](ABC239/G.py) |
+| [ABC240 C](ABC240/C.md) | Jumping Takahashi | 行ける場所の集合 | [C.py](ABC240/C.py) |
+| [ABC240 D](ABC240/D.md) | Strange Balls | 続いた個数も一緒に積む | [D.py](ABC240/D.py) |
+| [ABC240 E](ABC240/E.md) | Ranges on Tree | 葉に順に番号を付ける | [E.py](ABC240/E.py) |
+| [ABC240 Ex](ABC240/Ex.md) | Sequence of Substrings | 辞書順に処理するLIS | [Ex.py](ABC240/Ex.py) |
+| [ABC240 F](ABC240/F.md) | Sum Sum Max | 2次関数の頂点を調べる | [F.py](ABC240/F.py) |
+| [ABC240 G](ABC240/G.md) | Teleporting Takahashi | 2次元は45度回して、3つ目は何回使うか | [G.py](ABC240/G.py) |
