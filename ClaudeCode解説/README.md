@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1360 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1400 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1542,3 +1542,43 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC342 E](ABC342/E.md) | Last Train | 終点から逆向きに、遅く出発できる順に | [E.py](ABC342/E.py) |
 | [ABC342 F](ABC342/F.md) | Black Jack | ディーラーの確率を先に求め、x の大きい方から決める | [F.py](ABC342/F.py) |
 | [ABC342 G](ABC342/G.md) | Retroactive Range Chmax | 区間に「取り消せるヒープ」を持たせる | [G.py](ABC342/G.py) |
+| [ABC343 C](ABC343/C.md) | 343 | 3乗する前の数を全部試す | [C.py](ABC343/C.py) |
+| [ABC343 D](ABC343/D.md) | Diversity of Scores | 得点ごとに、その得点の人数を数える | [D.py](ABC343/D.py) |
+| [ABC343 E](ABC343/E.md) | 7x7x7 | 1つ目を固定して、残りの2つを動かす | [E.py](ABC343/E.py) |
+| [ABC343 F](ABC343/F.md) | Second Largest Query | 1番目と2番目の値を、個数といっしょに持つ | [F.py](ABC343/F.py) |
+| [ABC343 G](ABC343/G.md) | Compress Strings | 重なる長さを求めて、つなぐ順番のビット DP | [G.py](ABC343/G.py) |
+| [ABC344 C](ABC344/C.md) | A+B+C | 作れる合計を全部、集合に入れておく | [C.py](ABC344/C.py) |
+| [ABC344 D](ABC344/D.md) | String Bags | 袋ごとに、T の何文字目まで作れたか | [D.py](ABC344/D.py) |
+| [ABC344 E](ABC344/E.md) | Insert or Erase | 前と後ろの相手だけを覚える | [E.py](ABC344/E.py) |
+| [ABC344 F](ABC344/F.md) | Earn to Advance | どこで一番多くかせぐかで状態を分ける | [F.py](ABC344/F.py) |
+| [ABC344 G](ABC344/G.md) | Points and Comparison | かたまりの中で、あいまいな所だけ直接調べる | [G.py](ABC344/G.py) |
+| [ABC345 C](ABC345/C.md) | One Time Swap | 違う文字の組は、全部違う結果になる | [C.py](ABC345/C.py) |
+| [ABC345 D](ABC345/D.md) | Tiling | 左上から順に、空いたマスを埋める | [D.py](ABC345/D.py) |
+| [ABC345 E](ABC345/E.md) | Colorful Subsequence | 直前に残したボールとの間を、何個取り除くか | [E.py](ABC345/E.py) |
+| [ABC345 F](ABC345/F.md) | Many Lamps | 全域木の葉から、1つずつつけていく | [F.py](ABC345/F.py) |
+| [ABC345 G](ABC345/G.md) | Sugoroku 5 | 多項式の累乗の、決まった次数の係数を全部求める | [G.py](ABC345/G.py) |
+| [ABC346 C](ABC346/C.md) | Σ | 1〜K の合計から、現れたものを引く | [C.py](ABC346/C.py) |
+| [ABC346 D](ABC346/D.md) | Gomamayo Sequence | そろう場所を決めて、左右の累積和をつなぐ | [D.py](ABC346/D.py) |
+| [ABC346 E](ABC346/E.md) | Paint | 最後の操作から逆に見る | [E.py](ABC346/E.py) |
+| [ABC346 F](ABC346/F.md) | SSttrriinngg in StringString | k を二分探索。文字の個数で一気に進む | [F.py](ABC346/F.py) |
+| [ABC346 G](ABC346/G.md) | Alone | 「1度だけ」の範囲は長方形になる | [G.py](ABC346/G.py) |
+| [ABC347 C](ABC347/C.md) | Ideal Holidays | 1周の円に置いて、すき間を探す | [C.py](ABC347/C.py) |
+| [ABC347 D](ABC347/D.md) | Popcount and XOR | C のビットを X と Y に分け、残りは両方に置く | [D.py](ABC347/D.py) |
+| [ABC347 E](ABC347/E.md) | Set Add Query | 集合の大きさの累積和の、差を足す | [E.py](ABC347/E.py) |
+| [ABC347 F](ABC347/F.md) | Non-overlapping Squares | 3つの正方形は、直線で分けられる | [F.py](ABC347/F.py) |
+| [ABC347 G](ABC347/G.md) | Grid Coloring 2 | 凸な差のコストは、最小カットで解ける | [G.py](ABC347/G.py) |
+| [ABC348 C](ABC348/C.md) | Colorful Beans | 色ごとの最小値の、最大 | [C.py](ABC348/C.py) |
+| [ABC348 D](ABC348/D.md) | Medicines on Grid | 薬から薬へ、届くかどうかのグラフ | [D.py](ABC348/D.py) |
+| [ABC348 E](ABC348/E.md) | Minimize Sum of Distances | 根を動かしながら合計を直す | [E.py](ABC348/E.py) |
+| [ABC348 F](ABC348/F.md) | Oddly Similar | 偶数か奇数かだけを、ビットでまとめて計算 | [F.py](ABC348/F.py) |
+| [ABC348 G](ABC348/G.md) | Max (Sum - Max) | B の順に並べて、最大を1つ決める | [G.py](ABC348/G.py) |
+| [ABC349 C](ABC349/C.md) | Airport Code | 部分列を前から順に探す | [C.py](ABC349/C.py) |
+| [ABC349 D](ABC349/D.md) | Divide Interval | 左から、できるだけ長いものを取る | [D.py](ABC349/D.py) |
+| [ABC349 E](ABC349/E.md) | Weighted Tic-Tac-Toe | 盤面を全部調べるゲーム | [E.py](ABC349/E.py) |
+| [ABC349 F](ABC349/F.md) | Subsequence LCM | 素因数ごとに「足りているか」をビットにする | [F.py](ABC349/F.py) |
+| [ABC349 G](ABC349/G.md) | Palindrome Construction | 回文の半径から、等しい場所と違う場所を決める | [G.py](ABC349/G.py) |
+| [ABC350 C](ABC350/C.md) | Sort | 小さい番号から、正しい場所に持ってくる | [C.py](ABC350/C.py) |
+| [ABC350 D](ABC350/D.md) | New Friends | かたまりごとに、全員が友達になる | [D.py](ABC350/D.py) |
+| [ABC350 E](ABC350/E.md) | Toward 0 | 変わらない目（1）を式から取り除く | [E.py](ABC350/E.py) |
+| [ABC350 F](ABC350/F.md) | Transpose | かっこを、読む向きの切りかえと見る | [F.py](ABC350/F.py) |
+| [ABC350 G](ABC350/G.md) | Mediator | 小さい方の親を付けかえて、根のある木を保つ | [G.py](ABC350/G.py) |
