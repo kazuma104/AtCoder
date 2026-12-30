@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 994 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1030 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1141,3 +1141,44 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC276 Ex](ABC276/Ex.md) | Construct a Matrix | 0になる条件と、1か2かの条件を分ける | [Ex.py](ABC276/Ex.py) |
 | [ABC276 F](ABC276/F.md) | Double Chance | 1枚増えたときの、最大値の合計の変化 | [F.py](ABC276/F.py) |
 | [ABC276 G](ABC276/G.md) | Count Sequences | 3で割った余りの変化を、差に直す | [G.py](ABC276/G.py) |
+| [ABC277 C](ABC277/C.md) | Ladder Takahashi | はしごをたどって行ける階を全部調べる | [C.py](ABC277/C.py) |
+| [ABC277 D](ABC277/D.md) | Takahashi's Solitaire | 続いた数のかたまりを1つ出す | [D.py](ABC277/D.py) |
+| [ABC277 E](ABC277/E.md) | Crystal Switches | スイッチの状態で頂点を2倍にする | [E.py](ABC277/E.py) |
+| [ABC277 Ex](ABC277/Ex.md) | Constrained Sums | 範囲をせばめながら、2つの選び方を同時に試す | [Ex.py](ABC277/Ex.py) |
+| [ABC277 F](ABC277/F.md) | Sorting a Matrix | 行と列は別々に考えられる | [F.py](ABC277/F.py) |
+| [ABC277 G](ABC277/G.md) | Random Walk to Millionaire | 人数・合計・2乗の合計だけを持つ | [G.py](ABC277/G.py) |
+| [ABC278 C](ABC278/C.md) | FF | 組をまとめて集合に入れる | [C.py](ABC278/C.py) |
+| [ABC278 D](ABC278/D.md) | All Assign Point Add | 全部を変える代わりに、基準の値を覚える | [D.py](ABC278/D.py) |
+| [ABC278 E](ABC278/E.md) | Grid Filling | 数字ごとの一番外側の長方形 | [E.py](ABC278/E.py) |
+| [ABC278 Ex](ABC278/Ex.md) | make 1 | 1を作れないように選ぶ列を数える | [Ex.py](ABC278/Ex.py) |
+| [ABC278 F](ABC278/F.md) | Shiritori | 使った単語の集合で勝ち負けを決める | [F.py](ABC278/F.py) |
+| [ABC278 G](ABC278/G.md) | Generalized Subtraction Game | 真ん中を取って、まねをする | [G.py](ABC278/G.py) |
+| [ABC279 C](ABC279/C.md) | RANDOM | 列を並べ替えてくらべる | [C.py](ABC279/C.py) |
+| [ABC279 D](ABC279/D.md) | Freefall | 谷の底の近くだけを調べる | [D.py](ABC279/D.py) |
+| [ABC279 E](ABC279/E.md) | Cheating Amidakuji | 上からの場所と、下からの行き先を合わせる | [E.py](ABC279/E.py) |
+| [ABC279 Ex](ABC279/Ex.md) | Sum of Prod of Min | 五角数定理で、ほとんどの項が消える | [Ex.py](ABC279/Ex.py) |
+| [ABC279 F](ABC279/F.md) | BOX | 箱にグループの代表を入れる | [F.py](ABC279/F.py) |
+| [ABC279 G](ABC279/G.md) | At Most 2 Colors | 直前が1色か2色かで分ける | [G.py](ABC279/G.py) |
+| [ABC280 C](ABC280/C.md) | Extra Character | 最初に違う場所 | [C.py](ABC280/C.py) |
+| [ABC280 D](ABC280/D.md) | Factorial and Multiple | 素因数ごとに必要な大きさを求める | [D.py](ABC280/D.py) |
+| [ABC280 E](ABC280/E.md) | Critical Hit | 1回攻撃した後の期待値から | [E.py](ABC280/E.py) |
+| [ABC280 Ex](ABC280/Ex.md) | Substring Sort | 接尾辞の順に、部分文字列をまとめて並べる | [Ex.py](ABC280/Ex.py) |
+| [ABC280 F](ABC280/F.md) | Pay or Receive | 街に高さを付ける | [F.py](ABC280/F.py) |
+| [ABC280 G](ABC280/G.md) | Do Use Hexagon Grid 2 | 3つの向きの、一番小さい点を決める | [G.py](ABC280/G.py) |
+
+## ABC281～290
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC281 C](ABC281/C.md) | Circular Playlist | 1周の長さで割る | [C.py](ABC281/C.py) |
+| [ABC281 D](ABC281/D.md) | Max Multiple | 個数と余りを状態にする | [D.py](ABC281/D.py) |
+| [ABC281 E](ABC281/E.md) | Least Elements | 小さい方から K 個の合計を木で求める | [E.py](ABC281/E.py) |
+| [ABC281 Ex](ABC281/Ex.md) | Alchemy | 前の結果を使う多項式の積を、半分ずつ計算する | [Ex.py](ABC281/Ex.py) |
+| [ABC281 F](ABC281/F.md) | Xor Minimization | 上のビットから順に、2つに分ける | [F.py](ABC281/F.py) |
+| [ABC281 G](ABC281/G.md) | Farthest City | 距離ごとの層を1つずつ増やす | [G.py](ABC281/G.py) |
+| [ABC282 C](ABC282/C.md) | String Delimiter | 「"」を数えて、内側か外側か | [C.py](ABC282/C.py) |
+| [ABC282 D](ABC282/D.md) | Make Bipartite 2 | つなぐと二部グラフでなくなる組を除く | [D.py](ABC282/D.py) |
+| [ABC282 E](ABC282/E.md) | Choose Two and Eat One | 取り出した2つを辺でつなぐ | [E.py](ABC282/E.py) |
+| [ABC282 Ex](ABC282/Ex.md) | Min + Sum | 一番小さい場所で分けて、短い方だけを試す | [Ex.py](ABC282/Ex.py) |
+| [ABC282 F](ABC282/F.md) | Union of Two Sets | 2のべき乗の長さの区間を全部用意する | [F.py](ABC282/F.py) |
+| [ABC282 G](ABC282/G.md) | Similar Permutation | 後ろに1つ足して、順位で考える | [G.py](ABC282/G.py) |
