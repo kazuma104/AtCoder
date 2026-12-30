@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1680 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1720 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1892,3 +1892,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC406 E](ABC406/E.md) | Popcount Sum 3 | 上の桁から見て、個数と合計を数える | [E.py](ABC406/E.py) |
 | [ABC406 F](ABC406/F.md) | Compare Tree Weights | 部分木は、オイラーツアーの区間 | [F.py](ABC406/F.py) |
 | [ABC406 G](ABC406/G.md) | Travelling Salesman Problem | 折れ線の傾きの変わり目を持つ（slope trick） | [G.py](ABC406/G.py) |
+| [ABC407 C](ABC407/C.md) | Security 2 | 後ろの桁から、B を押す回数が決まる | [C.py](ABC407/C.py) |
+| [ABC407 D](ABC407/D.md) | Domino Covering XOR | ドミノの置き方を全部試す | [D.py](ABC407/D.py) |
+| [ABC407 E](ABC407/E.md) | Most Valuable Parentheses | 前から順に、使えるものの中で一番大きいものを取る | [E.py](ABC407/E.py) |
+| [ABC407 F](ABC407/F.md) | Sums of Sliding Window Maximum | 数ごとに、最大になる区間の個数を長さ別に足す | [F.py](ABC407/F.py) |
+| [ABC407 G](ABC407/G.md) | Domino Covering SUM | 市松模様に分けて、重み付きの二部マッチング | [G.py](ABC407/G.py) |
+| [ABC408 C](ABC408/C.md) | Not All Covered | 一番手うすな城壁を探す | [C.py](ABC408/C.py) |
+| [ABC408 D](ABC408/D.md) | Flip to Gather | 残す区間の「得」を最大にする | [D.py](ABC408/D.py) |
+| [ABC408 E](ABC408/E.md) | Minimum OR Path | 上の桁から、使わなくて済むか試す | [E.py](ABC408/E.py) |
+| [ABC408 F](ABC408/F.md) | Athletic | 低い足場から順に、範囲の最大を使う | [F.py](ABC408/F.py) |
+| [ABC408 G](ABC408/G.md) | A/B < p/q < C/D | 整数部分を引いて、逆数にする（連分数） | [G.py](ABC408/G.py) |
+| [ABC409 C](ABC409/C.md) | Equilateral Triangle | 円周の3分の1ずつ離れた場所の個数を掛ける | [C.py](ABC409/C.py) |
+| [ABC409 D](ABC409/D.md) | String Rotation | 初めて下がる所の文字を、後ろへ移す | [D.py](ABC409/D.py) |
+| [ABC409 E](ABC409/E.md) | Pair Annihilation | 辺ごとに、必ず通る個数を考える | [E.py](ABC409/E.py) |
+| [ABC409 F](ABC409/F.md) | Connecting Points | つながった部分同士の距離の表を持つ | [F.py](ABC409/F.py) |
+| [ABC409 G](ABC409/G.md) | Accumulation of Wealth | 生まれた時刻ごとに、増える割合を掛ける | [G.py](ABC409/G.py) |
+| [ABC410 C](ABC410/C.md) | Rotatable Array | 列は動かさず、先頭の場所だけを動かす | [C.py](ABC410/C.py) |
+| [ABC410 D](ABC410/D.md) | XOR Shortest Walk | 「頂点と、今までの XOR」を1つの場所と考える | [D.py](ABC410/D.py) |
+| [ABC410 E](ABC410/E.md) | Battles in a Row | 残りの体力ごとに、残せる魔力の最大を持つ | [E.py](ABC410/E.py) |
+| [ABC410 F](ABC410/F.md) | Balanced Rectangles | 短い方の辺で2本の線を選び、累積和の同じ値を数える | [F.py](ABC410/F.py) |
+| [ABC410 G](ABC410/G.md) | Longest Chord Chain | 円を切り開いて、入れ子の一番長い列を求める | [G.py](ABC410/G.py) |
+
+## ABC411～420
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC411 C](ABC411/C.md) | Black Intervals | 隣が黒かどうかで、区間の数が変わる | [C.py](ABC411/C.py) |
+| [ABC411 D](ABC411/D.md) | Conflict 2 | 文字列を写さず、「どの続きか」だけを覚える | [D.py](ABC411/D.py) |
+| [ABC411 E](ABC411/E.md) | E [max] | 値の小さい順に、確率の積を直していく | [E.py](ABC411/E.py) |
+| [ABC411 F](ABC411/F.md) | Contraction | 隣の集合を、小さい方から大きい方へまとめる | [F.py](ABC411/F.py) |
+| [ABC411 G](ABC411/G.md) | Count Cycles | 通った頂点の集合と、今いる頂点の DP | [G.py](ABC411/G.py) |
+| [ABC412 C](ABC412/C.md) | Giant Domino | 倒せる中で、一番大きいドミノを選ぶ | [C.py](ABC412/C.py) |
+| [ABC412 D](ABC412/D.md) | Make 2-Regular Graph | 全部の次数が 2 のグラフを、全部作ってくらべる | [D.py](ABC412/D.py) |
+| [ABC412 E](ABC412/E.md) | LCM Sequence | 素数の何乗かになっている数で、最小公倍数が変わる | [E.py](ABC412/E.py) |
+| [ABC412 F](ABC412/F.md) | Socks 4 | 枚数の多い色から順に、期待値を求める | [F.py](ABC412/F.py) |
+| [ABC412 G](ABC412/G.md) | Degree Harmony | 頂点を A_i 個に分けて、完全マッチングの重みを行列式で求める | [G.py](ABC412/G.py) |
+| [ABC413 C](ABC413/C.md) | Large Queue | 「同じ数が何個」のまとまりで持つ | [C.py](ABC413/C.py) |
+| [ABC413 D](ABC413/D.md) | Make Geometric Sequence | 絶対値の小さい順に並べて確かめる | [D.py](ABC413/D.py) |
+| [ABC413 E](ABC413/E.md) | Reverse 2^i | 小さいかたまりから、左右の入れかえを決める | [E.py](ABC413/E.py) |
+| [ABC413 F](ABC413/F.md) | No Passage | 2番目に近い隣が決まったら、そのマスも決まる | [F.py](ABC413/F.py) |
+| [ABC413 G](ABC413/G.md) | Big Banned Grid | 障害物が、辺から辺までつながっているか | [G.py](ABC413/G.py) |
+| [ABC414 C](ABC414/C.md) | Palindromic in Both Bases | 十進法の回文を全部作って、確かめる | [C.py](ABC414/C.py) |
+| [ABC414 D](ABC414/D.md) | Transmission Mission | 大きいすき間から順に、つながないことにする | [D.py](ABC414/D.py) |
+| [ABC414 E](ABC414/E.md) | Count A%B=C | b を決めて、割り切れない a を数える | [E.py](ABC414/E.py) |
+| [ABC414 F](ABC414/F.md) | Jump Traveling | 頂点と残りの歩数ごとに、来た向きを2つまで覚える | [F.py](ABC414/F.py) |
+| [ABC414 G](ABC414/G.md) | AtCoder Express 4 | セグメント木を頂点にした、ダイクストラ法 | [G.py](ABC414/G.py) |
