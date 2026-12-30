@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1400 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1440 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1582,3 +1582,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC350 E](ABC350/E.md) | Toward 0 | 変わらない目（1）を式から取り除く | [E.py](ABC350/E.py) |
 | [ABC350 F](ABC350/F.md) | Transpose | かっこを、読む向きの切りかえと見る | [F.py](ABC350/F.py) |
 | [ABC350 G](ABC350/G.md) | Mediator | 小さい方の親を付けかえて、根のある木を保つ | [G.py](ABC350/G.py) |
+
+## ABC351～360
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC351 C](ABC351/C.md) | Merge the balls | スタックの一番上と同じなら合体 | [C.py](ABC351/C.py) |
+| [ABC351 D](ABC351/D.md) | Grid and Magnet | 止まるマスは、何度でも数えられる | [D.py](ABC351/D.py) |
+| [ABC351 E](ABC351/E.md) | Jump Distance Sum | 45度回して、縦と横を別々に足す | [E.py](ABC351/E.py) |
+| [ABC351 F](ABC351/F.md) | Double Sum | 左にある小さい数の、個数と合計 | [F.py](ABC351/F.py) |
+| [ABC351 G](ABC351/G.md) | Hash on Tree | 重い子の道に沿った「掛けて足す」を合成する | [G.py](ABC351/G.py) |
+| [ABC352 C](ABC352/C.md) | Standing On The Shoulders | 一番上の1人だけ、頭の高さが使える | [C.py](ABC352/C.py) |
+| [ABC352 D](ABC352/D.md) | Permutation Subsequence | 場所の列の、長さ K の窓 | [D.py](ABC352/D.py) |
+| [ABC352 E](ABC352/E.md) | Clique Connect | 全部つなぐ代わりに、一列につなぐ | [E.py](ABC352/E.py) |
+| [ABC352 F](ABC352/F.md) | Estimate Order | 差が分かっている人を、かたまりのまま動かす | [F.py](ABC352/F.py) |
+| [ABC352 G](ABC352/G.md) | Socks 3 | まだ終わっていない確率を、回数ごとに足す | [G.py](ABC352/G.py) |
+| [ABC353 C](ABC353/C.md) | Sigma Problem | 10^8 をこえる組の数だけ引く | [C.py](ABC353/C.py) |
+| [ABC353 D](ABC353/D.md) | Another Sigma Problem | 右の数の桁数ごとに、左の合計をずらす | [D.py](ABC353/D.py) |
+| [ABC353 E](ABC353/E.md) | Yet Another Sigma Problem | トライ木の頂点ごとに、通る組の数を数える | [E.py](ABC353/E.py) |
+| [ABC353 F](ABC353/F.md) | Tile Distance | 大きいタイルの間を、斜めに渡っていく | [F.py](ABC353/F.py) |
+| [ABC353 G](ABC353/G.md) | Merchant Takahashi | 左から来るか、右から来るかで最大を分ける | [G.py](ABC353/G.py) |
+| [ABC354 C](ABC354/C.md) | AtCoder Magics | 強い順に見て、コストの最小とくらべる | [C.py](ABC354/C.py) |
+| [ABC354 D](ABC354/D.md) | AtCoder Wallpaper | 4×2 のくり返しに分ける | [D.py](ABC354/D.py) |
+| [ABC354 E](ABC354/E.md) | Remove Pairs | 残っているカードの集合で、勝ち負けを決める | [E.py](ABC354/E.py) |
+| [ABC354 F](ABC354/F.md) | Useless for LIS | 左からの長さと右からの長さを足す | [F.py](ABC354/F.py) |
+| [ABC354 G](ABC354/G.md) | Select Strings | 比べられない集まりの最大の重みは、最大流で求める | [G.py](ABC354/G.py) |
+| [ABC355 C](ABC355/C.md) | Bingo 2 | 行・列・斜めごとに、印の個数を数える | [C.py](ABC355/C.py) |
+| [ABC355 D](ABC355/D.md) | Intersecting Intervals | 重ならない組を数えて引く | [D.py](ABC355/D.py) |
+| [ABC355 E](ABC355/E.md) | Guess the Sum | 区間を矢印と見て、最短の道を探す | [E.py](ABC355/E.py) |
+| [ABC355 F](ABC355/F.md) | MST Query | 重みが10種類なので、UnionFind も10個 | [F.py](ABC355/F.py) |
+| [ABC355 G](ABC355/G.md) | Baseball | 個数の制限を、1つ選ぶごとの料金に変える（エイリアンDP） | [G.py](ABC355/G.py) |
+| [ABC356 C](ABC356/C.md) | Keys | 正しい鍵の組み合わせを全部試す | [C.py](ABC356/C.py) |
+| [ABC356 D](ABC356/D.md) | Masked Popcount | ビットごとに、1 になる回数を数える | [D.py](ABC356/D.py) |
+| [ABC356 E](ABC356/E.md) | Max/Min | 商が k 以上になるものを、倍数ごとに数える | [E.py](ABC356/E.py) |
+| [ABC356 F](ABC356/F.md) | Distance Component Size Query | 切れ目になる要素を、別の BIT で管理する | [F.py](ABC356/F.py) |
+| [ABC356 G](ABC356/G.md) | Freestyle | 泳ぎ方を平面の点と見て、凸包との交点を求める | [G.py](ABC356/G.py) |
+| [ABC357 C](ABC357/C.md) | Sierpinski carpet | 小さいカーペットを9つ並べる | [C.py](ABC357/C.py) |
+| [ABC357 D](ABC357/D.md) | 88888888 | 桁をずらした等比数列の合計 | [D.py](ABC357/D.py) |
+| [ABC357 E](ABC357/E.md) | Reachability in Functional Graph | 輪に入るまでは、次の頂点の答え + 1 | [E.py](ABC357/E.py) |
+| [ABC357 F](ABC357/F.md) | Two Sequence Queries | 3つの合計を持つ遅延セグメント木 | [F.py](ABC357/F.py) |
+| [ABC357 G](ABC357/G.md) | Stair-like Grid | 外に出る場所を、割り算で求める | [G.py](ABC357/G.py) |
+| [ABC358 C](ABC358/C.md) | Popcorn | 売り場の選び方を全部試す | [C.py](ABC358/C.py) |
+| [ABC358 D](ABC358/D.md) | Souvenirs | 小さい順に、足りる最初の箱を渡す | [D.py](ABC358/D.py) |
+| [ABC358 E](ABC358/E.md) | Alphabet Tiles | 文字の種類ごとに、置く場所を選ぶ | [E.py](ABC358/E.py) |
+| [ABC358 F](ABC358/F.md) | Easiest Maze | まっすぐな道を、2マスずつのばす | [F.py](ABC358/F.py) |
+| [ABC358 G](ABC358/G.md) | AtCoder Tour | よいマスに着いたら、ずっと動かない | [G.py](ABC358/G.py) |
