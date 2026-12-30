@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 2020 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 2060 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -2267,3 +2267,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC474 E](ABC474/E.md) | One Time Coupon | クーポンで買う個数を決めて、足りない分は一番安い商品 | [E.py](ABC474/E.py) |
 | [ABC474 F](ABC474/F.md) | Increment All Divisors | 大きい番号から決めると、目標 T の1次式になる | [F.py](ABC474/F.py) |
 | [ABC474 G](ABC474/G.md) | LRUD Moving 2 | 2行か2列ずつ減らして、右の回数を合わせる | [G.py](ABC474/G.py) |
+| [ABC475 C](ABC475/C.md) | Walk the Line | 左右のどちらかを往復、もう片方は行ったきり | [C.py](ABC475/C.py) |
+| [ABC475 D](ABC475/D.md) | Alphametic Prime | 素数を全部作り、文字の同じ・違うをくらべる | [D.py](ABC475/D.py) |
+| [ABC475 E](ABC475/E.md) | Quiz Competition: Qualifiers | 未確定の人は、いつも「同じ正誤の並び」の人たち | [E.py](ABC475/E.py) |
+| [ABC475 F](ABC475/F.md) | Rectangle Filling | 塗られる白マスの集まりは、ぴったり囲む長方形と1対1 | [F.py](ABC475/F.py) |
+| [ABC475 G](ABC475/G.md) | Has Many Divisors | D の素数を1つ選び、指数を制限する | [G.py](ABC475/G.py) |
+| [ABC476 C](ABC476/C.md) | Third Largest Number | 大きい方の3つだけを持っておく | [C.py](ABC476/C.py) |
+| [ABC476 D](ABC476/D.md) | Automat | 先に飲み物、残りのお金でデザート | [D.py](ABC476/D.py) |
+| [ABC476 E](ABC476/E.md) | Min-Max Swap | 区間の最小と最大を、セグメント木で見つける | [E.py](ABC476/E.py) |
+| [ABC476 F](ABC476/F.md) | Chebyshev Cafe | 大きい方の距離を、斜めの2つの距離に分ける | [F.py](ABC476/F.py) |
+| [ABC476 G](ABC476/G.md) | Increasing Popcount | ブロックごとに popcount を1つ選び、だんだん小さくする | [G.py](ABC476/G.py) |
+| [ABC477 C](ABC477/C.md) | Range Search Query | T が始まる場所を、累積和で数える | [C.py](ABC477/C.py) |
+| [ABC477 D](ABC477/D.md) | Masking Tape | タイルを置くときと最後にだけ、色を確かめる | [D.py](ABC477/D.py) |
+| [ABC477 E](ABC477/E.md) | Wheel Distance | 中心を通るか、輪だけを通るか | [E.py](ABC477/E.py) |
+| [ABC477 F](ABC477/F.md) | Count Cells in a Window | 行の先頭からの個数の差にして、1次式を BIT で足す | [F.py](ABC477/F.py) |
+| [ABC477 G](ABC477/G.md) | Frequency Query on Tree | 木の道を列の区間に直し、Mo の方法で動かす | [G.py](ABC477/G.py) |
+| [ABC478 C](ABC478/C.md) | Sort Subarray | 並べ替えた後と違う場所が、幅 K に収まるか | [C.py](ABC478/C.py) |
+| [ABC478 D](ABC478/D.md) | Range Set Insertion Query | 同じ数の区間をまとめてから、いもす法 | [D.py](ABC478/D.py) |
+| [ABC478 E](ABC478/E.md) | lt and le | 強連結成分にまとめ、一番長い道の長さを値にする | [E.py](ABC478/E.py) |
+| [ABC478 F](ABC478/F.md) | Min-First Search | 親になれるのは、手前の続いた範囲だけ | [F.py](ABC478/F.py) |
+| [ABC478 G](ABC478/G.md) | Division Point Hull | 左半分と右半分の凸包の、ミンコフスキー和 | [G.py](ABC478/G.py) |
+| [ABC479 C](ABC479/C.md) | Bento Packing | 20 個なので、全部の選び方を試す | [C.py](ABC479/C.py) |
+| [ABC479 D](ABC479/D.md) | Back and Forth Distance | 直接行くか、反対側へ1回寄り道するか | [D.py](ABC479/D.py) |
+| [ABC479 E](ABC479/E.md) | Cut and Add | 小さい方なら全体に足して、部分木から引く | [E.py](ABC479/E.py) |
+| [ABC479 F](ABC479/F.md) | Narrow Passage | 空いている場所も人と考えて、入れかえの回数を数える | [F.py](ABC479/F.py) |
+| [ABC479 G](ABC479/G.md) | Tuning | 原点を通る直線に、全部の点を寄せる | [G.py](ABC479/G.py) |
+| [ABC480 C](ABC480/C.md) | Self-Stopping Shower | お湯が止まるすき間ごとに、押す回数を数える | [C.py](ABC480/C.py) |
+| [ABC480 D](ABC480/D.md) | Concatenation of Prefixes | 三角形の番号から、行と位置を求める | [D.py](ABC480/D.py) |
+| [ABC480 E](ABC480/E.md) | Product-Bounded Arithmetic Sequences | 長さと最初の数を決めて、差の最大を二分探索 | [E.py](ABC480/E.py) |
+| [ABC480 F](ABC480/F.md) | Cake Cutting | つながったグループが多いほど、切る回数が減る | [F.py](ABC480/F.py) |
+| [ABC480 G](ABC480/G.md) | Zonal Score Minimization | 区切りの場所ごとのコストを、区間に足して持つ | [G.py](ABC480/G.py) |
+
+## ABC481～490
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC481 C](ABC481/C.md) | Bank Accounts | 名前と番号の対応を、辞書で持つ | [C.py](ABC481/C.py) |
+| [ABC481 D](ABC481/D.md) | Autopilot | コスト 0 の辺と 1 の辺の最短路 | [D.py](ABC481/D.py) |
+| [ABC481 E](ABC481/E.md) | Most Brilliant Starry Sky | 直線を半回転させ、1個ずつ入れかわるのを数える | [E.py](ABC481/E.py) |
+| [ABC481 F](ABC481/F.md) | Evil Shortest Path | 同じスコアの頂点をまとめて、小さい順に広げる | [F.py](ABC481/F.py) |
+| [ABC481 G](ABC481/G.md) | Half-Baked | 「x より小さい個数」の式を、分割統治でまとめて足す | [G.py](ABC481/G.py) |
+| [ABC482 C](ABC482/C.md) | Band Count | 行と列を別々に並べて、二分探索 | [C.py](ABC482/C.py) |
+| [ABC482 D](ABC482/D.md) | Wannabe Zombie | 先に近い方をゾンビにして、2人で左右に分かれる | [D.py](ABC482/D.py) |
+| [ABC482 E](ABC482/E.md) | Diameter Endpoint Colors | 直径の中心から見て、違う枝の同じ色を数える | [E.py](ABC482/E.py) |
+| [ABC482 F](ABC482/F.md) | Mod M Divisor | 素数ごとに、掛け算でできる輪の上を進む | [F.py](ABC482/F.py) |
+| [ABC482 G](ABC482/G.md) | Degree Harmony 2 | 乱数の行列のランクで、一般のマッチングを求める | [G.py](ABC482/G.py) |
