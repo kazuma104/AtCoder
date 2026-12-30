@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 670 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 742 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -792,3 +792,80 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC222 F](ABC222/F.md) | Expensive Expense | 重み付きの直径 | [F.py](ABC222/F.py) |
 | [ABC222 G](ABC222/G.md) | 222 | 位数を求める | [G.py](ABC222/G.py) |
 | [ABC222 H](ABC222/H.md) | Beautiful Binary Tree | 木の数え上げとラグランジュの反転公式 | [H.py](ABC222/H.py) |
+| [ABC223 C](ABC223/C.md) | Doukasen | 半分の時間まで進める | [C.py](ABC223/C.py) |
+| [ABC223 D](ABC223/D.md) | Restricted Permutation | 小さい番号から選ぶトポロジカルソート | [D.py](ABC223/D.py) |
+| [ABC223 E](ABC223/E.md) | Placing Rectangles | 1つずつ端から切り取る | [E.py](ABC223/E.py) |
+| [ABC223 F](ABC223/F.md) | Parenthesis Checking | 合計と最小値を持つセグメント木 | [F.py](ABC223/F.py) |
+| [ABC223 G](ABC223/G.md) | Vertex Deletion | 全部の頂点を根にしたマッチング | [G.py](ABC223/G.py) |
+| [ABC223 H](ABC223/H.md) | Xor Query | 新しい数を優先する基底 | [H.py](ABC223/H.py) |
+| [ABC224 C](ABC224/C.md) | Triangle? | 一直線かどうか | [C.py](ABC224/C.py) |
+| [ABC224 D](ABC224/D.md) | 8 Puzzle on Graph | 状態を全部まわるBFS | [D.py](ABC224/D.py) |
+| [ABC224 E](ABC224/E.md) | Integers on Grid | 大きい数から決める | [E.py](ABC224/E.py) |
+| [ABC224 F](ABC224/F.md) | Problem where +s Separate Digits | 最後の項の合計も持つ | [F.py](ABC224/F.py) |
+| [ABC224 G](ABC224/G.md) | Roll or Increment | 振り直しをやめる範囲を決める | [G.py](ABC224/G.py) |
+| [ABC224 H](ABC224/H.md) | Security Camera 2 | 反対側の問題（双対）を費用流で解く | [H.py](ABC224/H.py) |
+| [ABC225 C](ABC225/C.md) | Calendar Validator | 左上から全部確かめる | [C.py](ABC225/C.py) |
+| [ABC225 D](ABC225/D.md) | Play Train | 前と後ろを覚える | [D.py](ABC225/D.py) |
+| [ABC225 E](ABC225/E.md) | フ | 角度の区間スケジューリング | [E.py](ABC225/E.py) |
+| [ABC225 F](ABC225/F.md) | String Cards | 並べる順番を決めてから後ろからDP | [F.py](ABC225/F.py) |
+| [ABC225 G](ABC225/G.md) | X | 燃やす埋める問題 | [G.py](ABC225/G.py) |
+| [ABC225 H](ABC225/H.md) | Social Distance 2 | 間隔の積を母関数で | [H.py](ABC225/H.py) |
+| [ABC226 C](ABC226/C.md) | Martial artist | 必要なものを後ろからたどる | [C.py](ABC226/C.py) |
+| [ABC226 D](ABC226/D.md) | Teleportation | 向きをそろえて数える | [D.py](ABC226/D.py) |
+| [ABC226 E](ABC226/E.md) | Just one | 頂点の数と辺の数 | [E.py](ABC226/E.py) |
+| [ABC226 F](ABC226/F.md) | Score of Permutations | 輪の長さの最小公倍数 | [F.py](ABC226/F.py) |
+| [ABC226 G](ABC226/G.md) | The baggage | 重い荷物から、ぴったりの人へ | [G.py](ABC226/G.py) |
+| [ABC226 H](ABC226/H.md) | Random Kth Max | 長さ1の区間に分ける | [H.py](ABC226/H.py) |
+| [ABC227 C](ABC227/C.md) | ABC conjecture | 小さい2つを決める | [C.py](ABC227/C.py) |
+| [ABC227 D](ABC227/D.md) | Project Planning | プロジェクトの数を決め打つ | [D.py](ABC227/D.py) |
+| [ABC227 E](ABC227/E.md) | Swap | 前から何文字目を使うか | [E.py](ABC227/E.py) |
+| [ABC227 F](ABC227/F.md) | Treasure Hunting | 大きいK個の和を式にする | [F.py](ABC227/F.py) |
+| [ABC227 G](ABC227/G.md) | Divisors of Binomial Coefficient | 素因数の指数を引き算で | [G.py](ABC227/G.py) |
+| [ABC227 H](ABC227/H.md) | Eat Them All | 一筆書きを作る | [H.py](ABC227/H.py) |
+| [ABC228 C](ABC228/C.md) | Final Day | 満点を取ってもらう | [C.py](ABC228/C.py) |
+| [ABC228 D](ABC228/D.md) | Linear Probing | 次の空きをUnion-Findで | [D.py](ABC228/D.py) |
+| [ABC228 E](ABC228/E.md) | Integer Sequence Fair | 指数の余りは P−1 で | [E.py](ABC228/E.py) |
+| [ABC228 F](ABC228/F.md) | Stamp Game | 2次元の累積和と窓の最大値 | [F.py](ABC228/F.py) |
+| [ABC228 G](ABC228/G.md) | Digits on Grid | 今いるかもしれない場所の集合 | [G.py](ABC228/G.py) |
+| [ABC228 H](ABC228/H.md) | Histogram | 直線の最小値で速くするDP | [H.py](ABC228/H.py) |
+| [ABC229 C](ABC229/C.md) | Cheese | おいしい順に使う | [C.py](ABC229/C.py) |
+| [ABC229 D](ABC229/D.md) | Longest X | 「.」の場所だけを見る | [D.py](ABC229/D.py) |
+| [ABC229 E](ABC229/E.md) | Graph Destruction | 消すのを逆から見る | [E.py](ABC229/E.py) |
+| [ABC229 F](ABC229/F.md) | Make Bipartite | 色を塗る輪のDP | [F.py](ABC229/F.py) |
+| [ABC229 G](ABC229/G.md) | Longest Y | 番号を引いて、真ん中に集める | [G.py](ABC229/G.py) |
+| [ABC229 H](ABC229/H.md) | Advance or Eat | 局面に点数を付ける | [H.py](ABC229/H.py) |
+| [ABC230 C](ABC230/C.md) | X drawing | 斜めの線の上にあるか | [C.py](ABC230/C.py) |
+| [ABC230 D](ABC230/D.md) | Destroyer Takahashi | 右端の順にパンチする | [D.py](ABC230/D.py) |
+| [ABC230 E](ABC230/E.md) | Fraction Floor Sum | 小さい i と小さい商に分ける | [E.py](ABC230/E.py) |
+| [ABC230 F](ABC230/F.md) | Predilection | 累積和の部分列を数える | [F.py](ABC230/F.py) |
+| [ABC230 G](ABC230/G.md) | GCD Permutation | 2重の包除原理 | [G.py](ABC230/G.py) |
+| [ABC230 H](ABC230/H.md) | Bullion | 入れ子の袋の母関数 | [H.py](ABC230/H.py) |
+
+## ABC231～240
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC231 C](ABC231/C.md) | Counting 2 | 並べ替えて二分探索 | [C.py](ABC231/C.py) |
+| [ABC231 D](ABC231/D.md) | Neighbors | 隣は2人まで、輪はだめ | [D.py](ABC231/D.py) |
+| [ABC231 E](ABC231/E.md) | Minimal payments | 小さい硬貨の端数から決める | [E.py](ABC231/E.py) |
+| [ABC231 F](ABC231/F.md) | Jealous Two | 並べ替えとBIT | [F.py](ABC231/F.py) |
+| [ABC231 G](ABC231/G.md) | Balls in Boxes | 期待値を基本対称式で | [G.py](ABC231/G.py) |
+| [ABC231 H](ABC231/H.md) | Minimum Coloring | 最小の辺カバーをマッチングに直す | [H.py](ABC231/H.py) |
+| [ABC232 C](ABC232/C.md) | Graph Isomorphism | 番号の付け替えを全部試す | [C.py](ABC232/C.py) |
+| [ABC232 D](ABC232/D.md) | Weak Takahashi | 行けるマスの一番遠い所 | [D.py](ABC232/D.py) |
+| [ABC232 E](ABC232/E.md) | Rook Path | 4種類の場所にまとめる | [E.py](ABC232/E.py) |
+| [ABC232 F](ABC232/F.md) | Simple Operations on Sequence | 並べ替えの順番をビットDPで | [F.py](ABC232/F.py) |
+| [ABC232 G](ABC232/G.md) | Modulo Shortest Path | 輪の上を歩く辺に置きかえる | [G.py](ABC232/G.py) |
+| [ABC232 H](ABC232/H.md) | King's Tour | 1列ずつ減らしていく | [H.py](ABC232/H.py) |
+| [ABC233 C](ABC233/C.md) | Product | 積ごとの個数を数える | [C.py](ABC233/C.py) |
+| [ABC233 D](ABC233/D.md) | Count Interval | 累積和の差がK | [D.py](ABC233/D.py) |
+| [ABC233 E](ABC233/E.md) | Σ[k=0..10^100]floor(X／10^k) | 桁ごとに足して繰り上げる | [E.py](ABC233/E.py) |
+| [ABC233 Ex](ABC233/Ex.md) | Manhattan Christmas Tree | 45度回して正方形の中を数える | [Ex.py](ABC233/Ex.py) |
+| [ABC233 F](ABC233/F.md) | Swap and Sort | 葉から順に正しい数を入れる | [F.py](ABC233/F.py) |
+| [ABC233 G](ABC233/G.md) | Strongest Takahashi | 空の行と列で分ける | [G.py](ABC233/G.py) |
+| [ABC234 C](ABC234/C.md) | Happy New Year! | 2進数の1を2に変える | [C.py](ABC234/C.py) |
+| [ABC234 D](ABC234/D.md) | Prefix K-th Max | 大きいK個だけを持つヒープ | [D.py](ABC234/D.py) |
+| [ABC234 E](ABC234/E.md) | Arithmetic Number | 等差数を全部作る | [E.py](ABC234/E.py) |
+| [ABC234 Ex](ABC234/Ex.md) | Enumerate Pairs | 1辺Kの箱に分ける | [Ex.py](ABC234/Ex.py) |
+| [ABC234 F](ABC234/F.md) | Reordering | 文字ごとに、入れる場所を選ぶ | [F.py](ABC234/F.py) |
+| [ABC234 G](ABC234/G.md) | Divide a Sequence | 最大と最小をスタックで管理 | [G.py](ABC234/G.py) |
