@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1066 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1102 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1218,3 +1218,44 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC288 Ex](ABC288/Ex.md) | A Nameless Counting Problem | 1つ選んで、同じ数を何個か取り除く | [Ex.py](ABC288/Ex.py) |
 | [ABC288 F](ABC288/F.md) | Integer Division | 最後の区切りの場所の合計を持つ | [F.py](ABC288/F.py) |
 | [ABC288 G](ABC288/G.md) | 3^N Minesweeper | 1つの桁ずつ、元にもどす | [G.py](ABC288/G.py) |
+| [ABC289 C](ABC289/C.md) | Coverage | 集合の選び方を全部試す | [C.py](ABC289/C.py) |
+| [ABC289 D](ABC289/D.md) | Step Up Robot | 行ける段を順に調べる | [D.py](ABC289/D.py) |
+| [ABC289 E](ABC289/E.md) | Swap Places | 2人の場所の組を1つの頂点と見る | [E.py](ABC289/E.py) |
+| [ABC289 Ex](ABC289/Ex.md) | Trio | 「会う」から「初めて会う」を割り算で求める | [Ex.py](ABC289/Ex.py) |
+| [ABC289 F](ABC289/F.md) | Teleporter Takahashi | 2回反転すると、まっすぐ動く | [F.py](ABC289/F.py) |
+| [ABC289 G](ABC289/G.md) | Shopping in AtCoder store | 買う人数ごとの直線の、一番上を見る | [G.py](ABC289/G.py) |
+| [ABC290 C](ABC290/C.md) | Max MEX | 0, 1, 2, … と順に集める | [C.py](ABC290/C.py) |
+| [ABC290 D](ABC290/D.md) | Marking | 1周するごとに、1つずれる | [D.py](ABC290/D.py) |
+| [ABC290 E](ABC290/E.md) | Make it Palindrome | 左右の組ごとに、何回出てくるかを数える | [E.py](ABC290/E.py) |
+| [ABC290 Ex](ABC290/Ex.md) | Bow Meow Optimization | 重みの小さい順に、外側から左右に置く | [Ex.py](ABC290/Ex.py) |
+| [ABC290 F](ABC290/F.md) | Maximum Diameter | 長くしたい木は、一本道に葉を付ける | [F.py](ABC290/F.py) |
+| [ABC290 G](ABC290/G.md) | Edge Elimination | 使う部分木を決めて、大きい部分木から切り離す | [G.py](ABC290/G.py) |
+
+## ABC291～300
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC291 C](ABC291/C.md) | LRUD Instructions 2 | 通った場所を集合に入れる | [C.py](ABC291/C.py) |
+| [ABC291 D](ABC291/D.md) | Flip Cards | 直前のカードの向きだけを覚える | [D.py](ABC291/D.py) |
+| [ABC291 E](ABC291/E.md) | Find Permutation | 順番が1つに決まるか | [E.py](ABC291/E.py) |
+| [ABC291 Ex](ABC291/Ex.md) | Balanced Tree | 重心で分けていくと、つり合う木になる | [Ex.py](ABC291/Ex.py) |
+| [ABC291 F](ABC291/F.md) | Teleporter and Closed off | 都市 k を飛びこえる移動を1回選ぶ | [F.py](ABC291/F.py) |
+| [ABC291 G](ABC291/G.md) | OR Sum | ビットごとに、重なりをまとめて数える | [G.py](ABC291/G.py) |
+| [ABC292 C](ABC292/C.md) | Four Variables | 約数の個数を先に求める | [C.py](ABC292/C.py) |
+| [ABC292 D](ABC292/D.md) | Unicyclic Components | かたまりごとに、頂点と辺を数える | [D.py](ABC292/D.py) |
+| [ABC292 E](ABC292/E.md) | Transitivity | 行ける所には、全部矢印を付ける | [E.py](ABC292/E.py) |
+| [ABC292 Ex](ABC292/Ex.md) | Rating Estimator | 平均が B 以上になる最初の場所を、木の上で探す | [Ex.py](ABC292/Ex.py) |
+| [ABC292 F](ABC292/F.md) | Regular Triangle Inside a Rectangle | 傾けた正三角形の幅と高さ | [F.py](ABC292/F.py) |
+| [ABC292 G](ABC292/G.md) | Count Strictly Increasing Sequences | 上の桁の数字で、行をグループに分ける | [G.py](ABC292/G.py) |
+| [ABC293 C](ABC293/C.md) | Make Takahashi Happy | 道を全部試す | [C.py](ABC293/C.py) |
+| [ABC293 D](ABC293/D.md) | Tying Rope | 輪なら、ロープの数と結び目の数が同じ | [D.py](ABC293/D.py) |
+| [ABC293 E](ABC293/E.md) | Geometric Progression | 割る数を大きくして、等比数列の公式を使う | [E.py](ABC293/E.py) |
+| [ABC293 Ex](ABC293/Ex.md) | Optimal Path Decomposition | 答えを決めて、下から一番浅い塗り方を選ぶ | [Ex.py](ABC293/Ex.py) |
+| [ABC293 F](ABC293/F.md) | Zero or One | 桁数を決めると、候補は1つだけ | [F.py](ABC293/F.py) |
+| [ABC293 G](ABC293/G.md) | Triple Index | 区間を少しずつ動かす順番を工夫する | [G.py](ABC293/G.py) |
+| [ABC294 C](ABC294/C.md) | Merge Sequences | まとめて並べ替えて、番号を引く | [C.py](ABC294/C.py) |
+| [ABC294 D](ABC294/D.md) | Bank | 一番小さい人の番号は、前にもどらない | [D.py](ABC294/D.py) |
+| [ABC294 E](ABC294/E.md) | 2xN Grid | 2つの列の区切りを合わせて進む | [E.py](ABC294/E.py) |
+| [ABC294 Ex](ABC294/Ex.md) | K-Coloring | 色ではなく「同じ色かどうか」だけを覚える | [Ex.py](ABC294/Ex.py) |
+| [ABC294 F](ABC294/F.md) | Sugar Water 2 | 濃度を決めて、組を数える | [F.py](ABC294/F.py) |
+| [ABC294 G](ABC294/G.md) | Distance Queries on a Tree | 辺の重みを、部分木全体に効かせる | [G.py](ABC294/G.py) |
