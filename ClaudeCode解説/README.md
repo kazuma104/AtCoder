@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 430 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 456 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -512,13 +512,39 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC165 D](ABC165/D.md) | Floor Function | 式を簡単にする | [D.py](ABC165/D.py) |
 | [ABC165 E](ABC165/E.md) | Rotation Matching | 差が全部違う組を作る | [E.py](ABC165/E.py) |
 | [ABC165 F](ABC165/F.md) | LIS on Tree | 木の上のLIS（元に戻す） | [F.py](ABC165/F.py) |
+| [ABC166 C](ABC166/C.md) | Peaks | 隣と全部くらべる | [C.py](ABC166/C.py) |
+| [ABC166 D](ABC166/D.md) | I hate Factorization | 小さい範囲を全部試す | [D.py](ABC166/D.py) |
+| [ABC166 E](ABC166/E.md) | This Message Will Self-Destruct in 5s | 式を左右に分ける | [E.py](ABC166/E.py) |
+| [ABC166 F](ABC166/F.md) | Three Variables Game | 1つ先まで見る | [F.py](ABC166/F.py) |
+| [ABC167 C](ABC167/C.md) | Skill Up | 買う本を全部試す | [C.py](ABC167/C.py) |
+| [ABC167 D](ABC167/D.md) | Teleporter | 周期を見つける | [D.py](ABC167/D.py) |
+| [ABC167 E](ABC167/E.md) | Colorful Blocks | 同じ色の境目の数で分ける | [E.py](ABC167/E.py) |
+| [ABC167 F](ABC167/F.md) | Bracket Sequencing | 高さで並べ替える | [F.py](ABC167/F.py) |
+| [ABC168 C](ABC168/C.md) | : (Colon) | 針の先の座標 | [C.py](ABC168/C.py) |
+| [ABC168 D](ABC168/D.md) | .. (Double Dots) | BFSで来た方向を記録 | [D.py](ABC168/D.py) |
+| [ABC168 E](ABC168/E.md) | ∙ (Bullet) | 傾きで分類する | [E.py](ABC168/E.py) |
+| [ABC168 F](ABC168/F.md) | . (Single Dot) | 座標圧縮 + BFS | [F.py](ABC168/F.py) |
+| [ABC169 C](ABC169/C.md) | Multiplication 3 | 整数に直して計算 | [C.py](ABC169/C.py) |
+| [ABC169 D](ABC169/D.md) | Div Game | 素因数の個数を小さい順に使う | [D.py](ABC169/D.py) |
+| [ABC169 E](ABC169/E.md) | Count Median | 最小と最大の間は全部できる | [E.py](ABC169/E.py) |
+| [ABC169 F](ABC169/F.md) | Knapsack for All Subsets | 3通りの選び方のDP | [F.py](ABC169/F.py) |
+| [ABC170 C](ABC170/C.md) | Forbidden List | 近い順に調べる | [C.py](ABC170/C.py) |
+| [ABC170 D](ABC170/D.md) | Not Divisible | 倍数に印を付ける | [D.py](ABC170/D.py) |
+| [ABC170 E](ABC170/E.md) | Smart Infants | 削除を後回しにするヒープ | [E.py](ABC170/E.py) |
+| [ABC170 F](ABC170/F.md) | Pond Skater | 途中で止まるBFS | [F.py](ABC170/F.py) |
 
 ## ABC171～180
 
 | 解説 | 問題名 | 使う考え方 | コード |
 |---|---|---|---|
+| [ABC171 C](ABC171/C.md) | One Quadrillion and One Dalmatians | 26進数のようなもの | [C.py](ABC171/C.py) |
 | [ABC171 D](ABC171/D.md) | Replacing | 個数で管理する | [D.py](ABC171/D.py) |
+| [ABC171 E](ABC171/E.md) | Red Scarf | XORの打ち消し | [E.py](ABC171/E.py) |
+| [ABC171 F](ABC171/F.md) | Strivore | 文字の中身は関係ない | [F.py](ABC171/F.py) |
+| [ABC172 C](ABC172/C.md) | Tsundoku | 片方の冊数を決める | [C.py](ABC172/C.py) |
 | [ABC172 D](ABC172/D.md) | Sum of Divisors | 足す順番を入れ替える | [D.py](ABC172/D.py) |
+| [ABC172 E](ABC172/E.md) | NEQ | 包除原理 | [E.py](ABC172/E.py) |
+| [ABC172 F](ABC172/F.md) | Unfair Nim | 和とXORから2つの数を作る | [F.py](ABC172/F.py) |
 | [ABC173 D](ABC173/D.md) | Chat in a Circle | 貪欲法 | [D.py](ABC173/D.py) |
 | [ABC174 D](ABC174/D.md) | Alter Altar | 最終形から考える | [D.py](ABC174/D.py) |
 | [ABC175 D](ABC175/D.md) | Moving Piece | ループ（周期）を利用する | [D.py](ABC175/D.py) |
