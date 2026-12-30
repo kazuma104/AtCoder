@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 922 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 958 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1064,3 +1064,39 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC264 Ex](ABC264/Ex.md) | Perfect Binary Tree | 新しい葉から、上へ上へと更新する | [Ex.py](ABC264/Ex.py) |
 | [ABC264 F](ABC264/F.md) | Monochromatic Path | 行と列を反転したかを状態にする | [F.py](ABC264/F.py) |
 | [ABC264 G](ABC264/G.md) | String Fair | 最後の2文字を頂点にした最長の道 | [G.py](ABC264/G.py) |
+| [ABC265 C](ABC265/C.md) | Belt Conveyor | 同じマスにもどったら無限ループ | [C.py](ABC265/C.py) |
+| [ABC265 D](ABC265/D.md) | Iroha and Haiku (New ABC Edition) | 累積和を集合に入れて探す | [D.py](ABC265/D.py) |
+| [ABC265 E](ABC265/E.md) | Warp | 3種類の回数で場所が決まる | [E.py](ABC265/E.py) |
+| [ABC265 Ex](ABC265/Ex.md) | No-capture Lance Game | 有利さの数と、山崩しに分ける | [Ex.py](ABC265/Ex.py) |
+| [ABC265 F](ABC265/F.md) | Manhattan Cafe | 斜めの累積和で速くする | [F.py](ABC265/F.py) |
+| [ABC265 G](ABC265/G.md) | 012 Inversion | 質問をまとめて処理し、区間を短くする | [G.py](ABC265/G.py) |
+| [ABC266 C](ABC266/C.md) | Convex Quadrilateral | 全部の角で左に曲がるか | [C.py](ABC266/C.py) |
+| [ABC266 D](ABC266/D.md) | Snuke Panic (1D) | 時刻と場所の表 | [D.py](ABC266/D.py) |
+| [ABC266 E](ABC266/E.md) | Throwing the Die | 残り回数が少ない方から考える | [E.py](ABC266/E.py) |
+| [ABC266 Ex](ABC266/Ex.md) | Snuke Panic (2D) | 3つの条件の順番に並ぶ最大の鎖 | [Ex.py](ABC266/Ex.py) |
+| [ABC266 F](ABC266/F.md) | Well-defined Path Queries on a Namori | 輪を通るかどうか | [F.py](ABC266/F.py) |
+| [ABC266 G](ABC266/G.md) | Yet Another RGB Sequence | RGをまとめて、残りのRを入れる場所を数える | [G.py](ABC266/G.py) |
+| [ABC267 C](ABC267/C.md) | Index × A(Continuous ver.) | 1つずらしたときの変化だけ計算する | [C.py](ABC267/C.py) |
+| [ABC267 D](ABC267/D.md) | Index × A(Not Continuous ver.) | 選んだ個数を状態にする | [D.py](ABC267/D.py) |
+| [ABC267 E](ABC267/E.md) | Erasing Vertices 2 | 今、一番安いものから消す | [E.py](ABC267/E.py) |
+| [ABC267 Ex](ABC267/Ex.md) | Odd Sum | 偶数個と奇数個を、±1で分ける | [Ex.py](ABC267/Ex.py) |
+| [ABC267 F](ABC267/F.md) | Exactly K Steps | 一番遠い頂点は直径の端 | [F.py](ABC267/F.py) |
+| [ABC267 G](ABC267/G.md) | Increasing K Times | 小さい順に1つずつはさみ込む | [G.py](ABC267/G.py) |
+| [ABC268 C](ABC268/C.md) | Chinese Restaurant | 料理ごとに、喜ぶ回し方に投票する | [C.py](ABC268/C.py) |
+| [ABC268 D](ABC268/D.md) | Unique Username | 候補を順に作り、使われていないものを探す | [D.py](ABC268/D.py) |
+| [ABC268 E](ABC268/E.md) | Chinese Restaurant (Three-Star Version) | 1つ回したときの増え方を数える | [E.py](ABC268/E.py) |
+| [ABC268 Ex](ABC268/Ex.md) | Taboo | 見つけたらすぐに最後の文字を消す | [Ex.py](ABC268/Ex.py) |
+| [ABC268 F](ABC268/F.md) | Best Concatenation | 隣同士の入れかえから並べる順番を決める | [F.py](ABC268/F.py) |
+| [ABC268 G](ABC268/G.md) | Random Student ID | どちらが先かは半々 | [G.py](ABC268/G.py) |
+| [ABC269 C](ABC269/C.md) | Submask | 立っているビットの部分集合 | [C.py](ABC269/C.py) |
+| [ABC269 D](ABC269/D.md) | Do use hexagon grid | 6方向の幅優先探索 | [D.py](ABC269/D.py) |
+| [ABC269 E](ABC269/E.md) | Last Rook | 行と列を別々に二分探索 | [E.py](ABC269/E.py) |
+| [ABC269 Ex](ABC269/Ex.md) | Antichain | 重い道に分けて、多項式を分割統治で合成する | [Ex.py](ABC269/Ex.py) |
+| [ABC269 F](ABC269/F.md) | Numbered Checker | 奇数行と偶数行に分けて等差数列 | [F.py](ABC269/F.py) |
+| [ABC269 G](ABC269/G.md) | Reversible Cards 2 | 差の種類は少ない | [G.py](ABC269/G.py) |
+| [ABC270 C](ABC270/C.md) | Simple path | 終点からの親をたどる | [C.py](ABC270/C.py) |
+| [ABC270 D](ABC270/D.md) | Stones | 相手が取る分を引く | [D.py](ABC270/D.py) |
+| [ABC270 E](ABC270/E.md) | Apple Baskets on Circle | 何周できるかを二分探索 | [E.py](ABC270/E.py) |
+| [ABC270 Ex](ABC270/Ex.md) | add 1 | 最後の数回だけを見て、期待値を求める | [Ex.py](ABC270/Ex.py) |
+| [ABC270 F](ABC270/F.md) | Transportation | 空港と港を頂点にして最小全域木 | [F.py](ABC270/F.py) |
+| [ABC270 G](ABC270/G.md) | Sequence in mod P | 動かない点をもとにして、累乗の問題にする | [G.py](ABC270/G.py) |
