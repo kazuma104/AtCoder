@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1800 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1840 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -2022,3 +2022,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC430 E](ABC430/E.md) | Shift String | A を2周分ならべて、B を探す | [E.py](ABC430/E.py) |
 | [ABC430 F](ABC430/F.md) | Back and Forth Filling | 必ず左にある数と、必ず右にある数を数える | [F.py](ABC430/F.py) |
 | [ABC430 G](ABC430/G.md) | Range Set Modifying Query | 要素ごとに「入っている区間」の切れ目を持つ | [G.py](ABC430/G.py) |
+
+## ABC431～440
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC431 C](ABC431/C.md) | Robot Factory | 軽い頭 K 個と、重い体 K 個 | [C.py](ABC431/C.py) |
+| [ABC431 D](ABC431/D.md) | Robot Customize | 頭の重さを決めるナップサック | [D.py](ABC431/D.py) |
+| [ABC431 E](ABC431/E.md) | Reflection on Grid | 光の向きも状態にした、重さ 0 と 1 の最短経路 | [E.py](ABC431/E.py) |
+| [ABC431 F](ABC431/F.md) | Almost Sorted 2 | 小さい順に入れて、入れる場所を数える | [F.py](ABC431/F.py) |
+| [ABC431 G](ABC431/G.md) | One Time Swap 2 | 小さくなる交換、同じ、大きくなる交換に分ける | [G.py](ABC431/G.py) |
+| [ABC432 C](ABC432/C.md) | Candy Tribulation | 一番飴の少ない子に、全部大きい飴を配る | [C.py](ABC432/C.py) |
+| [ABC432 D](ABC432/D.md) | Suddenly, A Tempest | 長方形を切り分けて動かす | [D.py](ABC432/D.py) |
+| [ABC432 E](ABC432/E.md) | Clamp | l 以下、間、r 以上に分けて BIT で数える | [E.py](ABC432/E.py) |
+| [ABC432 F](ABC432/F.md) | Candy Redistribution | 合計が 0 のグループを、できるだけ多く作る | [F.py](ABC432/F.py) |
+| [ABC432 G](ABC432/G.md) | Sum of Binom(A, B) | 二項係数を階乗に分けて、たたみ込みにする | [G.py](ABC432/G.py) |
+| [ABC433 C](ABC433/C.md) | 1122 Substring 2 | 同じ数字のかたまりに分ける | [C.py](ABC433/C.py) |
+| [ABC433 D](ABC433/D.md) | 183183 | つなげる右側の桁数ごとに、余りを数える | [D.py](ABC433/D.py) |
+| [ABC433 E](ABC433/E.md) | Max Matrix 2 | 大きい数から順に置き、使えるマスをためておく | [E.py](ABC433/E.py) |
+| [ABC433 F](ABC433/F.md) | 1122 Subsequence 2 | 前半の最後の文字を決めると、二項係数1つになる | [F.py](ABC433/F.py) |
+| [ABC433 G](ABC433/G.md) | Substring Game | 部分文字列を、状態の図にまとめてゲームを解く | [G.py](ABC433/G.py) |
+| [ABC434 C](ABC434/C.md) | Flapping Takahashi | 行ける高さの範囲を持つ | [C.py](ABC434/C.py) |
+| [ABC434 D](ABC434/D.md) | Clouds | ちょうど1つの雲だけのマスを数える | [D.py](ABC434/D.py) |
+| [ABC434 E](ABC434/E.md) | Distribute Bunnies | ウサギを辺、座標を頂点と考える | [E.py](ABC434/E.py) |
+| [ABC434 F](ABC434/F.md) | Concat (2nd) | つなげたときの大小で並べ、最後の3つだけを考える | [F.py](ABC434/F.py) |
+| [ABC434 G](ABC434/G.md) | Keyboard | 右から左へ読むと、消える文字がすぐに分かる | [G.py](ABC434/G.py) |
+| [ABC435 C](ABC435/C.md) | Domino | 倒れる一番右を更新していく | [C.py](ABC435/C.py) |
+| [ABC435 D](ABC435/D.md) | Reachability Query 2 | 矢印を逆にして、黒い頂点から広げる | [D.py](ABC435/D.py) |
+| [ABC435 E](ABC435/E.md) | Cover query | 塗った区間はとばす Union-Find | [E.py](ABC435/E.py) |
+| [ABC435 F](ABC435/F.md) | Cat exercise | 一番高い塔で左右に分ける木 | [F.py](ABC435/F.py) |
+| [ABC435 G](ABC435/G.md) | Domino Arrangement | 色ごとの DP を、合計だけで計算する | [G.py](ABC435/G.py) |
+| [ABC436 C](ABC436/C.md) | 2x2 Placing | 置いたブロックの左上を集合で覚える | [C.py](ABC436/C.py) |
+| [ABC436 D](ABC436/D.md) | Teleport Maze | 同じ文字へのワープは、文字ごとに1回だけ | [D.py](ABC436/D.py) |
+| [ABC436 E](ABC436/E.md) | Minimum Swap | 同じ輪の中の2つを入れかえる | [E.py](ABC436/E.py) |
+| [ABC436 F](ABC436/F.md) | Starry Landscape Photo | 写っている中で一番暗い星を決める | [F.py](ABC436/F.py) |
+| [ABC436 G](ABC436/G.md) | Linear Inequation | 下の桁から、繰り上がりだけを覚える | [G.py](ABC436/G.py) |
+| [ABC437 C](ABC437/C.md) | Reindeer and Sleigh 2 | 乗せると、重さと力の両方の分だけ損をする | [C.py](ABC437/C.py) |
+| [ABC437 D](ABC437/D.md) | Sum of Differences | 並べておけば、絶対値が外れる | [D.py](ABC437/D.py) |
+| [ABC437 E](ABC437/E.md) | Sort Arrays | 同じ数列は同じ頂点にまとめた木を、小さい順にたどる | [E.py](ABC437/E.py) |
+| [ABC437 F](ABC437/F.md) | Manhattan Christmas Tree 2 | 45 度回して、4つの最大と最小を持つ | [F.py](ABC437/F.py) |
+| [ABC437 G](ABC437/G.md) | Colorful Christmas Tree | 頂点ごとの順番だけを決めれば、全体の順番ができる | [G.py](ABC437/G.py) |
+| [ABC438 C](ABC438/C.md) | 1D puyopuyo | 同じ数が4つたまったら消す | [C.py](ABC438/C.py) |
+| [ABC438 D](ABC438/D.md) | Tail of Snake | 頭、胴、尾のどこにいるかの DP | [D.py](ABC438/D.py) |
+| [ABC438 E](ABC438/E.md) | Heavy Buckets | 2倍ずつ進む表で、水の量も足す | [E.py](ABC438/E.py) |
+| [ABC438 F](ABC438/F.md) | Sum of Mex | 0〜k−1 を全部通るパスを数える | [F.py](ABC438/F.py) |
+| [ABC438 G](ABC438/G.md) | Sum of Min | 1周分と残りに分け、輪の上の区間の質問にする | [G.py](ABC438/G.py) |
