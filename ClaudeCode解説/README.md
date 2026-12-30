@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 958 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 994 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1100,3 +1100,44 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC270 Ex](ABC270/Ex.md) | add 1 | 最後の数回だけを見て、期待値を求める | [Ex.py](ABC270/Ex.py) |
 | [ABC270 F](ABC270/F.md) | Transportation | 空港と港を頂点にして最小全域木 | [F.py](ABC270/F.py) |
 | [ABC270 G](ABC270/G.md) | Sequence in mod P | 動かない点をもとにして、累乗の問題にする | [G.py](ABC270/G.py) |
+
+## ABC271～280
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC271 C](ABC271/C.md) | Manga | 何巻まで読めるかを二分探索 | [C.py](ABC271/C.py) |
+| [ABC271 D](ABC271/D.md) | Flip and Adjust | できる合計を1枚ずつ記録する | [D.py](ABC271/D.py) |
+| [ABC271 E](ABC271/E.md) | Subsequence Path | 道を順に見て、使うか使わないか | [E.py](ABC271/E.py) |
+| [ABC271 Ex](ABC271/Ex.md) | General General | 主に使う2方向と、余りの1手 | [Ex.py](ABC271/Ex.py) |
+| [ABC271 F](ABC271/F.md) | XOR on Grid Path | 真ん中の斜めの線で出会う | [F.py](ABC271/F.py) |
+| [ABC271 G](ABC271/G.md) | Access Counter | 最後にアクセスがあった時刻を状態にする | [G.py](ABC271/G.py) |
+| [ABC272 C](ABC272/C.md) | Max Even | 偶数同士か、奇数同士 | [C.py](ABC272/C.py) |
+| [ABC272 D](ABC272/D.md) | Root M Leaper | 動ける向きを先に全部求める | [D.py](ABC272/D.py) |
+| [ABC272 E](ABC272/E.md) | Add and Mex | 役に立つ時刻だけを調べる | [E.py](ABC272/E.py) |
+| [ABC272 Ex](ABC272/Ex.md) | Flipping Coins 2 | 階段の形の盤にルークを置く数え方 | [Ex.py](ABC272/Ex.py) |
+| [ABC272 F](ABC272/F.md) | Two Strings | 回した文字列を、2倍ずつの長さで順位付けする | [F.py](ABC272/F.py) |
+| [ABC272 G](ABC272/G.md) | Yet Another mod M | ランダムに2つ選ぶと、当たる確率が高い | [G.py](ABC272/G.py) |
+| [ABC273 C](ABC273/C.md) | (K+1)-th Largest Number | 種類ごとの個数を大きい順に | [C.py](ABC273/C.py) |
+| [ABC273 D](ABC273/D.md) | LRUD Instructions | 行ごと・列ごとの壁を二分探索 | [D.py](ABC273/D.py) |
+| [ABC273 E](ABC273/E.md) | Notebook | 数列を木の頂点で表す | [E.py](ABC273/E.py) |
+| [ABC273 Ex](ABC273/Ex.md) | Inv(0,1)ving Insert(1,0)n | 分数の木の道を、最後に通った時刻で塗る | [Ex.py](ABC273/Ex.py) |
+| [ABC273 F](ABC273/F.md) | Hammer 2 | 行ける範囲を左右に広げる区間DP | [F.py](ABC273/F.py) |
+| [ABC273 G](ABC273/G.md) | Row Column Sums 2 | 2のマスの重みを直して数える | [G.py](ABC273/G.py) |
+| [ABC274 C](ABC274/C.md) | Ameba | 親より1つ深い | [C.py](ABC274/C.py) |
+| [ABC274 D](ABC274/D.md) | Robot Arms 2 | 横と縦を別々に考える | [D.py](ABC274/D.py) |
+| [ABC274 E](ABC274/E.md) | Booster | 訪れた場所の集合と速さ | [E.py](ABC274/E.py) |
+| [ABC274 Ex](ABC274/Ex.md) | XOR Sum of Arrays | XORと相性の良いハッシュ | [Ex.py](ABC274/Ex.py) |
+| [ABC274 F](ABC274/F.md) | Fishing | 一番左の魚を決める | [F.py](ABC274/F.py) |
+| [ABC274 G](ABC274/G.md) | Security Camera 3 | 縦の列か横の列のどちらかで見る | [G.py](ABC274/G.py) |
+| [ABC275 C](ABC275/C.md) | Counting Squares | 1つの辺を決めると、残りが決まる | [C.py](ABC275/C.py) |
+| [ABC275 D](ABC275/D.md) | Yet Another Recursive Function | 同じ値を2回計算しない | [D.py](ABC275/D.py) |
+| [ABC275 E](ABC275/E.md) | Sugoroku 4 | ゴールした後は動かない | [E.py](ABC275/E.py) |
+| [ABC275 Ex](ABC275/Ex.md) | Monster | 折れ線の傾きをヒープで持つ | [Ex.py](ABC275/Ex.py) |
+| [ABC275 F](ABC275/F.md) | Erase Subarrays | 最後の数を残したかどうか | [F.py](ABC275/F.py) |
+| [ABC275 G](ABC275/G.md) | Infinite Knapsack | 重さと体積の値段を決める | [G.py](ABC275/G.py) |
+| [ABC276 C](ABC276/C.md) | Previous Permutation | 後ろから、下がる場所を探す | [C.py](ABC276/C.py) |
+| [ABC276 D](ABC276/D.md) | Divide by 2 or 3 | 最大公約数まで割る | [D.py](ABC276/D.py) |
+| [ABC276 E](ABC276/E.md) | Round Trip | 始点の隣同士がつながっているか | [E.py](ABC276/E.py) |
+| [ABC276 Ex](ABC276/Ex.md) | Construct a Matrix | 0になる条件と、1か2かの条件を分ける | [Ex.py](ABC276/Ex.py) |
+| [ABC276 F](ABC276/F.md) | Double Chance | 1枚増えたときの、最大値の合計の変化 | [F.py](ABC276/F.py) |
+| [ABC276 G](ABC276/G.md) | Count Sequences | 3で割った余りの変化を、差に直す | [G.py](ABC276/G.py) |
