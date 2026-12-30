@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 600 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 634 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -712,3 +712,42 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC210 D](ABC210/D.md) | National Railway | 片方の駅を先に選ぶ | [D.py](ABC210/D.py) |
 | [ABC210 E](ABC210/E.md) | Ring MST | 最大公約数とクラスカル法 | [E.py](ABC210/E.py) |
 | [ABC210 F](ABC210/F.md) | Coprime Solitaire | 2-SAT と「多くても1つ」 | [F.py](ABC210/F.py) |
+
+## ABC211～220
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC211 C](ABC211/C.md) | chokudai | 何文字目まで選んだか | [C.py](ABC211/C.py) |
+| [ABC211 D](ABC211/D.md) | Number of Shortest paths | BFSで道の数も数える | [D.py](ABC211/D.py) |
+| [ABC211 E](ABC211/E.md) | Red Polyomino | 1マスずつ大きくする | [E.py](ABC211/E.py) |
+| [ABC211 F](ABC211/F.md) | Rectilinear Polygons | 縦の辺で足し引きする | [F.py](ABC211/F.py) |
+| [ABC212 C](ABC212/C.md) | Min Difference | 並べ替えて近い相手を探す | [C.py](ABC212/C.py) |
+| [ABC212 D](ABC212/D.md) | Querying Multiset | 足した合計だけを覚える | [D.py](ABC212/D.py) |
+| [ABC212 E](ABC212/E.md) | Safety Journey | 通れない道だけを引く | [E.py](ABC212/E.py) |
+| [ABC212 F](ABC212/F.md) | Greedy Takahashi | バスの乗り継ぎをダブリング | [F.py](ABC212/F.py) |
+| [ABC212 G](ABC212/G.md) | Power Pair | 位数ごとに数える | [G.py](ABC212/G.py) |
+| [ABC212 H](ABC212/H.md) | Nim Counting | XORの畳み込み | [H.py](ABC212/H.py) |
+| [ABC213 C](ABC213/C.md) | Reorder Cards | 座標圧縮 | [C.py](ABC213/C.py) |
+| [ABC213 D](ABC213/D.md) | Takahashi Tour | 番号の小さい順のDFS | [D.py](ABC213/D.py) |
+| [ABC213 E](ABC213/E.md) | Stronger Takahashi | 0-1 BFS | [E.py](ABC213/E.py) |
+| [ABC213 F](ABC213/F.md) | Common Prefixes | 接尾辞オートマトン | [F.py](ABC213/F.py) |
+| [ABC213 G](ABC213/G.md) | Connectivity 2 | つながっている集合を数える | [G.py](ABC213/G.py) |
+| [ABC213 H](ABC213/H.md) | Stroll | 分割統治で畳み込む | [H.py](ABC213/H.py) |
+| [ABC214 C](ABC214/C.md) | Distribution | 円を2周する | [C.py](ABC214/C.py) |
+| [ABC214 D](ABC214/D.md) | Sum of Maximum Weights | 軽い辺から順につなぐ | [D.py](ABC214/D.py) |
+| [ABC214 E](ABC214/E.md) | Packing Under Range Regulations | 期限の早いものから入れる | [E.py](ABC214/E.py) |
+| [ABC214 F](ABC214/F.md) | Substrings | 一番左の選び方だけを数える | [F.py](ABC214/F.py) |
+| [ABC214 G](ABC214/G.md) | Three Permutations | だめな場所を選ぶ包除原理 | [G.py](ABC214/G.py) |
+| [ABC214 H](ABC214/H.md) | Collecting | まとめてから費用を流す | [H.py](ABC214/H.py) |
+| [ABC215 C](ABC215/C.md) | One More aab aba baa | 並べ替えを全部作る | [C.py](ABC215/C.py) |
+| [ABC215 D](ABC215/D.md) | Coprime 2 | 倍数に印を付ける | [D.py](ABC215/D.py) |
+| [ABC215 E](ABC215/E.md) | Chain Contestant | 出たコンテストの集合 | [E.py](ABC215/E.py) |
+| [ABC215 F](ABC215/F.md) | Dist Max 2 | 二分探索と、前にある点の最大・最小 | [F.py](ABC215/F.py) |
+| [ABC215 G](ABC215/G.md) | Colorful Candies 2 | 個数が同じ色をまとめる | [G.py](ABC215/G.py) |
+| [ABC215 H](ABC215/H.md) | Cabbage Master | ホールの定理 | [H.py](ABC215/H.py) |
+| [ABC216 C](ABC216/C.md) | Many Balls | 逆向きに考える | [C.py](ABC216/C.py) |
+| [ABC216 D](ABC216/D.md) | Pair of Balls | 一番上にそろった色を取る | [D.py](ABC216/D.py) |
+| [ABC216 E](ABC216/E.md) | Amusement Park | 何点以上に全部乗るか | [E.py](ABC216/E.py) |
+| [ABC216 F](ABC216/F.md) | Max Sum Counting | Aの順に並べて部分和 | [F.py](ABC216/F.py) |
+| [ABC216 G](ABC216/G.md) | 01Sequence | 右端の順に、できるだけ右へ置く | [G.py](ABC216/G.py) |
+| [ABC216 H](ABC216/H.md) | Random Robots | 交わらない道と行列式 | [H.py](ABC216/H.py) |
