@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1102 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1138 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1259,3 +1259,39 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC294 Ex](ABC294/Ex.md) | K-Coloring | 色ではなく「同じ色かどうか」だけを覚える | [Ex.py](ABC294/Ex.py) |
 | [ABC294 F](ABC294/F.md) | Sugar Water 2 | 濃度を決めて、組を数える | [F.py](ABC294/F.py) |
 | [ABC294 G](ABC294/G.md) | Distance Queries on a Tree | 辺の重みを、部分木全体に効かせる | [G.py](ABC294/G.py) |
+| [ABC295 C](ABC295/C.md) | Socks | 色ごとに2で割る | [C.py](ABC295/C.py) |
+| [ABC295 D](ABC295/D.md) | Three Days Ago | 偶奇の様子が同じ場所を2つ選ぶ | [D.py](ABC295/D.py) |
+| [ABC295 E](ABC295/E.md) | Kth Number | 期待値を「v 以上になる確率」の合計に直す | [E.py](ABC295/E.py) |
+| [ABC295 Ex](ABC295/Ex.md) | E or m | 列が今まで全部1かどうかを覚える | [Ex.py](ABC295/Ex.py) |
+| [ABC295 F](ABC295/F.md) | substr = S | S が出てくる桁の位置を決める | [F.py](ABC295/F.py) |
+| [ABC295 G](ABC295/G.md) | Minimum Reachable City | もどる矢印で、道をまとめる | [G.py](ABC295/G.py) |
+| [ABC296 C](ABC296/C.md) | Gap Existence | 引き算の相手を集合から探す | [C.py](ABC296/C.py) |
+| [ABC296 D](ABC296/D.md) | M<=ab | 小さい方を √M まで試す | [D.py](ABC296/D.py) |
+| [ABC296 E](ABC296/E.md) | Transition Game | 輪の中の数なら必ず勝てる | [E.py](ABC296/E.py) |
+| [ABC296 Ex](ABC296/Ex.md) | Unite | 1行のつながり方を状態にする | [Ex.py](ABC296/Ex.py) |
+| [ABC296 F](ABC296/F.md) | Simultaneous Swap | 入れかえの回数の偶奇は変えられない | [F.py](ABC296/F.py) |
+| [ABC296 G](ABC296/G.md) | Polygon and Points | 下側と上側の折れ線に分ける | [G.py](ABC296/G.py) |
+| [ABC297 C](ABC297/C.md) | PC on the Table | 左から順に置きかえる | [C.py](ABC297/C.py) |
+| [ABC297 D](ABC297/D.md) | Count Subtractions | 引き算をまとめて割り算にする | [D.py](ABC297/D.py) |
+| [ABC297 E](ABC297/E.md) | Kth Takoyaki Set | 小さい順に作っていく | [E.py](ABC297/E.py) |
+| [ABC297 Ex](ABC297/Ex.md) | Diff Adjacent | 同じ数の続きを、符号で打ち消す | [Ex.py](ABC297/Ex.py) |
+| [ABC297 F](ABC297/F.md) | Minimum Bounding Box 2 | 4つの辺に触れるように選ぶ | [F.py](ABC297/F.py) |
+| [ABC297 G](ABC297/G.md) | Constrained Nim 2 | L 個ずつ区切ったグランディ数 | [G.py](ABC297/G.py) |
+| [ABC298 C](ABC298/C.md) | Cards Query Problem | 箱ごとと、数ごとの両方で記録する | [C.py](ABC298/C.py) |
+| [ABC298 D](ABC298/D.md) | Writing a Numeral | 前と後ろの桁を変える | [D.py](ABC298/D.py) |
+| [ABC298 E](ABC298/E.md) | Unfair Sugoroku | 2人の場所と、どちらの番か | [E.py](ABC298/E.py) |
+| [ABC298 Ex](ABC298/Ex.md) | Sum of Min of Length | 道の真ん中で木を2つに切る | [Ex.py](ABC298/Ex.py) |
+| [ABC298 F](ABC298/F.md) | Rook Score | 交わるマスに数があるときだけ引く | [F.py](ABC298/F.py) |
+| [ABC298 G](ABC298/G.md) | Strawberry War | 最小値を決めて、最大値を小さくする | [G.py](ABC298/G.py) |
+| [ABC299 C](ABC299/C.md) | Dango | o が続く長さの最大 | [C.py](ABC299/C.py) |
+| [ABC299 D](ABC299/D.md) | Find by Query | 0 と 1 にはさまれた区間を半分にする | [D.py](ABC299/D.py) |
+| [ABC299 E](ABC299/E.md) | Nearest Black Vertex | 黒にできない頂点を先に消す | [E.py](ABC299/E.py) |
+| [ABC299 Ex](ABC299/Ex.md) | Dice Sum Infinity | 目標を少し通りすぎた状態を、未知数にする | [Ex.py](ABC299/Ex.py) |
+| [ABC299 F](ABC299/F.md) | Square Subsequence | 1回目の終わりの場所を決める | [F.py](ABC299/F.py) |
+| [ABC299 G](ABC299/G.md) | Minimum Permutation | 後で出てくるなら、大きい数を捨てる | [G.py](ABC299/G.py) |
+| [ABC300 C](ABC300/C.md) | Cross | 中心から4つの斜めに伸ばす | [C.py](ABC300/C.py) |
+| [ABC300 D](ABC300/D.md) | AABCC | 小さい2つを決めて、最後の素数を数える | [D.py](ABC300/D.py) |
+| [ABC300 E](ABC300/E.md) | Dice Product 3 | 2, 3, 5 の個数を状態にする | [E.py](ABC300/E.py) |
+| [ABC300 Ex](ABC300/Ex.md) | Fibonacci: Revisited | 偶数番目と奇数番目に分けながら、半分にしていく | [Ex.py](ABC300/Ex.py) |
+| [ABC300 F](ABC300/F.md) | More Holidays | 始まりは最初の1回分だけでよい | [F.py](ABC300/F.py) |
+| [ABC300 G](ABC300/G.md) | P-smooth number | 素数を2つの組に分ける | [G.py](ABC300/G.py) |
