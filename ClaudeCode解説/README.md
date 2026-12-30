@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1640 問です。
+ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 1680 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -1847,3 +1847,48 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC398 E](ABC398/E.md) | Tree Game | 加えられる辺の数は、最初から決まっている | [E.py](ABC398/E.py) |
 | [ABC398 F](ABC398/F.md) | ABCBA | 後ろに付いている、一番長い回文を探す | [F.py](ABC398/F.py) |
 | [ABC398 G](ABC398/G.md) | Not Only Tree Game | 奇数の部分があるかどうかと、偶奇で決まる | [G.py](ABC398/G.py) |
+| [ABC399 C](ABC399/C.md) | Make it Forest | UnionFind で、いらない辺を数える | [C.py](ABC399/C.py) |
+| [ABC399 D](ABC399/D.md) | Switch Seats | 1つ目同士、2つ目同士が隣にいる | [D.py](ABC399/D.py) |
+| [ABC399 E](ABC399/E.md) | Replace | 文字の変わり方を矢印にして、輪を数える | [E.py](ABC399/E.py) |
+| [ABC399 F](ABC399/F.md) | Range Power Sum | 累積和の差の K 乗を、二項定理で開く | [F.py](ABC399/F.py) |
+| [ABC399 G](ABC399/G.md) | Colorful Spanning Tree | 色の区間をしゃくとりで動かし、マトロイド交差を直していく | [G.py](ABC399/G.py) |
+| [ABC400 C](ABC400/C.md) | 2^a b^2 | 2 の指数の偶奇で分ける | [C.py](ABC400/C.py) |
+| [ABC400 D](ABC400/D.md) | Takahashi the Wall Breaker | 歩くのは 0、前蹴りは 1 の最短経路 | [D.py](ABC400/D.py) |
+| [ABC400 E](ABC400/E.md) | Ringo's Favorite Numbers 3 | 平方根を取ると、素因数が2種類の数 | [E.py](ABC400/E.py) |
+| [ABC400 F](ABC400/F.md) | Happy Birthday! 3 | 同じ色でつながる操作をまとめる、区間の DP | [F.py](ABC400/F.py) |
+| [ABC400 G](ABC400/G.md) | Patisserie ABC 3 | 組にしないで、1個ずつ項目を選ぶ。値段を付けて個数を合わせる | [G.py](ABC400/G.py) |
+
+## ABC401～410
+
+| 解説 | 問題名 | 使う考え方 | コード |
+|---|---|---|---|
+| [ABC401 C](ABC401/C.md) | K-bonacci | 直前の K 個の合計を持ち続ける | [C.py](ABC401/C.py) |
+| [ABC401 D](ABC401/D.md) | Logical Filling | 置ける最大の個数とくらべる | [D.py](ABC401/D.py) |
+| [ABC401 E](ABC401/E.md) | Reachable Set | 頂点を順に加えて、外側の隣の数を数える | [E.py](ABC401/E.py) |
+| [ABC401 F](ABC401/F.md) | Add One Edge 3 | つなぐ辺を通る場合と、通らない場合 | [F.py](ABC401/F.py) |
+| [ABC401 G](ABC401/G.md) | Push Simultaneously | 一番長い移動を、二分探索で小さくする | [G.py](ABC401/G.py) |
+| [ABC402 C](ABC402/C.md) | Dislike Foods | 食材から料理へ、残りの数を減らす | [C.py](ABC402/C.py) |
+| [ABC402 D](ABC402/D.md) | Line Crossing | 平行な直線は、番号の和が同じ | [D.py](ABC402/D.py) |
+| [ABC402 E](ABC402/E.md) | Payment Required | 残りのお金と、解けていない問題の集合 | [E.py](ABC402/E.py) |
+| [ABC402 F](ABC402/F.md) | Path to Integer | 真ん中の対角線で、前半と後半に分ける | [F.py](ABC402/F.py) |
+| [ABC402 G](ABC402/G.md) | Sum of Prod of Mod of Linear | 積を2乗の和に直して、床関数の和で求める | [G.py](ABC402/G.py) |
+| [ABC403 C](ABC403/C.md) | 403 Forbidden | 全部見られる人には印を付ける | [C.py](ABC403/C.py) |
+| [ABC403 D](ABC403/D.md) | Forbidden Difference | D ずつ離れた列ごとに、DP で残す | [D.py](ABC403/D.py) |
+| [ABC403 E](ABC403/E.md) | Forbidden Prefix | トライ木の頂点に、数えている個数を持つ | [E.py](ABC403/E.py) |
+| [ABC403 F](ABC403/F.md) | Shortest One Formula | 足し算・掛け算・かっこの形ごとに、一番短い式を求める | [F.py](ABC403/F.py) |
+| [ABC403 G](ABC403/G.md) | Odd Position Sum Query | 奇数番目と偶数番目の合計を、セグメント木でつなぐ | [G.py](ABC403/G.py) |
+| [ABC404 C](ABC404/C.md) | Cycle Graph? | 全部の次数が 2 で、1つにつながっている | [C.py](ABC404/C.py) |
+| [ABC404 D](ABC404/D.md) | Goin' to the Zoo | 1つの動物園に行くのは、0回・1回・2回 | [D.py](ABC404/D.py) |
+| [ABC404 E](ABC404/E.md) | Bowls and Beans | 右から運び、止まらないといけない時だけ止まる | [E.py](ABC404/E.py) |
+| [ABC404 F](ABC404/F.md) | Lost and Pound | ボタンごとの「うれしさ」を、押す回数で分ける | [F.py](ABC404/F.py) |
+| [ABC404 G](ABC404/G.md) | Specified Range Sums | 累積和の差の条件を、一番長い道に直す | [G.py](ABC404/G.py) |
+| [ABC405 C](ABC405/C.md) | Sum of Product | 全体の2乗から、自分同士を引く | [C.py](ABC405/C.py) |
+| [ABC405 D](ABC405/D.md) | Escape Route | 非常口から逆に広げて、来た向きを書く | [D.py](ABC405/D.py) |
+| [ABC405 E](ABC405/E.md) | Fruit Lineup | 最後のリンゴより左にあるオレンジの数で分ける | [E.py](ABC405/E.py) |
+| [ABC405 F](ABC405/F.md) | Chord Crossing | かこまれている深さの、区間の最小 | [F.py](ABC405/F.py) |
+| [ABC405 G](ABC405/G.md) | Range Shuffle Query | Mo の方法と、値の平方分割 | [G.py](ABC405/G.py) |
+| [ABC406 C](ABC406/C.md) | ~ | 上がる・下がるの、続く長さにまとめる | [C.py](ABC406/C.py) |
+| [ABC406 D](ABC406/D.md) | Garbage Removal | 行ごと・列ごとのリストと、「もうない」の印 | [D.py](ABC406/D.py) |
+| [ABC406 E](ABC406/E.md) | Popcount Sum 3 | 上の桁から見て、個数と合計を数える | [E.py](ABC406/E.py) |
+| [ABC406 F](ABC406/F.md) | Compare Tree Weights | 部分木は、オイラーツアーの区間 | [F.py](ABC406/F.py) |
+| [ABC406 G](ABC406/G.md) | Travelling Salesman Problem | 折れ線の傾きの変わり目を持つ（slope trick） | [G.py](ABC406/G.py) |
