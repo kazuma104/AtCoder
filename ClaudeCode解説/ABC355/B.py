@@ -1,0 +1,5 @@
+N, M = map(int, input().split())
+A = set(map(int, input().split()))
+B = set(map(int, input().split()))
+C = sorted(A | B)
+print("Yes" if any(C[i] in A and C[i + 1] in A for i in range(N + M - 1)) else "No")
