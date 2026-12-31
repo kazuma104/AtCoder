@@ -1,0 +1,4 @@
+N = int(input())
+a = list(map(int, input().split()))
+
+print(min(sum((x - y) ** 2 for x in a) for y in range(-100, 101)))

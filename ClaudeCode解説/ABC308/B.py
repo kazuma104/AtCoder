@@ -1,0 +1,6 @@
+N, M = map(int, input().split())
+C = input().split()
+D = input().split()
+P = list(map(int, input().split()))
+price = dict(zip(D, P[1:]))
+print(sum(price.get(c, P[0]) for c in C))

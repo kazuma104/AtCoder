@@ -1,0 +1,5 @@
+N = int(input())
+A = list(map(int, input().split()))
+s = sum(A)
+c = sum(a > 0 for a in A)
+print((s + c - 1) // c)

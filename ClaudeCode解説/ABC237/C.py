@@ -1,0 +1,5 @@
+S = input()
+x = len(S) - len(S.lstrip("a"))
+y = len(S) - len(S.rstrip("a"))
+middle = S.strip("a")
+print("Yes" if x <= y and middle == middle[::-1] else "No")

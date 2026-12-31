@@ -19,8 +19,9 @@
 * [三井住友信託銀行プログラミングコンテスト2019](https://atcoder.jp/contests/sumitrust2019)
 
 ### 解説
-ABC171～179のD・E問題を，Claude Codeが解いて解説したもの．  
+ABCの全問題を，Claude Codeが解いて解説したもの．  
 * [Claude Codeによる解説](./ClaudeCode解説/README.md)
+* [アルゴリズム別の問題まとめ](./ClaudeCode解説/アルゴリズム別/README.md)
 
 ## AtCoder Regular Contest (ARC)
 競技プログラミング中級者/上級者向けのコンテスト．  
