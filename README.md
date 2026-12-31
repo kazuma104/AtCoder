@@ -19,7 +19,7 @@
 * [三井住友信託銀行プログラミングコンテスト2019](https://atcoder.jp/contests/sumitrust2019)
 
 ### 解説
-ABCのC問題以降（ABC001～005は全問）を，Claude Codeが解いて解説したもの．  
+ABCの全問題を，Claude Codeが解いて解説したもの．  
 * [Claude Codeによる解説](./ClaudeCode解説/README.md)
 
 ## AtCoder Regular Contest (ARC)

@@ -3,7 +3,7 @@
 AtCoder の問題を Claude Code が解き、考え方から順に説明したものです。
 自分で少し考えてから読むのがおすすめです。
 
-ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 2100 問です。
+ABC001～490 の全問題（ABC316 は欠番）を扱います。現在 2258 問です。
 
 - 解答は Python です。計算量の多い問題は PyPy での提出をおすすめします。各解説に注意を書いています。
 - 問題ページのサンプルで確認しています。AtCoder への提出はしていないので、ジャッジの結果（AC）は未確認です。
@@ -32,14 +32,24 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 | [ABC005 B](ABC005/B.md) | おいしいたこ焼きの食べ方 | 最小値 | [B.py](ABC005/B.py) |
 | [ABC005 C](ABC005/C.md) | おいしいたこ焼きの売り方 | 貪欲法 | [C.py](ABC005/C.py) |
 | [ABC005 D](ABC005/D.md) | おいしいたこ焼きの焼き方 | 二次元累積和 | [D.py](ABC005/D.py) |
+| [ABC006 A](ABC006/A.md) | 世界のFizzBuzz | 余り | [A.py](ABC006/A.py) |
+| [ABC006 B](ABC006/B.md) | トリボナッチ数列 | 直前の3つだけを持って進める | [B.py](ABC006/B.py) |
 | [ABC006 C](ABC006/C.md) | スフィンクスのなぞなぞ | 式で考える | [C.py](ABC006/C.py) |
 | [ABC006 D](ABC006/D.md) | トランプ挿入ソート | 最長増加部分列（LIS） | [D.py](ABC006/D.py) |
+| [ABC007 A](ABC007/A.md) | 植木算 | 植木算 | [A.py](ABC007/A.py) |
+| [ABC007 B](ABC007/B.md) | 辞書式順序 | 一番小さい文字列と比べる | [B.py](ABC007/B.py) |
 | [ABC007 C](ABC007/C.md) | 幅優先探索 | 幅優先探索（BFS） | [C.py](ABC007/C.py) |
 | [ABC007 D](ABC007/D.md) | 禁止された数字 | 桁DPの考え方 | [D.py](ABC007/D.py) |
+| [ABC008 A](ABC008/A.md) | アルバム | 両はしを含む個数 | [A.py](ABC008/A.py) |
+| [ABC008 B](ABC008/B.md) | 投票 | 辞書で数える | [B.py](ABC008/B.py) |
 | [ABC008 C](ABC008/C.md) | コイン | 期待値の線形性 | [C.py](ABC008/C.py) |
 | [ABC008 D](ABC008/D.md) | 金塊ゲーム | メモ化再帰 | [D.py](ABC008/D.py) |
+| [ABC009 A](ABC009/A.md) | 引越し作業 | 切り上げの割り算 | [A.py](ABC009/A.py) |
+| [ABC009 B](ABC009/B.md) | 心配性な富豪、ファミリーレストランに行く。 | 同じ値を1つにまとめて並べる | [B.py](ABC009/B.py) |
 | [ABC009 C](ABC009/C.md) | 辞書式順序ふたたび | 貪欲法 | [C.py](ABC009/C.py) |
 | [ABC009 D](ABC009/D.md) | 漸化式 | 行列累乗 | [D.py](ABC009/D.py) |
+| [ABC010 A](ABC010/A.md) | ハンドルネーム | 文字列をつなげる | [A.py](ABC010/A.py) |
+| [ABC010 B](ABC010/B.md) | 花占い | だめな枚数の間、1枚ずつ減らす | [B.py](ABC010/B.py) |
 | [ABC010 C](ABC010/C.md) | 浮気調査 | 距離の計算 | [C.py](ABC010/C.py) |
 | [ABC010 D](ABC010/D.md) | 浮気予防 | 最大流・最小カット | [D.py](ABC010/D.py) |
 
@@ -47,24 +57,44 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 
 | 解説 | 問題名 | 使う考え方 | コード |
 |---|---|---|---|
+| [ABC011 A](ABC011/A.md) | 来月は何月？ | 12 の次は 1 | [A.py](ABC011/A.py) |
+| [ABC011 B](ABC011/B.md) | 名前の確認 | 大文字と小文字の変換 | [B.py](ABC011/B.py) |
 | [ABC011 C](ABC011/C.md) | 123引き算 | DP | [C.py](ABC011/C.py) |
 | [ABC011 D](ABC011/D.md) | 大ジャンプ | 組み合わせと確率 | [D.py](ABC011/D.py) |
+| [ABC012 A](ABC012/A.md) | スワップ | 入れかえて出力 | [A.py](ABC012/A.py) |
+| [ABC012 B](ABC012/B.md) | 入浴時間 | 秒を時・分・秒に分ける | [B.py](ABC012/B.py) |
 | [ABC012 C](ABC012/C.md) | 九九足し算 | 全探索 | [C.py](ABC012/C.py) |
 | [ABC012 D](ABC012/D.md) | バスと避けられない運命 | ワーシャル・フロイド法 | [D.py](ABC012/D.py) |
+| [ABC013 A](ABC013/A.md) | A | 文字列の中の場所 | [A.py](ABC013/A.py) |
+| [ABC013 B](ABC013/B.md) | 錠 | 右回りと左回りの短い方 | [B.py](ABC013/B.py) |
 | [ABC013 C](ABC013/C.md) | 節制 | 片方を決め打ち | [C.py](ABC013/C.py) |
 | [ABC013 D](ABC013/D.md) | 阿弥陀 | 周期（巡回） | [D.py](ABC013/D.py) |
+| [ABC014 A](ABC014/A.md) | けんしょう先生のお菓子配り | 足りない分は余りから | [A.py](ABC014/A.py) |
+| [ABC014 B](ABC014/B.md) | 価格の合計 | ビットが立っているか調べる | [B.py](ABC014/B.py) |
 | [ABC014 C](ABC014/C.md) | AtColor | いもす法 | [C.py](ABC014/C.py) |
 | [ABC014 D](ABC014/D.md) | 閉路 | 最小共通祖先（LCA） | [D.py](ABC014/D.py) |
+| [ABC015 A](ABC015/A.md) | 高橋くんの研修 | 長さをくらべる | [A.py](ABC015/A.py) |
+| [ABC015 B](ABC015/B.md) | 高橋くんの集計 | 0 をのぞいた平均を切り上げる | [B.py](ABC015/B.py) |
 | [ABC015 C](ABC015/C.md) | 高橋くんのバグ探し | 全探索 | [C.py](ABC015/C.py) |
 | [ABC015 D](ABC015/D.md) | 高橋くんの苦悩 | ナップサックDP | [D.py](ABC015/D.py) |
+| [ABC016 A](ABC016/A.md) | 12月6日 | 余りが 0 か | [A.py](ABC016/A.py) |
+| [ABC016 B](ABC016/B.md) | A±B Problem | 2つの条件の組み合わせ | [B.py](ABC016/B.py) |
 | [ABC016 C](ABC016/C.md) | 友達の友達 | グラフ・集合 | [C.py](ABC016/C.py) |
 | [ABC016 D](ABC016/D.md) | 一刀両断 | 線分の交差判定 | [D.py](ABC016/D.py) |
+| [ABC017 A](ABC017/A.md) | プロコン | 割合を計算して足す | [A.py](ABC017/A.py) |
+| [ABC017 B](ABC017/B.md) | choku語 | 部品を取り除いて残りを見る | [B.py](ABC017/B.py) |
 | [ABC017 C](ABC017/C.md) | ハイスコア | いもす法・逆から考える | [C.py](ABC017/C.py) |
 | [ABC017 D](ABC017/D.md) | サプリメント | DP + しゃくとり法 | [D.py](ABC017/D.py) |
+| [ABC018 A](ABC018/A.md) | 豆まき | 自分より大きい人を数える | [A.py](ABC018/A.py) |
+| [ABC018 B](ABC018/B.md) | 文字列の反転 | 文字列の一部を逆にする | [B.py](ABC018/B.py) |
 | [ABC018 C](ABC018/C.md) | 菱型カウント | 多始点BFS | [C.py](ABC018/C.py) |
 | [ABC018 D](ABC018/D.md) | バレンタインデー | 全探索 + 貪欲法 | [D.py](ABC018/D.py) |
+| [ABC019 A](ABC019/A.md) | 高橋くんと年齢 | 並べて真ん中 | [A.py](ABC019/A.py) |
+| [ABC019 B](ABC019/B.md) | 高橋くんと文字列圧縮 | 同じ文字のかたまりに分ける | [B.py](ABC019/B.py) |
 | [ABC019 C](ABC019/C.md) | 高橋くんと魔法の箱 | 代表の形にそろえる | [C.py](ABC019/C.py) |
 | [ABC019 D](ABC019/D.md) | 高橋くんと木の直径 | 木の直径（インタラクティブ） | [D.py](ABC019/D.py) |
+| [ABC020 A](ABC020/A.md) | クイズ | 条件分岐 | [A.py](ABC020/A.py) |
+| [ABC020 B](ABC020/B.md) | 足し算 | 文字列としてつなげる | [B.py](ABC020/B.py) |
 | [ABC020 C](ABC020/C.md) | 壁抜け | 二分探索 + ダイクストラ法 | [C.py](ABC020/C.py) |
 | [ABC020 D](ABC020/D.md) | LCM Rush | 約数と包除原理 | [D.py](ABC020/D.py) |
 
@@ -72,24 +102,44 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 
 | 解説 | 問題名 | 使う考え方 | コード |
 |---|---|---|---|
+| [ABC021 A](ABC021/A.md) | 足し算 | 1 だけを使う | [A.py](ABC021/A.py) |
+| [ABC021 B](ABC021/B.md) | 嘘つきの高橋くん | 同じ町を2回通ったら最短ではない | [B.py](ABC021/B.py) |
 | [ABC021 C](ABC021/C.md) | 正直者の高橋くん | BFS で最短経路の数え上げ | [C.py](ABC021/C.py) |
 | [ABC021 D](ABC021/D.md) | 多重ループ | 重複組み合わせ | [D.py](ABC021/D.py) |
+| [ABC022 A](ABC022/A.md) | Best Body | 毎日の体重を計算して数える | [A.py](ABC022/A.py) |
+| [ABC022 B](ABC022/B.md) | Bumble Bee | 前に出てきたか | [B.py](ABC022/B.py) |
 | [ABC022 C](ABC022/C.md) | Blue Bird | ワーシャル・フロイド法 | [C.py](ABC022/C.py) |
 | [ABC022 D](ABC022/D.md) | Big Bang | 重心を使う | [D.py](ABC022/D.py) |
+| [ABC023 A](ABC023/A.md) | 加算王 | 各桁の和 | [A.py](ABC023/A.py) |
+| [ABC023 B](ABC023/B.md) | 手芸王 | 手順の通りに作ってくらべる | [B.py](ABC023/B.py) |
 | [ABC023 C](ABC023/C.md) | 収集王 | 数え上げ | [C.py](ABC023/C.py) |
 | [ABC023 D](ABC023/D.md) | 射撃王 | 二分探索 + 貪欲法 | [D.py](ABC023/D.py) |
+| [ABC024 A](ABC024/A.md) | 動物園 | 団体の割引 | [A.py](ABC024/A.py) |
+| [ABC024 B](ABC024/B.md) | 自動ドア | 開いている間に次の人が来るか | [B.py](ABC024/B.py) |
 | [ABC024 C](ABC024/C.md) | 民族大移動 | 区間を広げる | [C.py](ABC024/C.py) |
 | [ABC024 D](ABC024/D.md) | 動的計画法 | 式変形と逆元 | [D.py](ABC024/D.py) |
+| [ABC025 A](ABC025/A.md) | 25個の文字列 | 2文字の組を番号で求める | [A.py](ABC025/A.py) |
+| [ABC025 B](ABC025/B.md) | 双子とスイカ割り | 東をプラス、西をマイナスにする | [B.py](ABC025/B.py) |
 | [ABC025 C](ABC025/C.md) | 双子と○×ゲーム | ゲーム木の探索（ミニマックス） | [C.py](ABC025/C.py) |
 | [ABC025 D](ABC025/D.md) | 25個の整数 | bitDP | [D.py](ABC025/D.py) |
+| [ABC026 A](ABC026/A.md) | 掛け算の最大値 | 半分ずつが最大 | [A.py](ABC026/A.py) |
+| [ABC026 B](ABC026/B.md) | N重丸 | 大きい順に足す・引くをくり返す | [B.py](ABC026/B.py) |
 | [ABC026 C](ABC026/C.md) | 高橋君の給料 | 木の再帰 | [C.py](ABC026/C.py) |
 | [ABC026 D](ABC026/D.md) | 高橋君ボール1号 | 二分探索（実数） | [D.py](ABC026/D.py) |
+| [ABC027 A](ABC027/A.md) | 長方形 | 1つだけ違うもの | [A.py](ABC027/A.py) |
+| [ABC027 B](ABC027/B.md) | 島と橋 | 左側だけで足りているか | [B.py](ABC027/B.py) |
 | [ABC027 C](ABC027/C.md) | 倍々ゲーム | ゲームの必勝法 | [C.py](ABC027/C.py) |
 | [ABC027 D](ABC027/D.md) | ロボット | 貪欲法 | [D.py](ABC027/D.py) |
+| [ABC028 A](ABC028/A.md) | テスト評価 | 範囲で分ける | [A.py](ABC028/A.py) |
+| [ABC028 B](ABC028/B.md) | 文字数カウント | 文字ごとに count | [B.py](ABC028/B.py) |
 | [ABC028 C](ABC028/C.md) | 数を3つ選ぶマン | 全探索 | [C.py](ABC028/C.py) |
 | [ABC028 D](ABC028/D.md) | 乱数生成 | 確率の場合分け | [D.py](ABC028/D.py) |
+| [ABC029 A](ABC029/A.md) | 複数形 | 文字列をつなげる | [A.py](ABC029/A.py) |
+| [ABC029 B](ABC029/B.md) | カキ | 文字が含まれるか | [B.py](ABC029/B.py) |
 | [ABC029 C](ABC029/C.md) | Brute-force Attack | 全列挙 | [C.py](ABC029/C.py) |
 | [ABC029 D](ABC029/D.md) | 1 | 桁ごとに数える | [D.py](ABC029/D.py) |
+| [ABC030 A](ABC030/A.md) | 勝率計算 | 分数をかけ算でくらべる | [A.py](ABC030/A.py) |
+| [ABC030 B](ABC030/B.md) | 時計盤 | 針の角度を計算する | [B.py](ABC030/B.py) |
 | [ABC030 C](ABC030/C.md) | 飛行機乗り | 貪欲法 | [C.py](ABC030/C.py) |
 | [ABC030 D](ABC030/D.md) | へんてこ辞書 | ループの利用 | [D.py](ABC030/D.py) |
 
@@ -97,24 +147,44 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 
 | 解説 | 問題名 | 使う考え方 | コード |
 |---|---|---|---|
+| [ABC031 A](ABC031/A.md) | ゲーム | 小さい方を増やす | [A.py](ABC031/A.py) |
+| [ABC031 B](ABC031/B.md) | 運動管理 | 3つの場合に分ける | [B.py](ABC031/B.py) |
 | [ABC031 C](ABC031/C.md) | 数列ゲーム | 全探索 | [C.py](ABC031/C.py) |
 | [ABC031 D](ABC031/D.md) | 語呂合わせ | 深さ優先探索 | [D.py](ABC031/D.py) |
+| [ABC032 A](ABC032/A.md) | 高橋君と青木君の好きな数 | 条件に合うまで 1 ずつ増やす | [A.py](ABC032/A.py) |
+| [ABC032 B](ABC032/B.md) | 高橋君とパスワード | 部分文字列を集合に入れる | [B.py](ABC032/B.py) |
 | [ABC032 C](ABC032/C.md) | 列 | しゃくとり法 | [C.py](ABC032/C.py) |
 | [ABC032 D](ABC032/D.md) | ナップサック問題 | ナップサック（3通りの解き方） | [D.py](ABC032/D.py) |
+| [ABC033 A](ABC033/A.md) | 暗証番号 | 全部同じ文字か | [A.py](ABC033/A.py) |
+| [ABC033 B](ABC033/B.md) | 町の合併 | 過半数の町を探す | [B.py](ABC033/B.py) |
 | [ABC033 C](ABC033/C.md) | 数式の書き換え | 式の性質 | [C.py](ABC033/C.py) |
 | [ABC033 D](ABC033/D.md) | 三角形の分類 | 角度のソート | [D.py](ABC033/D.py) |
+| [ABC034 A](ABC034/A.md) | テスト | 大小をくらべる | [A.py](ABC034/A.py) |
+| [ABC034 B](ABC034/B.md) | ペア | 奇数と偶数の組 | [B.py](ABC034/B.py) |
 | [ABC034 C](ABC034/C.md) | 経路 | 組み合わせ | [C.py](ABC034/C.py) |
 | [ABC034 D](ABC034/D.md) | 食塩水 | 平均の最大化（二分探索） | [D.py](ABC034/D.py) |
+| [ABC035 A](ABC035/A.md) | テレビ | 比をかけ算でくらべる | [A.py](ABC035/A.py) |
+| [ABC035 B](ABC035/B.md) | ドローン | ? は遠ざかるか近づくかだけ | [B.py](ABC035/B.py) |
 | [ABC035 C](ABC035/C.md) | オセロ | いもす法 | [C.py](ABC035/C.py) |
 | [ABC035 D](ABC035/D.md) | トレジャーハント | ダイクストラ法を2回 | [D.py](ABC035/D.py) |
+| [ABC036 A](ABC036/A.md) | お茶 | 切り上げの割り算 | [A.py](ABC036/A.py) |
+| [ABC036 B](ABC036/B.md) | 回転 | 下から読むと回転になる | [B.py](ABC036/B.py) |
 | [ABC036 C](ABC036/C.md) | 座圧 | 座標圧縮 | [C.py](ABC036/C.py) |
 | [ABC036 D](ABC036/D.md) | 塗り絵 | 木DP | [D.py](ABC036/D.py) |
+| [ABC037 A](ABC037/A.md) | 饅頭 | 安い方だけを買う | [A.py](ABC037/A.py) |
+| [ABC037 B](ABC037/B.md) | 編集 | 範囲をそのまま書きかえる | [B.py](ABC037/B.py) |
 | [ABC037 C](ABC037/C.md) | 総和 | 累積和 | [C.py](ABC037/C.py) |
 | [ABC037 D](ABC037/D.md) | 経路 | 順番を決めて DP | [D.py](ABC037/D.py) |
+| [ABC038 A](ABC038/A.md) | お茶 | 最後の文字を見る | [A.py](ABC038/A.py) |
+| [ABC038 B](ABC038/B.md) | ディスプレイ | 同じ長さの辺があるか | [B.py](ABC038/B.py) |
 | [ABC038 C](ABC038/C.md) | 単調増加 | 連続する区間の数え上げ | [C.py](ABC038/C.py) |
 | [ABC038 D](ABC038/D.md) | プレゼント | 並べ替え + LIS | [D.py](ABC038/D.py) |
+| [ABC039 A](ABC039/A.md) | 高橋直体 | 3種類の面が2枚ずつ | [A.py](ABC039/A.py) |
+| [ABC039 B](ABC039/B.md) | エージェント高橋君 | 小さい順に4乗を試す | [B.py](ABC039/B.py) |
 | [ABC039 C](ABC039/C.md) | ピアニスト高橋君 | パターンの照合 | [C.py](ABC039/C.py) |
 | [ABC039 D](ABC039/D.md) | 画像処理高橋君 | 逆向きに復元 | [D.py](ABC039/D.py) |
+| [ABC040 A](ABC040/A.md) | 赤赤赤赤青 | 近い方のはし | [A.py](ABC040/A.py) |
+| [ABC040 B](ABC040/B.md) | □□□□□ | 縦と横を全部試す | [B.py](ABC040/B.py) |
 | [ABC040 C](ABC040/C.md) | 柱柱柱柱柱 | DP | [C.py](ABC040/C.py) |
 | [ABC040 D](ABC040/D.md) | 道路の老朽化対策について | Union-Find + 質問の並べ替え | [D.py](ABC040/D.py) |
 
@@ -122,24 +192,44 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 
 | 解説 | 問題名 | 使う考え方 | コード |
 |---|---|---|---|
+| [ABC041 A](ABC041/A.md) | 添字 | i 文字目を取り出す | [A.py](ABC041/A.py) |
+| [ABC041 B](ABC041/B.md) | 直方体 | 大きい数の余り | [B.py](ABC041/B.py) |
 | [ABC041 C](ABC041/C.md) | 背の順 | 番号つきの並べ替え | [C.py](ABC041/C.py) |
 | [ABC041 D](ABC041/D.md) | 徒競走 | bitDP | [D.py](ABC041/D.py) |
+| [ABC042 A](ABC042/A.md) | 和風いろはちゃんイージー | 並べ替えてくらべる | [A.py](ABC042/A.py) |
+| [ABC042 B](ABC042/B.md) | 文字列大好きいろはちゃんイージー | 同じ長さなら、小さい順につなぐ | [B.py](ABC042/B.py) |
 | [ABC042 C](ABC042/C.md) | こだわり者いろはちゃん | 全探索 | [C.py](ABC042/C.py) |
 | [ABC042 D](ABC042/D.md) | いろはちゃんとマス目 | 組み合わせの足し算 | [D.py](ABC042/D.py) |
+| [ABC043 A](ABC043/A.md) | キャンディーとN人の子供イージー | 1 から N までの和 | [A.py](ABC043/A.py) |
+| [ABC043 B](ABC043/B.md) | バイナリハックイージー | キー入力をそのまま行う | [B.py](ABC043/B.py) |
 | [ABC043 C](ABC043/C.md) | いっしょ | 全探索 | [C.py](ABC043/C.py) |
 | [ABC043 D](ABC043/D.md) | アンバランス | 言い換え | [D.py](ABC043/D.py) |
+| [ABC044 A](ABC044/A.md) | 高橋君とホテルイージー | K 泊までとその後 | [A.py](ABC044/A.py) |
+| [ABC044 B](ABC044/B.md) | 美しい文字列 | 全部の文字が偶数回か | [B.py](ABC044/B.py) |
 | [ABC044 C](ABC044/C.md) | 高橋君とカード | DP（平均の言い換え） | [C.py](ABC044/C.py) |
 | [ABC044 D](ABC044/D.md) | 桁和 | √N で場合分け | [D.py](ABC044/D.py) |
+| [ABC045 A](ABC045/A.md) | 台形 | 台形の面積 | [A.py](ABC045/A.py) |
+| [ABC045 B](ABC045/B.md) | 3人でカードゲームイージー | 手順の通りにゲームを進める | [B.py](ABC045/B.py) |
 | [ABC045 C](ABC045/C.md) | たくさんの数式 | bit全探索 | [C.py](ABC045/C.py) |
 | [ABC045 D](ABC045/D.md) | すぬけ君の塗り絵 | 必要な場所だけ数える | [D.py](ABC045/D.py) |
+| [ABC046 A](ABC046/A.md) | AtCoDeerくんとペンキ | 種類の数 | [A.py](ABC046/A.py) |
+| [ABC046 B](ABC046/B.md) | AtCoDeerくんとボール色塗り | 左から順に色を決める | [B.py](ABC046/B.py) |
 | [ABC046 C](ABC046/C.md) | AtCoDeerくんと選挙速報 | 貪欲法 | [C.py](ABC046/C.py) |
 | [ABC046 D](ABC046/D.md) | AtCoDeerくんと変なじゃんけん | 貪欲法 | [D.py](ABC046/D.py) |
+| [ABC047 A](ABC047/A.md) | キャンディーと2人の子供 | 一番大きいものが残り2つの和か | [A.py](ABC047/A.py) |
+| [ABC047 B](ABC047/B.md) | すぬけ君の塗り絵 2 イージー | 残っている長方形の4つの辺を持つ | [B.py](ABC047/B.py) |
 | [ABC047 C](ABC047/C.md) | 一次元リバーシ | 変わり目を数える | [C.py](ABC047/C.py) |
 | [ABC047 D](ABC047/D.md) | 高橋君と見えざる手 | 値上がりの最大を数える | [D.py](ABC047/D.py) |
+| [ABC048 A](ABC048/A.md) | AtCoder *** Contest | 真ん中の単語の1文字目 | [A.py](ABC048/A.py) |
+| [ABC048 B](ABC048/B.md) | Between a and b ... | 0 からの個数の差 | [B.py](ABC048/B.py) |
 | [ABC048 C](ABC048/C.md) | Boxes and Candies | 貪欲法 | [C.py](ABC048/C.py) |
 | [ABC048 D](ABC048/D.md) | An Ordinary Game | ゲームの偶奇 | [D.py](ABC048/D.py) |
+| [ABC049 A](ABC049/A.md) | 居合を終え、青い絵を覆う | 文字列に含まれるか | [A.py](ABC049/A.py) |
+| [ABC049 B](ABC049/B.md) | たてなが | 同じ行を2回出力する | [B.py](ABC049/B.py) |
 | [ABC049 C](ABC049/C.md) | 白昼夢 | 後ろから調べる | [C.py](ABC049/C.py) |
 | [ABC049 D](ABC049/D.md) | 連結 | Union-Find を2つ | [D.py](ABC049/D.py) |
+| [ABC050 A](ABC050/A.md) | Addition and Subtraction Easy | 記号で分ける | [A.py](ABC050/A.py) |
+| [ABC050 B](ABC050/B.md) | Contest with Drinks Easy | 合計から1つだけ入れかえる | [B.py](ABC050/B.py) |
 | [ABC050 C](ABC050/C.md) | Lining Up | 場合の数 | [C.py](ABC050/C.py) |
 | [ABC050 D](ABC050/D.md) | Xor Sum | 桁ごとの DP | [D.py](ABC050/D.py) |
 
@@ -147,24 +237,44 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 
 | 解説 | 問題名 | 使う考え方 | コード |
 |---|---|---|---|
+| [ABC051 A](ABC051/A.md) | Haiku | 文字のおきかえ | [A.py](ABC051/A.py) |
+| [ABC051 B](ABC051/B.md) | Sum of Three Integers | 2つ決めれば、残りは決まる | [B.py](ABC051/B.py) |
 | [ABC051 C](ABC051/C.md) | Back and Forth | 作り方を考える | [C.py](ABC051/C.py) |
 | [ABC051 D](ABC051/D.md) | Candidates of No Shortest Paths | ワーシャル・フロイド法 | [D.py](ABC051/D.py) |
+| [ABC052 A](ABC052/A.md) | Two Rectangles | 大きい方の面積 | [A.py](ABC052/A.py) |
+| [ABC052 B](ABC052/B.md) | Increment Decrement | 今までの最大を覚える | [B.py](ABC052/B.py) |
 | [ABC052 C](ABC052/C.md) | Factors of Factorial | 素因数分解 | [C.py](ABC052/C.py) |
 | [ABC052 D](ABC052/D.md) | Walk and Teleport | 貪欲法 | [D.py](ABC052/D.py) |
+| [ABC053 A](ABC053/A.md) | ABC/ARC | 条件分岐 | [A.py](ABC053/A.py) |
+| [ABC053 B](ABC053/B.md) | A to Z String | 最初の A から最後の Z まで | [B.py](ABC053/B.py) |
 | [ABC053 C](ABC053/C.md) | X: Yet Another Die Game | 規則を見つける | [C.py](ABC053/C.py) |
 | [ABC053 D](ABC053/D.md) | Card Eater | 偶奇に注目 | [D.py](ABC053/D.py) |
+| [ABC054 A](ABC054/A.md) | One Card Poker | 1 を 14 と考える | [A.py](ABC054/A.py) |
+| [ABC054 B](ABC054/B.md) | Template Matching | 重ねる場所を全部試す | [B.py](ABC054/B.py) |
 | [ABC054 C](ABC054/C.md) | One-stroke Path | 順列の全探索 | [C.py](ABC054/C.py) |
 | [ABC054 D](ABC054/D.md) | Mixing Experiment | ナップサックDP | [D.py](ABC054/D.py) |
+| [ABC055 A](ABC055/A.md) | Restaurant | まとまりの数を数える | [A.py](ABC055/A.py) |
+| [ABC055 B](ABC055/B.md) | Training Camp | 階乗の余り | [B.py](ABC055/B.py) |
 | [ABC055 C](ABC055/C.md) | Scc Puzzle | 場合分け | [C.py](ABC055/C.py) |
 | [ABC055 D](ABC055/D.md) | Menagerie | 最初の2つを決め打ち | [D.py](ABC055/D.py) |
+| [ABC056 A](ABC056/A.md) | HonestOrDishonest | 同じなら H | [A.py](ABC056/A.py) |
+| [ABC056 B](ABC056/B.md) | NarrowRectanglesEasy | すき間の長さ | [B.py](ABC056/B.py) |
 | [ABC056 C](ABC056/C.md) | Go Home | 貪欲法の考え方 | [C.py](ABC056/C.py) |
 | [ABC056 D](ABC056/D.md) | No Need | 部分和 + 二分探索 | [D.py](ABC056/D.py) |
+| [ABC057 A](ABC057/A.md) | Remaining Time | 24 で割った余り | [A.py](ABC057/A.py) |
+| [ABC057 B](ABC057/B.md) | Checkpoints | 一番近い番号を選ぶ | [B.py](ABC057/B.py) |
 | [ABC057 C](ABC057/C.md) | Digits in Multiplication | 約数の全列挙 | [C.py](ABC057/C.py) |
 | [ABC057 D](ABC057/D.md) | Maximum Average Sets | 並べ替え + 組み合わせ | [D.py](ABC057/D.py) |
+| [ABC058 A](ABC058/A.md) | ι⊥l | 差が同じか | [A.py](ABC058/A.py) |
+| [ABC058 B](ABC058/B.md) | ∵∴∵ | 交互にならべる | [B.py](ABC058/B.py) |
 | [ABC058 C](ABC058/C.md) | 怪文書 | 文字の個数の最小 | [C.py](ABC058/C.py) |
 | [ABC058 D](ABC058/D.md) | 井井井 | 寄与を数える | [D.py](ABC058/D.py) |
+| [ABC059 A](ABC059/A.md) | Three-letter acronym | 先頭の文字を集める | [A.py](ABC059/A.py) |
+| [ABC059 B](ABC059/B.md) | Comparison | とても大きい整数の比較 | [B.py](ABC059/B.py) |
 | [ABC059 C](ABC059/C.md) | Sequence | 2通り試す貪欲法 | [C.py](ABC059/C.py) |
 | [ABC059 D](ABC059/D.md) | Alice&Brown | 実験して規則を見つける | [D.py](ABC059/D.py) |
+| [ABC060 A](ABC060/A.md) | Shiritori | 最後と最初の文字 | [A.py](ABC060/A.py) |
+| [ABC060 B](ABC060/B.md) | Choose Integers | 余りは B 回でくり返す | [B.py](ABC060/B.py) |
 | [ABC060 C](ABC060/C.md) | Sentou | 区間の重なり | [C.py](ABC060/C.py) |
 | [ABC060 D](ABC060/D.md) | Simple Knapsack | 重さの種類が少ないナップサック | [D.py](ABC060/D.py) |
 
@@ -172,24 +282,44 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 
 | 解説 | 問題名 | 使う考え方 | コード |
 |---|---|---|---|
+| [ABC061 A](ABC061/A.md) | Between Two Integers | 範囲に入っているか | [A.py](ABC061/A.py) |
+| [ABC061 B](ABC061/B.md) | Counting Roads | 両はしの都市を1ずつ増やす | [B.py](ABC061/B.py) |
 | [ABC061 C](ABC061/C.md) | Big Array | まとめて数える | [C.py](ABC061/C.py) |
 | [ABC061 D](ABC061/D.md) | Score Attack | ベルマン・フォード法 | [D.py](ABC061/D.py) |
+| [ABC062 A](ABC062/A.md) | Grouping | グループを表にする | [A.py](ABC062/A.py) |
+| [ABC062 B](ABC062/B.md) | Picture Frame | まわりを # で囲む | [B.py](ABC062/B.py) |
 | [ABC062 C](ABC062/C.md) | Chocolate Bar | 全探索 + 場合分け | [C.py](ABC062/C.py) |
 | [ABC062 D](ABC062/D.md) | 3N Numbers | 境目を決める + ヒープ | [D.py](ABC062/D.py) |
+| [ABC063 A](ABC063/A.md) | Restricted | 計算してから分ける | [A.py](ABC063/A.py) |
+| [ABC063 B](ABC063/B.md) | Varied | 重なりがないか | [B.py](ABC063/B.py) |
 | [ABC063 C](ABC063/C.md) | Bugged | 倍数の条件 | [C.py](ABC063/C.py) |
 | [ABC063 D](ABC063/D.md) | Widespread | 二分探索 | [D.py](ABC063/D.py) |
+| [ABC064 A](ABC064/A.md) | RGB Cards | 並べた数を作る | [A.py](ABC064/A.py) |
+| [ABC064 B](ABC064/B.md) | Traveling AtCoDeer Problem | はしからはしまで | [B.py](ABC064/B.py) |
 | [ABC064 C](ABC064/C.md) | Colorful Leaderboard | 場合分け | [C.py](ABC064/C.py) |
 | [ABC064 D](ABC064/D.md) | Insertion | かっこ列の基本 | [D.py](ABC064/D.py) |
+| [ABC065 A](ABC065/A.md) | Expired? | 期限を過ぎた日数で分ける | [A.py](ABC065/A.py) |
+| [ABC065 B](ABC065/B.md) | Trained? | N 回で着かなければ着かない | [B.py](ABC065/B.py) |
 | [ABC065 C](ABC065/C.md) | Reconciled? | 順列と場合分け | [C.py](ABC065/C.py) |
 | [ABC065 D](ABC065/D.md) | Built? | 最小全域木（辺を減らす） | [D.py](ABC065/D.py) |
+| [ABC066 A](ABC066/A.md) | ringring | 一番高いものを除く | [A.py](ABC066/A.py) |
+| [ABC066 B](ABC066/B.md) | ss | 短くしながら調べる | [B.py](ABC066/B.py) |
 | [ABC066 C](ABC066/C.md) | pushpush | 両端キュー | [C.py](ABC066/C.py) |
 | [ABC066 D](ABC066/D.md) | 11 | 重複を引く | [D.py](ABC066/D.py) |
+| [ABC067 A](ABC067/A.md) | Sharing Cookies | 3つの渡し方を調べる | [A.py](ABC067/A.py) |
+| [ABC067 B](ABC067/B.md) | Snake Toy | 大きい順に K 個 | [B.py](ABC067/B.py) |
 | [ABC067 C](ABC067/C.md) | Splitting Pile | 累積和 | [C.py](ABC067/C.py) |
 | [ABC067 D](ABC067/D.md) | Fennec VS. Snuke | 2点からの距離 | [D.py](ABC067/D.py) |
+| [ABC068 A](ABC068/A.md) | ABCxxx | 文字列をつなげる | [A.py](ABC068/A.py) |
+| [ABC068 B](ABC068/B.md) | Break Number | 一番大きい 2 の累乗 | [B.py](ABC068/B.py) |
 | [ABC068 C](ABC068/C.md) | Cat Snuke and a Voyage | 集合の共通部分 | [C.py](ABC068/C.py) |
 | [ABC068 D](ABC068/D.md) | Decrease (Contestant ver.) | 逆から作る | [D.py](ABC068/D.py) |
+| [ABC069 A](ABC069/A.md) | K-City | 間の個数を掛ける | [A.py](ABC069/A.py) |
+| [ABC069 B](ABC069/B.md) | i18n | 先頭、間の文字数、末尾 | [B.py](ABC069/B.py) |
 | [ABC069 C](ABC069/C.md) | 4-adjacent | 個数で判定 | [C.py](ABC069/C.py) |
 | [ABC069 D](ABC069/D.md) | Grid Coloring | 蛇の形に塗る | [D.py](ABC069/D.py) |
+| [ABC070 A](ABC070/A.md) | Palindromic Number | 逆から読んでも同じか | [A.py](ABC070/A.py) |
+| [ABC070 B](ABC070/B.md) | Two Switches | 2つの区間の重なり | [B.py](ABC070/B.py) |
 | [ABC070 C](ABC070/C.md) | Multiple Clocks | 最小公倍数 | [C.py](ABC070/C.py) |
 | [ABC070 D](ABC070/D.md) | Transit Tree Path | 根からの距離 | [D.py](ABC070/D.py) |
 
@@ -197,24 +327,44 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 
 | 解説 | 問題名 | 使う考え方 | コード |
 |---|---|---|---|
+| [ABC071 A](ABC071/A.md) | Meal Delivery | 距離をくらべる | [A.py](ABC071/A.py) |
+| [ABC071 B](ABC071/B.md) | Not Found | a から順に探す | [B.py](ABC071/B.py) |
 | [ABC071 C](ABC071/C.md) | Make a Rectangle | 並べ替え + 貪欲法 | [C.py](ABC071/C.py) |
 | [ABC071 D](ABC071/D.md) | Coloring Dominoes | 左から決める | [D.py](ABC071/D.py) |
+| [ABC072 A](ABC072/A.md) | Sandglass2 | 0 より小さくならない | [A.py](ABC072/A.py) |
+| [ABC072 B](ABC072/B.md) | OddString | 1つおきに取り出す | [B.py](ABC072/B.py) |
 | [ABC072 C](ABC072/C.md) | Together | 影響する先に加える | [C.py](ABC072/C.py) |
 | [ABC072 D](ABC072/D.md) | Derangement | 貪欲法 | [D.py](ABC072/D.py) |
+| [ABC073 A](ABC073/A.md) | September 9 | 9 が含まれるか | [A.py](ABC073/A.py) |
+| [ABC073 B](ABC073/B.md) | Theater | 区間の人数を足す | [B.py](ABC073/B.py) |
 | [ABC073 C](ABC073/C.md) | Write and Erase | 集合 | [C.py](ABC073/C.py) |
 | [ABC073 D](ABC073/D.md) | joisino's travel | 最短経路 + 順列 | [D.py](ABC073/D.py) |
+| [ABC074 A](ABC074/A.md) | Bichrome Cells | 全体から引く | [A.py](ABC074/A.py) |
+| [ABC074 B](ABC074/B.md) | Collecting Balls (Easy Version) | 近い方のロボットを使う | [B.py](ABC074/B.py) |
 | [ABC074 C](ABC074/C.md) | Sugar Water | 全探索 | [C.py](ABC074/C.py) |
 | [ABC074 D](ABC074/D.md) | Restoring Road Network | 最短距離の表から復元 | [D.py](ABC074/D.py) |
+| [ABC075 A](ABC075/A.md) | One out of Three | 1つだけ違う数 | [A.py](ABC075/A.py) |
+| [ABC075 B](ABC075/B.md) | Minesweeper | まわり8マスを数える | [B.py](ABC075/B.py) |
 | [ABC075 C](ABC075/C.md) | Bridge | 辺を除いて連結か調べる | [C.py](ABC075/C.py) |
 | [ABC075 D](ABC075/D.md) | Axis-Parallel Rectangle | 座標の候補をしぼる | [D.py](ABC075/D.py) |
+| [ABC076 A](ABC076/A.md) | Rating Goal | 平均から逆算する | [A.py](ABC076/A.py) |
+| [ABC076 B](ABC076/B.md) | Addition and Multiplication | 毎回小さい方を選ぶ | [B.py](ABC076/B.py) |
 | [ABC076 C](ABC076/C.md) | Dubious Document 2 | 全部の位置を試す | [C.py](ABC076/C.py) |
 | [ABC076 D](ABC076/D.md) | AtCoder Express | 速度の上限を求める | [D.py](ABC076/D.py) |
+| [ABC077 A](ABC077/A.md) | Rotation | 180度回転は逆から読む | [A.py](ABC077/A.py) |
+| [ABC077 B](ABC077/B.md) | Around Square | 平方根を整数で求める | [B.py](ABC077/B.py) |
 | [ABC077 C](ABC077/C.md) | Snuke Festival | 真ん中を固定 + 二分探索 | [C.py](ABC077/C.py) |
 | [ABC077 D](ABC077/D.md) | Small Multiple | 01-BFS（余りのグラフ） | [D.py](ABC077/D.py) |
+| [ABC078 A](ABC078/A.md) | HEX | 文字の大小 | [A.py](ABC078/A.py) |
+| [ABC078 B](ABC078/B.md) | ISU | 1人分のまとまりを考える | [B.py](ABC078/B.py) |
 | [ABC078 C](ABC078/C.md) | HSI | 期待値 | [C.py](ABC078/C.py) |
 | [ABC078 D](ABC078/D.md) | ABS | ゲームを後ろから考える | [D.py](ABC078/D.py) |
+| [ABC079 A](ABC079/A.md) | Good Integer | 2通りの場所を調べる | [A.py](ABC079/A.py) |
+| [ABC079 B](ABC079/B.md) | Lucas Number | 前の2つを足す | [B.py](ABC079/B.py) |
 | [ABC079 C](ABC079/C.md) | Train Ticket | bit全探索 | [C.py](ABC079/C.py) |
 | [ABC079 D](ABC079/D.md) | Wall | ワーシャル・フロイド法 | [D.py](ABC079/D.py) |
+| [ABC080 A](ABC080/A.md) | Parking | 安い方を選ぶ | [A.py](ABC080/A.py) |
+| [ABC080 B](ABC080/B.md) | Harshad Number | 桁の和で割る | [B.py](ABC080/B.py) |
 | [ABC080 C](ABC080/C.md) | Shopping Street | bit全探索 | [C.py](ABC080/C.py) |
 | [ABC080 D](ABC080/D.md) | Recording | いもす法（チャンネルごとにまとめる） | [D.py](ABC080/D.py) |
 
@@ -222,12 +372,20 @@ ABC001～005 は全問、それ以外は C 問題以降を扱います。現在 
 
 | 解説 | 問題名 | 使う考え方 | コード |
 |---|---|---|---|
+| [ABC081 A](ABC081/A.md) | Placing Marbles | 1 の個数を数える | [A.py](ABC081/A.py) |
+| [ABC081 B](ABC081/B.md) | Shift only | 全部が偶数の間、2 で割る | [B.py](ABC081/B.py) |
 | [ABC081 C](ABC081/C.md) | Not so Diverse | 個数の少ないものから | [C.py](ABC081/C.py) |
 | [ABC081 D](ABC081/D.md) | Non-decreasing | 符号をそろえる | [D.py](ABC081/D.py) |
+| [ABC082 A](ABC082/A.md) | Round Up the Mean | 平均の切り上げ | [A.py](ABC082/A.py) |
+| [ABC082 B](ABC082/B.md) | Two Anagrams | 片方は最小、もう片方は最大 | [B.py](ABC082/B.py) |
 | [ABC082 C](ABC082/C.md) | Good Sequence | 個数を数える | [C.py](ABC082/C.py) |
 | [ABC082 D](ABC082/D.md) | FT Robot | x と y を分ける DP | [D.py](ABC082/D.py) |
+| [ABC083 A](ABC083/A.md) | Libra | 左右の重さをくらべる | [A.py](ABC083/A.py) |
+| [ABC083 B](ABC083/B.md) | Some Sums | 1つずつ調べて足す | [B.py](ABC083/B.py) |
 | [ABC083 C](ABC083/C.md) | Multiple Gift | 2倍がいちばん遅い | [C.py](ABC083/C.py) |
 | [ABC083 D](ABC083/D.md) | Wide Flip | 境目に注目 | [D.py](ABC083/D.py) |
+| [ABC084 A](ABC084/A.md) | New Year | 残りの時間 | [A.py](ABC084/A.py) |
+| [ABC084 B](ABC084/B.md) | Postal Code | 形の確認 | [B.py](ABC084/B.py) |
 | [ABC084 C](ABC084/C.md) | Special Trains | 順番に計算する | [C.py](ABC084/C.py) |
 | [ABC084 D](ABC084/D.md) | 2017-like Number | 素数の表 + 累積和 | [D.py](ABC084/D.py) |
 | [ABC085 C](ABC085/C.md) | Otoshidama | 全探索 | [C.py](ABC085/C.py) |
