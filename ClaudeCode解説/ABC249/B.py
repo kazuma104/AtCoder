@@ -1,0 +1,5 @@
+S = input()
+ok = (any(c.isupper() for c in S)
+      and any(c.islower() for c in S)
+      and len(set(S)) == len(S))
+print("Yes" if ok else "No")

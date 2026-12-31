@@ -1,0 +1,5 @@
+N, K = map(int, input().split())
+A = list(map(int, input().split()))
+B = list(map(int, input().split()))
+m = max(A)
+print("Yes" if any(A[b - 1] == m for b in B) else "No")
